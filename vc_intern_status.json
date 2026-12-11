@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-09T23:45:51.413552+00:00",
-  "internCount": 20,
+  "lastUpdated": "2026-12-11T01:52:05.685543+00:00",
+  "internCount": 22,
   "firms": {
     "Sequoia Capital Operations": {
       "hasInternPosting": true,
       "careerUrl": "https://www.sequoiacap.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:25:36.666456+00:00",
+      "lastChecked": "2026-12-11T01:32:54.396632+00:00",
       "jobs": [
         {
           "title": "Make a dent in the world",
@@ -46,7 +46,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://a16z.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:25:43.526568+00:00",
+      "lastChecked": "2026-12-11T01:32:58.458679+00:00",
       "jobs": [
         {
           "title": "Filter jobs by role and more",
@@ -70,63 +70,96 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:25:53.222398+00:00",
+      "lastChecked": "2026-12-11T01:33:06.438964+00:00",
       "jobs": []
     },
     "Encap Investments": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:26:06.739085+00:00",
+      "lastChecked": "2026-12-11T01:33:19.826054+00:00",
       "jobs": []
     },
     "Lightspeed Venture Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:26:14.930460+00:00",
+      "lastChecked": "2026-12-11T01:33:26.911829+00:00",
       "jobs": []
     },
     "New Enterprise Associates": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:26:33.115899+00:00",
+      "lastChecked": "2026-12-11T01:33:42.314842+00:00",
       "jobs": []
     },
     "Accel Management": {
-      "hasInternPosting": false,
+      "hasInternPosting": true,
       "careerUrl": "https://www.accel.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:26:36.850633+00:00",
-      "jobs": []
+      "lastChecked": "2026-12-11T01:33:45.210408+00:00",
+      "jobs": [
+        {
+          "title": "2027 Intern - PR & Communications Intern",
+          "description": "2027 Intern - PR & Communications Intern Frame.io Location: London, UK Posted: Today Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Medi",
+          "graduationDate": null,
+          "applyUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---PR---Communications-Intern_R173220?utm_source=Accel+job+board&utm_medium=getro.com&gh_src=Accel+job+board",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "2027 Intern - Business Development Representative (Adobe Sales Academy)",
+          "description": "2027 Intern - Business Development Representative (Adobe Sales Academy) Frame.io Location: Munich, Germany Compensation: EUR 44k-44k / year Posted: Today Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Indust",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/frame-io/jobs/102595004-2027-intern-business-development-representative-adobe-sales-academy#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Frame.io Location: Munich, Germany Compensation: EUR 44k-44k / year Posted: Today Internship Business And Industrial Com",
+          "description": "puter Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Sof",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/frame-io#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Med",
+          "description": "ia & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Comp",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        }
+      ]
     },
     "Cobalt Investment Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.cobaltlp.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:26:41.794576+00:00",
+      "lastChecked": "2026-12-11T01:33:48.322083+00:00",
       "jobs": []
     },
     "Founders Fund": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:26:57.179739+00:00",
+      "lastChecked": "2026-12-11T01:34:03.422925+00:00",
       "jobs": []
     },
     "Index Ventures SA": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:27:09.172666+00:00",
+      "lastChecked": "2026-12-11T01:34:15.091152+00:00",
       "jobs": []
     },
     "Bessemer Venture Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.bvp.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:27:15.072399+00:00",
+      "lastChecked": "2026-12-11T01:34:20.468140+00:00",
       "jobs": [
         {
           "title": "Portfolio Careers",
@@ -166,63 +199,63 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:27:22.831715+00:00",
+      "lastChecked": "2026-12-11T01:34:26.995493+00:00",
       "jobs": []
     },
     "Impresa Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:27:29.211205+00:00",
+      "lastChecked": "2026-12-11T01:34:33.043941+00:00",
       "jobs": []
     },
     "Khosla Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:27:39.506003+00:00",
+      "lastChecked": "2026-12-11T01:34:42.561862+00:00",
       "jobs": []
     },
     "Angellist Advisors": {
       "hasInternPosting": false,
       "careerUrl": "https://www.angellist.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:27:44.056396+00:00",
+      "lastChecked": "2026-12-11T01:34:47.565201+00:00",
       "jobs": []
     },
     "Flagship Pioneering": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:27:51.037031+00:00",
+      "lastChecked": "2026-12-11T01:34:54.188198+00:00",
       "jobs": []
     },
     "Banyan Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:28:09.313046+00:00",
+      "lastChecked": "2026-12-11T01:35:09.200181+00:00",
       "jobs": []
     },
     "Spark Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:28:18.796919+00:00",
+      "lastChecked": "2026-12-11T01:35:17.562329+00:00",
       "jobs": []
     },
     "Ribbit Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:28:27.969480+00:00",
+      "lastChecked": "2026-12-11T01:35:24.932503+00:00",
       "jobs": []
     },
     "Y Combinator": {
       "hasInternPosting": true,
       "careerUrl": "https://www.ycombinator.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:28:31.773217+00:00",
+      "lastChecked": "2026-12-11T01:35:28.707606+00:00",
       "jobs": [
         {
           "title": "Internships",
@@ -246,26 +279,138 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.racap.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:28:44.434557+00:00",
+      "lastChecked": "2026-12-11T01:35:32.268716+00:00",
       "jobs": []
     },
     "Sapphire Ventures": {
       "hasInternPosting": true,
       "careerUrl": "https://sapphireventures.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:28:58.087644+00:00",
+      "lastChecked": "2026-12-11T01:35:37.315185+00:00",
       "jobs": [
         {
-          "title": "Senior Solutions Architect — Enterprise AI Infrastructure",
-          "description": "Mirantis Location: Austin, TX, USA Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Secu",
+          "title": "Director of Product Marketing",
+          "description": "Current Location: New York, NY, USA Compensation: USD 235k-290k / year + Equity Posted: Today Series A Director Banking Finance Financial Services Fintech Internet News Payments Web Hosting Series A Director Banking Finance Financial Services Fintech Internet News Payments Web Hosting + 99 more View job",
           "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis/jobs/102456753-senior-solutions-architect-enterprise-ai-infrastructure#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://sapphireventures.com/companies/current/jobs/102558644-director-of-product-marketing#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Mirantis Location: Austin, TX, USA Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Bu",
-          "description": "siness/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Security Software Software Development Storage Systems and Information Management Technology Technology And Computing Virtua",
+          "title": "Current Location: New York, NY, USA Compensation: USD 235k-290k / year + Equity Posted: Today Series A Director Banking",
+          "description": "Finance Financial Services Fintech Internet News Payments Web Hosting Series A Director Banking Finance Financial Services Fintech Internet News Payments Web Hosting + 99 more",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/current#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Series A Director Banking Finance Financial Services Fintech Internet News Payments Web Hosting Series A Director Bankin",
+          "description": "g Finance Financial Services Fintech Internet News Payments Web Hosting + 99 more",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Series A Director Banking Finance Financial Services Fintech Internet News Payments Web Hosting",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Series A Director Banking Finance Financial Services Fintech Internet News Payments Web Hosting + 99 more",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Regional Director, Enterprise Sales (North West)",
+          "description": "LangChain Location: Seattle, WA, USA Compensation: USD 350k-400k / year Posted: Today Series B Director Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Director Agentic AI Analytics Apps Artificial Intelligence (AI) Bus",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/langchain-2/jobs/102557426-regional-director-enterprise-sales-north-west#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "LangChain Location: Seattle, WA, USA Compensation: USD 350k-400k / year Posted: Today Series B Director Agentic AI Analy",
+          "description": "tics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Director Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Gener",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/langchain-2#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Series B Director Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics",
+          "description": "Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Director Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applic",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Technology, Information and Internet",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/careers",
+          "firstSeen": "2026-12-02",
+          "source": "scraper"
+        },
+        {
+          "title": "Account Executive, Mid Market (SF)",
+          "description": "LangChain Location: San Francisco, CA, USA ; New York, NY, USA Compensation: USD 280k-280k / year Posted: Today Series B Mid-Senior Level Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Mid-Senior Level Agentic AI Analy",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/langchain-2/jobs/102557423-account-executive-mid-market-sf#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "LangChain Location: San Francisco, CA, USA ; New York, NY, USA Compensation: USD 280k-280k / year Posted: Today Series B",
+          "description": "Mid-Senior Level Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Mid-Senior Level Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/langchain-2#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Series B Mid-Senior Level Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & A",
+          "description": "nalytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Mid-Senior Level Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software D",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Regional Director, Enterprise Sales (South Central)",
+          "description": "LangChain Location: Austin, TX, USA ; Dallas, TX, USA Compensation: USD 350k-400k / year Posted: Today Series B Director Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Director Agentic AI Analytics Apps Artificial Inte",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/langchain-2/jobs/102557419-regional-director-enterprise-sales-south-central#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "LangChain Location: Austin, TX, USA ; Dallas, TX, USA Compensation: USD 350k-400k / year Posted: Today Series B Director",
+          "description": "Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterprise Software Generative AI Language Learning Science and Engineering Software Software Development Applications Technology Technology, Information and Internet Series B Director Agentic AI Analytics Apps Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Database Developer APIs Developer Tools Education Enterpris",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/langchain-2#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Senior Software Engineer (Storage) - remote in the US",
+          "description": "Mirantis Location: United States ; Remote Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineeri",
+          "graduationDate": null,
+          "applyUrl": "https://sapphireventures.com/companies/mirantis/jobs/102547059-senior-software-engineer-storage-remote-in-the-us#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Mirantis Location: United States ; Remote Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big",
+          "description": "Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Security Software Software Development Storage Systems and Information Management Technology Technology And Computing",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/companies/mirantis#content",
           "firstSeen": "2026-12-09",
@@ -280,107 +425,51 @@
           "source": "scraper"
         },
         {
-          "title": "Senior Backend Engineer",
-          "description": "Mirantis Location: Campbell, CA, USA Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Se",
+          "title": "SOC Lead",
+          "description": "Creatio Location: Remote Posted: Today Private Equity Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation Automation/Workflow Software BPM Business Process Automation (BPA) Business Process Management Business/Productivity Software Cloud Cloud Computing CRM Customer Experience Customer Relationship Management Customer Service Data & Analytics Developer Tools Enterprise Software ERP Integration Internet Services Marketing Automation Platform SaaS Sales & Marketing Sales Automation",
           "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis/jobs/102456746-senior-backend-engineer#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://sapphireventures.com/companies/creatio/jobs/102546397-soc-lead#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Mirantis Location: Campbell, CA, USA Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data",
-          "description": "Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Security Software Software Development Storage Systems and Information Management Technology Technology And Computing Virt",
+          "title": "Creatio Location: Remote Posted: Today Private Equity Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automatio",
+          "description": "n Automation/Workflow Software BPM Business Process Automation (BPA) Business Process Management Business/Productivity Software Cloud Cloud Computing CRM Customer Experience Customer Relationship Management Customer Service Data & Analytics Developer Tools Enterprise Software ERP Integration Internet Services Marketing Automation Platform SaaS Sales & Marketing Sales Automation Software Software Development Private Equity Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation Automa",
           "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://sapphireventures.com/companies/creatio#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Principal Software Engineer (Observability)",
-          "description": "Mirantis Location: Austin, TX, USA Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Secu",
-          "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis/jobs/102456741-principal-software-engineer-observability#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior Corporate Security Engineer",
-          "description": "Mirantis Location: United States ; Remote Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineeri",
-          "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis/jobs/102456736-senior-corporate-security-engineer#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Mirantis Location: United States ; Remote Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big",
-          "description": "Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Security Software Software Development Storage Systems and Information Management Technology Technology And Computing",
-          "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior Sales Engineer - Enterprise AI Infrastructure",
-          "description": "Mirantis Location: Munich, Germany Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Business/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Secu",
-          "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis/jobs/102456734-senior-sales-engineer-enterprise-ai-infrastructure#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Mirantis Location: Munich, Germany Posted: Today Senior Artificial Intelligence Artificial Intelligence (AI) Big Data Bu",
-          "description": "siness/Productivity Software CI/CD Cloud Cloud Computing Cloud infrastructure(IaaS) Cloud platforms(PaaS) Cloud services(SaaS) Cloud Storage Containers Data & Analytics Data Storage Developer Tools DevOps DevSecOps Docker Edge Computing Enterprise Software IaaS Internet Services IT Infrastructure Kubernetes Managed Services NFV Open Source OpenStack Science and Engineering Security Software Software Development Storage Systems and Information Management Technology Technology And Computing Virtua",
-          "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/mirantis#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "TRACTIAN Posted: Today Senior Artificial Intelligence (AI) Energy Management Enterprise Software Hardware Industrial Ind",
-          "description": "ustrial Automation Internet Internet of Things Machine Learning Manufacturing Sensor Software Senior Artificial Intelligence (AI) Energy Management Enterprise Software Hardware Industrial Industrial Automation Internet Internet of Things Machine Learning Manufacturing Sensor Software + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/tractian#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior Artificial Intelligence (AI) Energy Management Enterprise Software Hardware Industrial Industrial Automation Inte",
-          "description": "rnet Internet of Things Machine Learning Manufacturing Sensor Software Senior Artificial Intelligence (AI) Energy Management Enterprise Software Hardware Industrial Industrial Automation Internet Internet of Things Machine Learning Manufacturing Sensor Software + 99 more",
+          "title": "Private Equity Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation Automation/Workflow Software BPM Busi",
+          "description": "ness Process Automation (BPA) Business Process Management Business/Productivity Software Cloud Cloud Computing CRM Customer Experience Customer Relationship Management Customer Service Data & Analytics Developer Tools Enterprise Software ERP Integration Internet Services Marketing Automation Platform SaaS Sales & Marketing Sales Automation Software Software Development Private Equity Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation Automation/Workflow Software BPM Business Pro",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/careers",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Communications Manager",
-          "description": "OpenX Location: United States ; Remote Compensation: USD 99,900-117,625 / year + Equity Posted: Today Mid-Senior Level Ad Exchange Ad Serving Ad Tech AdTech Advertising Advertising Platforms Advertising Technology Analytics B2B Business And Industrial Business/Productivity Software Cloud services(SaaS) Communication & Sales Enterprise Software GCP Internet Internet Services Marketing Marketing Analytics Media and Information Services (B2B) Mobile Platform Sales & Marketing Software SSP Technolog",
+          "title": "Recruiting Coordinator (12 Month FTC)",
+          "description": "Intercom Location: London, UK Posted: Today Associate AI Apps Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Chat Bots Communication Software CRM Customer Engagement Customer Experience Customer Feedback Customer Relationship Management Customer Service Customer Support CX Data & Analytics Enterprise Software Generative AI Helpdesk Internet Services Live Chat Marketing Marketing Analytics Marketing Automation Media and Information Services (B2B) Messaging Mes",
           "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/openx/jobs/102451014-communications-manager#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://sapphireventures.com/companies/intercom/jobs/102500966-recruiting-coordinator-12-month-ftc#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "OpenX Location: United States ; Remote Compensation: USD 99,900-117,625 / year + Equity Posted: Today Mid-Senior Level A",
-          "description": "d Exchange Ad Serving Ad Tech AdTech Advertising Advertising Platforms Advertising Technology Analytics B2B Business And Industrial Business/Productivity Software Cloud services(SaaS) Communication & Sales Enterprise Software GCP Internet Internet Services Marketing Marketing Analytics Media and Information Services (B2B) Mobile Platform Sales & Marketing Software SSP Technology Technology, Information and Internet Mid-Senior Level Ad Exchange Ad Serving Ad Tech AdTech Advertising Advertising Pl",
+          "title": "Intercom Location: London, UK Posted: Today Associate AI Apps Artificial Intelligence (AI) Business And Industrial Busin",
+          "description": "ess/Productivity Software Chat Bots Communication Software CRM Customer Engagement Customer Experience Customer Feedback Customer Relationship Management Customer Service Customer Support CX Data & Analytics Enterprise Software Generative AI Helpdesk Internet Services Live Chat Marketing Marketing Analytics Marketing Automation Media and Information Services (B2B) Messaging Messaging and Telecommunications Mobile Platform Professional Services SaaS Sales & Marketing Sales Automation Science and",
           "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/companies/openx#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://sapphireventures.com/companies/intercom#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Mid-Senior Level Ad Exchange Ad Serving Ad Tech AdTech Advertising Advertising Platforms Advertising Technology Analytic",
-          "description": "s B2B Business And Industrial Business/Productivity Software Cloud services(SaaS) Communication & Sales Enterprise Software GCP Internet Internet Services Marketing Marketing Analytics Media and Information Services (B2B) Mobile Platform Sales & Marketing Software SSP Technology Technology, Information and Internet Mid-Senior Level Ad Exchange Ad Serving Ad Tech AdTech Advertising Advertising Platforms Advertising Technology Analytics B2B Business And Industrial Business/Productivity Software Cl",
-          "graduationDate": null,
-          "applyUrl": "https://sapphireventures.com/careers",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Technology, Information and Internet",
-          "description": "",
+          "title": "Associate AI Apps Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Chat Bots Communic",
+          "description": "ation Software CRM Customer Engagement Customer Experience Customer Feedback Customer Relationship Management Customer Service Customer Support CX Data & Analytics Enterprise Software Generative AI Helpdesk Internet Services Live Chat Marketing Marketing Analytics Marketing Automation Media and Information Services (B2B) Messaging Messaging and Telecommunications Mobile Platform Professional Services SaaS Sales & Marketing Sales Automation Science and Engineering Software Software Development Te",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/careers",
-          "firstSeen": "2026-12-02",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         }
       ]
@@ -389,56 +478,56 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:29:08.222925+00:00",
+      "lastChecked": "2026-12-11T01:35:48.218866+00:00",
       "jobs": []
     },
     "Altimeter Capital Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:29:14.558546+00:00",
+      "lastChecked": "2026-12-11T01:35:54.262396+00:00",
       "jobs": []
     },
     "Arch Venture Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.archventure.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:29:25.703737+00:00",
+      "lastChecked": "2026-12-11T01:36:03.813134+00:00",
       "jobs": []
     },
     "IDG Capital Fund Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:29:42.801501+00:00",
+      "lastChecked": "2026-12-11T01:36:18.941180+00:00",
       "jobs": []
     },
     "Bain Capital Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:29:59.436045+00:00",
+      "lastChecked": "2026-12-11T01:36:27.316267+00:00",
       "jobs": []
     },
     "Greenoaks Capital": {
       "hasInternPosting": false,
       "careerUrl": "https://greenoakscap.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:30:01.819095+00:00",
+      "lastChecked": "2026-12-11T01:36:29.151510+00:00",
       "jobs": []
     },
     "Matrix Partners China Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:30:19.470935+00:00",
+      "lastChecked": "2026-12-11T01:36:47.311265+00:00",
       "jobs": []
     },
     "Greylock Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://greylock.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:30:28.572702+00:00",
+      "lastChecked": "2026-12-11T01:36:54.612536+00:00",
       "jobs": [
         {
           "title": "Search jobs Internships only Remote only",
@@ -494,21 +583,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:30:42.512262+00:00",
+      "lastChecked": "2026-12-11T01:37:08.075168+00:00",
       "jobs": []
     },
     "Oak Hcft Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:30:52.373548+00:00",
+      "lastChecked": "2026-12-11T01:37:16.581919+00:00",
       "jobs": []
     },
     "FTV Capital": {
       "hasInternPosting": true,
       "careerUrl": "https://www.ftvcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:30:55.538911+00:00",
+      "lastChecked": "2026-12-11T01:37:18.898000+00:00",
       "jobs": [
         {
           "title": "Growth Equity Pioneers and Partners",
@@ -524,245 +613,183 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.8vc.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:31:02.517064+00:00",
+      "lastChecked": "2026-12-11T01:37:25.529670+00:00",
       "jobs": [
         {
-          "title": "Senior Full Stack Engineer",
-          "description": "Dealpath Location: San Francisco, CA, USA Compensation: USD 161k-210k / year + Equity Posted: Today Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software + 99 more View job",
+          "title": "Vice President Commerce",
+          "description": "Perpetua Posted: Today Advertising Amazon Advertising Amazon PPC Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing Science and Engineering Sea",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/dealpath/jobs/102457101-senior-full-stack-engineer#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/Rogers-Arkansas-United-States-of-America/Vice-President-Commerce_R18624?utm_source=8VC+job+board&utm_medium=getro.com&gh_src=8VC+job+board",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Dealpath Location: San Francisco, CA, USA Compensation: USD 161k-210k / year + Equity Posted: Today Series C Senior Comm",
-          "description": "ercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software + 99 more",
+          "title": "Perpetua Posted: Today Advertising Amazon Advertising Amazon PPC Application Software Artificial Intelligence (AI) Busin",
+          "description": "ess And Industrial Business Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing Science and Engineering Search Engine Software Software Development Technology Video Advertising Advertising Amazon Advertising Amazon PPC Applicat",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/dealpath#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://jobs.8vc.com/companies/perpetua-2#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Softwa",
-          "description": "re Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software + 99 more",
+          "title": "Advertising Amazon Advertising Amazon PPC Application Software Artificial Intelligence (AI) Business And Industrial Busi",
+          "description": "ness Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing Science and Engineering Search Engine Software Software Development Technology Video Advertising Advertising Amazon Advertising Amazon PPC Application Software Artificial",
           "graduationDate": null,
           "applyUrl": "https://jobs.8vc.com/jobs",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Staff Full Stack Engineer",
-          "description": "Dealpath Location: San Francisco, CA, USA Compensation: USD 220k-260k / year + Equity Posted: Today Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software + 99 more View job",
+          "title": "Contracts Manager",
+          "description": "Perpetua Posted: Today Advertising Amazon Advertising Amazon PPC Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing Science and Engineering Sea",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/dealpath/jobs/102457103-staff-full-stack-engineer#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Contracts-Manager_R17480?utm_source=8VC+job+board&utm_medium=getro.com&gh_src=8VC+job+board",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Dealpath Location: San Francisco, CA, USA Compensation: USD 220k-260k / year + Equity Posted: Today Series C Senior Comm",
-          "description": "ercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software Series C Senior Commercial Real Estate Fintech Internet Internet Services Real Estate Real Estate Investment SaaS Software + 99 more",
+          "title": "Billing Specialist",
+          "description": "Perpetua Location: Irving, TX, USA Posted: Today Advertising Amazon Advertising Amazon PPC Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing S",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/dealpath#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/Irving-Texas-United-States-of-America/Billing-Specialist_R19249?utm_source=8VC+job+board&utm_medium=getro.com&gh_src=8VC+job+board",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "GTM Operations APAC - ANZ",
-          "description": "Cognition Location: Sydney, NSW, Australia Posted: Today Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA) Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Science and Engineering Software Software Engineering Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA) Business/Producti",
+          "title": "Perpetua Location: Irving, TX, USA Posted: Today Advertising Amazon Advertising Amazon PPC Application Software Artifici",
+          "description": "al Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing Science and Engineering Search Engine Software Software Development Technology Video Advertising Advertising Amazon Adver",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/cognition-2-35df6b59-5a1c-4a14-b7a2-25d2cc9cde50/jobs/102453906-gtm-operations-apac-anz#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://jobs.8vc.com/companies/perpetua-2#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Cognition Location: Sydney, NSW, Australia Posted: Today Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automa",
-          "description": "tion/Workflow Software Business Process Automation (BPA) Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Science and Engineering Software Software Engineering Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA) Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Scien",
+          "title": "TikTok Shop Account Specialist",
+          "description": "Perpetua Location: London, UK Posted: Today Advertising Amazon Advertising Amazon PPC Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing Scienc",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/cognition-2-35df6b59-5a1c-4a14-b7a2-25d2cc9cde50#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/London-London-United-Kingdom/TikTok-Shop-Account-Specialist_R13160-1?utm_source=8VC+job+board&utm_medium=getro.com&gh_src=8VC+job+board",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA)",
-          "description": "Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Science and Engineering Software Software Engineering Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA) Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Science and Engineering Software Software Engineering + 99 mor",
+          "title": "Perpetua Location: London, UK Posted: Today Advertising Amazon Advertising Amazon PPC Application Software Artificial In",
+          "description": "telligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Commerce and Shopping Computer Consumer Electronics Content Data & Analytics Digital Marketing Display Advertising E-Commerce Enterprise Software Hardware Influencer Marketing Internet Services Marketing Media & Entertainment Media and Information Services (B2B) Sales & Marketing Science and Engineering Search Engine Software Software Development Technology Video Advertising Advertising Amazon Advertisin",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/jobs",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://jobs.8vc.com/companies/perpetua-2#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "GTM Ops PubSec - EMEA",
-          "description": "Cognition Location: London, UK Posted: Today Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA) Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Science and Engineering Software Software Engineering Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA) Business/Productivity Softwar",
+          "title": "Practicante o Aprendiz",
+          "description": "Clutter Location: Columbia, MD, USA ; yumbo, valle del cauca, colombia Posted: Today Internship Automotive And Vehicles Consumer Consumer Products & Services Consumer Services Data Storage E-Commerce Logistics On Demand Other Services (B2C Non-Financial) Physical Storage Professional / Business Services Real Estate Self Storage Service Industry Storage Internship Automotive And Vehicles Consumer Consumer Products & Services Consumer Services Data Storage E-Commerce Logistics On Demand Other Serv",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/cognition-2-35df6b59-5a1c-4a14-b7a2-25d2cc9cde50/jobs/102453905-gtm-ops-pubsec-emea#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://jobs.8vc.com/companies/clutter/jobs/102593616-practicante-o-aprendiz#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Cognition Location: London, UK Posted: Today Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflo",
-          "description": "w Software Business Process Automation (BPA) Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Science and Engineering Software Software Engineering Mid-Senior Level Agentic AI Artificial Intelligence (AI) Automation/Workflow Software Business Process Automation (BPA) Business/Productivity Software Construction & Engineering Data & Analytics Foundational AI Generative AI Internet Internet Services Science and Engin",
+          "title": "Clutter Location: Columbia, MD, USA ; yumbo, valle del cauca, colombia Posted: Today Internship Automotive And Vehicles",
+          "description": "Consumer Consumer Products & Services Consumer Services Data Storage E-Commerce Logistics On Demand Other Services (B2C Non-Financial) Physical Storage Professional / Business Services Real Estate Self Storage Service Industry Storage Internship Automotive And Vehicles Consumer Consumer Products & Services Consumer Services Data Storage E-Commerce Logistics On Demand Other Services (B2C Non-Financial) Physical Storage Professional / Business Services Real Estate Self Storage Service Industry Sto",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/cognition-2-35df6b59-5a1c-4a14-b7a2-25d2cc9cde50#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://jobs.8vc.com/companies/clutter#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Senior Product Marketing Manager",
-          "description": "Revinate Location: Austin, TX, USA ; Atlanta, GA, USA Compensation: USD 140k-160k / year Posted: Today Senior Analytics Artificial Intelligence Business And Industrial Business/Productivity Software Casinos Cloud services(SaaS) CRM Customer Data Platform Data Management E-Commerce Email Marketing Enterprise Software Hospitality Hotel Marketing Hotels Internet Services Marketing Marketing Analytics Media & Entertainment Media and Information Services (B2B) Online Reviews Reputation Management Saa",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/revinate/jobs/102451881-senior-product-marketing-manager#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Revinate Location: Austin, TX, USA ; Atlanta, GA, USA Compensation: USD 140k-160k / year Posted: Today Senior Analytics",
-          "description": "Artificial Intelligence Business And Industrial Business/Productivity Software Casinos Cloud services(SaaS) CRM Customer Data Platform Data Management E-Commerce Email Marketing Enterprise Software Hospitality Hotel Marketing Hotels Internet Services Marketing Marketing Analytics Media & Entertainment Media and Information Services (B2B) Online Reviews Reputation Management SaaS Sales & Marketing Sentiment Analysis Social Media Social Media Marketing Software Software Development Technology Trav",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/revinate#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior Analytics Artificial Intelligence Business And Industrial Business/Productivity Software Casinos Cloud services(S",
-          "description": "aaS) CRM Customer Data Platform Data Management E-Commerce Email Marketing Enterprise Software Hospitality Hotel Marketing Hotels Internet Services Marketing Marketing Analytics Media & Entertainment Media and Information Services (B2B) Online Reviews Reputation Management SaaS Sales & Marketing Sentiment Analysis Social Media Social Media Marketing Software Software Development Technology Travel Travel & Tourism Senior Analytics Artificial Intelligence Business And Industrial Business/Productiv",
+          "title": "Internship Automotive And Vehicles Consumer Consumer Products & Services Consumer Services Data Storage E-Commerce Logis",
+          "description": "tics On Demand Other Services (B2C Non-Financial) Physical Storage Professional / Business Services Real Estate Self Storage Service Industry Storage Internship Automotive And Vehicles Consumer Consumer Products & Services Consumer Services Data Storage E-Commerce Logistics On Demand Other Services (B2C Non-Financial) Physical Storage Professional / Business Services Real Estate Self Storage Service Industry Storage + 99 more",
           "graduationDate": null,
           "applyUrl": "https://jobs.8vc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior Software Engineer, Identity",
-          "description": "Flexport Location: Amsterdam, Netherlands Posted: Today Senior Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Senior Air Freight Analytics Business And Industr",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport/jobs/102451317-senior-software-engineer-identity#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Flexport Location: Amsterdam, Netherlands Posted: Today Senior Air Freight Analytics Business And Industrial Business/Pr",
-          "description": "oductivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Senior Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Fre",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Softwa",
-          "description": "re Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Senior Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade Internation",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "International Shipping",
-          "description": "",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Employment Counsel",
-          "description": "Flexport Location: San Francisco, CA, USA Compensation: USD 190,320-237,900 / year + Equity Posted: Today Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain a",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport/jobs/102451312-employment-counsel#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Flexport Location: San Francisco, CA, USA Compensation: USD 190,320-237,900 / year + Equity Posted: Today Mid-Senior Lev",
-          "description": "el Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo I",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cl",
-          "description": "oud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Glob",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior Manager, EMEA Air Operations",
-          "description": "Flexport Location: Amsterdam, Netherlands Posted: Today Senior Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Senior Air Freight Analytics Business And Industr",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport/jobs/102451314-senior-manager-emea-air-operations#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Flexport Location: Bellevue, WA, USA ; New York, NY, USA Compensation: USD 175,680-219,600 / year + Equity Posted: Today",
-          "description": "Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software C",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Flexport Location: Los Angeles, CA, USA Compensation: USD 168,360-210,450 / year + Equity Posted: Today Mid-Senior Level",
-          "description": "Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insu",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Flexport Location: Denver, CO, USA ; Chicago, IL, USA Compensation: USD 161,040-201,300 / year + Equity Posted: Today Mi",
-          "description": "d-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Mid-Senior Level Air Freight Analytics Business And Industrial Business/Productivity Software Cap",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Customs Associate",
-          "description": "Flexport Location: Chicago, IL, USA Compensation: USD 63,360-79,200 / year + Equity Posted: Today Associate Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Asso",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport/jobs/102451288-customs-associate#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Flexport Location: Chicago, IL, USA Compensation: USD 63,360-79,200 / year + Equity Posted: Today Associate Air Freight",
-          "description": "Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Associate Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Softwar",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/flexport#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Associate Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Sof",
-          "description": "tware Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade International Shipping Logistics Ocean Freight Platform SaaS Shipping Software Supply Chain Management Technology Transportation Transportation, Logistics, Supply Chain and Storage Associate Air Freight Analytics Business And Industrial Business/Productivity Software Capital Cargo Insurance Cloud Software Customs Brokerage Data Enterprise Software Freight Forwarding Freight Service Global Trade Inter",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/jobs",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         }
       ]
     },
     "Accel Partners Management": {
-      "hasInternPosting": false,
+      "hasInternPosting": true,
       "careerUrl": "https://www.accel.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:31:06.805072+00:00",
-      "jobs": []
+      "lastChecked": "2026-12-11T01:37:28.867629+00:00",
+      "jobs": [
+        {
+          "title": "2027 Intern - PR & Communications Intern",
+          "description": "2027 Intern - PR & Communications Intern Frame.io Location: London, UK Posted: Today Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Medi",
+          "graduationDate": null,
+          "applyUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---PR---Communications-Intern_R173220?utm_source=Accel+job+board&utm_medium=getro.com&gh_src=Accel+job+board",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "2027 Intern - Business Development Representative (Adobe Sales Academy)",
+          "description": "2027 Intern - Business Development Representative (Adobe Sales Academy) Frame.io Location: Munich, Germany Compensation: EUR 44k-44k / year Posted: Today Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Indust",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/frame-io/jobs/102595004-2027-intern-business-development-representative-adobe-sales-academy#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Frame.io Location: Munich, Germany Compensation: EUR 44k-44k / year Posted: Today Internship Business And Industrial Com",
+          "description": "puter Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Sof",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/frame-io#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Med",
+          "description": "ia & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Comp",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        }
+      ]
     },
     "Accel London Management Limited": {
-      "hasInternPosting": false,
+      "hasInternPosting": true,
       "careerUrl": "https://www.accel.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:31:10.822635+00:00",
-      "jobs": []
+      "lastChecked": "2026-12-11T01:37:31.780703+00:00",
+      "jobs": [
+        {
+          "title": "2027 Intern - PR & Communications Intern",
+          "description": "2027 Intern - PR & Communications Intern Frame.io Location: London, UK Posted: Today Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Medi",
+          "graduationDate": null,
+          "applyUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---PR---Communications-Intern_R173220?utm_source=Accel+job+board&utm_medium=getro.com&gh_src=Accel+job+board",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "2027 Intern - Business Development Representative (Adobe Sales Academy)",
+          "description": "2027 Intern - Business Development Representative (Adobe Sales Academy) Frame.io Location: Munich, Germany Compensation: EUR 44k-44k / year Posted: Today Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Indust",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/frame-io/jobs/102595004-2027-intern-business-development-representative-adobe-sales-academy#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Frame.io Location: Munich, Germany Compensation: EUR 44k-44k / year Posted: Today Internship Business And Industrial Com",
+          "description": "puter Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Sof",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/frame-io#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Med",
+          "description": "ia & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Computing Video Internship Business And Industrial Computer Consumer Electronics Data Storage Enterprise Software Hardware iOS Media Media & Entertainment Mobile Multimedia and Design Software Platforms Software Software - Application Software - Infrastructure Software Development Storage Technology Technology And Comp",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/careers",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        }
+      ]
     },
     "Balderton Capital": {
       "hasInternPosting": true,
       "careerUrl": "https://www.balderton.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:31:31.799219+00:00",
+      "lastChecked": "2026-12-11T01:37:49.814130+00:00",
       "jobs": [
         {
           "title": "Matt Cooper",
@@ -826,42 +853,42 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:31:41.489007+00:00",
+      "lastChecked": "2026-12-11T01:37:57.668805+00:00",
       "jobs": []
     },
     "Altos Ventures Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:31:51.718057+00:00",
+      "lastChecked": "2026-12-11T01:39:11.082117+00:00",
       "jobs": []
     },
     "Bond": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:31:59.954941+00:00",
+      "lastChecked": "2026-12-11T01:39:17.882165+00:00",
       "jobs": []
     },
     "Addition": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:32:22.574080+00:00",
+      "lastChecked": "2026-12-11T01:39:41.806652+00:00",
       "jobs": []
     },
     "Redpoint Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:32:29.827467+00:00",
+      "lastChecked": "2026-12-11T01:39:48.604985+00:00",
       "jobs": []
     },
     "B Capital Group": {
       "hasInternPosting": true,
       "careerUrl": "https://www.bcapgroup.com/about/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:32:41.171596+00:00",
+      "lastChecked": "2026-12-11T01:40:04.939089+00:00",
       "jobs": [
         {
           "title": "Accacia 10 job s Seed Artificial Intelligence (AI) Greentech Real Estate Software Technology, Information and Internet Seed Artificial Intelligence (AI) Greentech Real Estate Software Technology, Info",
@@ -973,84 +1000,84 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:32:51.966540+00:00",
+      "lastChecked": "2026-12-11T01:40:12.995763+00:00",
       "jobs": []
     },
     "Columbia Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:33:08.938163+00:00",
+      "lastChecked": "2026-12-11T01:40:24.106585+00:00",
       "jobs": []
     },
     "Kaszek Management S.A.": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:33:20.751799+00:00",
+      "lastChecked": "2026-12-11T01:40:33.402788+00:00",
       "jobs": []
     },
     "Craft Ventures Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:33:31.116823+00:00",
+      "lastChecked": "2026-12-11T01:40:41.723680+00:00",
       "jobs": []
     },
     "Canaan Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:33:37.764284+00:00",
+      "lastChecked": "2026-12-11T01:40:51.945563+00:00",
       "jobs": []
     },
     "Matrix Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:33:48.286107+00:00",
+      "lastChecked": "2026-12-11T01:41:00.493103+00:00",
       "jobs": []
     },
     "Indigo Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.indigopartners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:33:50.110722+00:00",
+      "lastChecked": "2026-12-11T01:41:02.236899+00:00",
       "jobs": []
     },
     "Eclipse Ventures": {
       "hasInternPosting": false,
       "careerUrl": "https://www.eclipse.vc/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:33:56.675296+00:00",
+      "lastChecked": "2026-12-11T01:41:07.949127+00:00",
       "jobs": []
     },
     "Hedosophia Advisor Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:34:32.301832+00:00",
+      "lastChecked": "2026-12-11T01:41:37.003777+00:00",
       "jobs": []
     },
     "DFJ Growth": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:34:39.747213+00:00",
+      "lastChecked": "2026-12-11T01:41:46.125870+00:00",
       "jobs": []
     },
     "VR Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.vrmanagement.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:34:43.468485+00:00",
+      "lastChecked": "2026-12-11T01:41:49.458614+00:00",
       "jobs": []
     },
     "Qiming Venture Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.qimingvc.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:34:51.139200+00:00",
+      "lastChecked": "2026-12-11T01:42:04.182139+00:00",
       "jobs": [
         {
           "title": "QIMING VENTURE PARTNERS 2022 SUMMER INTERNSHIP——Summer Associate – T&C, Remote",
@@ -1154,177 +1181,112 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:35:00.314289+00:00",
+      "lastChecked": "2026-12-11T01:42:10.661758+00:00",
       "jobs": []
     },
     "Felicis Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:35:08.343124+00:00",
+      "lastChecked": "2026-12-11T01:42:18.497390+00:00",
       "jobs": []
     },
     "Menlo Ventures": {
-      "hasInternPosting": true,
+      "hasInternPosting": false,
       "careerUrl": "https://www.menlovc.com/join",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:35:21.985623+00:00",
-      "jobs": [
-        {
-          "title": "Associate General Counsel, B2B Enterprise",
-          "description": "Higgsfield AI Location: United Kingdom ; Remote Posted: Today Series B Mid-Senior Level Artificial Intelligence (AI) Business/Productivity Software Content and Publishing Data & Analytics Generative AI Infrastructure Internet Services IT Consulting and Outsourcing LLM Marketing Automation Media & Entertainment Media and Information Services (B2B) MLOps Multimedia and Design Software Science and Engineering Social Media Software Technology Video Video Editing Video Technology Series B Mid-Senior",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/companies/higgsfield-ai-2/jobs/102458550-associate-general-counsel-b2b-enterprise#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Higgsfield AI Location: United Kingdom ; Remote Posted: Today Series B Mid-Senior Level Artificial Intelligence (AI) Bus",
-          "description": "iness/Productivity Software Content and Publishing Data & Analytics Generative AI Infrastructure Internet Services IT Consulting and Outsourcing LLM Marketing Automation Media & Entertainment Media and Information Services (B2B) MLOps Multimedia and Design Software Science and Engineering Social Media Software Technology Video Video Editing Video Technology Series B Mid-Senior Level Artificial Intelligence (AI) Business/Productivity Software Content and Publishing Data & Analytics Generative AI",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/companies/higgsfield-ai-2#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Series B Mid-Senior Level Artificial Intelligence (AI) Business/Productivity Software Content and Publishing Data & Anal",
-          "description": "ytics Generative AI Infrastructure Internet Services IT Consulting and Outsourcing LLM Marketing Automation Media & Entertainment Media and Information Services (B2B) MLOps Multimedia and Design Software Science and Engineering Social Media Software Technology Video Video Editing Video Technology Series B Mid-Senior Level Artificial Intelligence (AI) Business/Productivity Software Content and Publishing Data & Analytics Generative AI Infrastructure Internet Services IT Consulting and Outsourcing",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Sales Manager",
-          "description": "Openrouter Location: United States ; Remote Compensation: USD 320,800-481,200 / year Posted: Today Mid-Senior Level Artificial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software Mid-Senior Level Artificial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software + 99 more View job",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/companies/openrouter-2/jobs/102452401-sales-manager#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Openrouter Location: United States ; Remote Compensation: USD 320,800-481,200 / year Posted: Today Mid-Senior Level Arti",
-          "description": "ficial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software Mid-Senior Level Artificial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/companies/openrouter-2#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level Artificial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software Mid-Senior",
-          "description": "Level Artificial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level Artificial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software",
-          "description": "",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level Artificial Intelligence (AI) Developer Tools Internet Machine Learning Marketplace Software + 99 more",
-          "description": "",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.menlovc.com/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        }
-      ]
+      "lastChecked": "2026-12-11T01:42:29.596250+00:00",
+      "jobs": []
     },
     "Benchmark Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:35:28.667183+00:00",
+      "lastChecked": "2026-12-11T01:42:38.921933+00:00",
       "jobs": []
     },
     "Greycroft": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:35:39.497301+00:00",
+      "lastChecked": "2026-12-11T01:42:48.703559+00:00",
       "jobs": []
     },
     "Momentum Capital Partners Alpha Advisor Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:35:50.238317+00:00",
+      "lastChecked": "2026-12-11T01:42:55.402595+00:00",
       "jobs": []
     },
     "Polaris Growth Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:35:59.887108+00:00",
+      "lastChecked": "2026-12-11T01:43:03.651059+00:00",
       "jobs": []
     },
     "K5 Global Advisor": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:36:09.467514+00:00",
+      "lastChecked": "2026-12-11T01:43:11.744960+00:00",
       "jobs": []
     },
     "Firstmark Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:36:18.058976+00:00",
+      "lastChecked": "2026-12-11T01:43:18.487438+00:00",
       "jobs": []
     },
     "Atreides Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:36:24.641010+00:00",
+      "lastChecked": "2026-12-11T01:43:24.582712+00:00",
       "jobs": []
     },
     "Madrona Venture Group": {
       "hasInternPosting": false,
       "careerUrl": "https://www.madrona.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:36:33.414436+00:00",
+      "lastChecked": "2026-12-11T01:43:28.153597+00:00",
       "jobs": []
     },
     "Fifth Wall Asset Management": {
       "hasInternPosting": false,
       "careerUrl": "https://fifthwall.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:36:36.525420+00:00",
+      "lastChecked": "2026-12-11T01:43:30.988426+00:00",
       "jobs": []
     },
     "Valar Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:36:44.652650+00:00",
+      "lastChecked": "2026-12-11T01:43:37.383862+00:00",
       "jobs": []
     },
     "Momentum Capital Partners Fund IV Advisor Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:36:54.565401+00:00",
+      "lastChecked": "2026-12-11T01:43:43.752407+00:00",
       "jobs": []
     },
     "Elevation Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.elevationcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:36:56.696715+00:00",
+      "lastChecked": "2026-12-11T01:43:45.613976+00:00",
       "jobs": []
     },
     "Column Group": {
       "hasInternPosting": true,
       "careerUrl": "https://www.thecolumngroup.com/join",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:37:09.449153+00:00",
+      "lastChecked": "2026-12-11T01:43:58.365499+00:00",
       "jobs": [
         {
           "title": "Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select...",
@@ -1356,63 +1318,63 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:37:18.808574+00:00",
+      "lastChecked": "2026-12-11T01:44:06.346870+00:00",
       "jobs": []
     },
     "Eight Roads GP": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:37:39.291386+00:00",
+      "lastChecked": "2026-12-11T01:44:21.338388+00:00",
       "jobs": []
     },
     "Nexus Ventures Advisors Private Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:37:48.721308+00:00",
+      "lastChecked": "2026-12-11T01:44:29.338967+00:00",
       "jobs": []
     },
     "Foundation Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:41:40.346542+00:00",
+      "lastChecked": "2026-12-11T01:48:21.102570+00:00",
       "jobs": []
     },
     "5Y Capital Management Limited": {
       "hasInternPosting": false,
       "careerUrl": "https://www.5ycap.com/about/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:41:55.676222+00:00",
+      "lastChecked": "2026-12-11T01:48:39.903156+00:00",
       "jobs": []
     },
     "Meritech Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:42:03.534447+00:00",
+      "lastChecked": "2026-12-11T01:48:46.362991+00:00",
       "jobs": []
     },
     "Versant Venture Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:42:12.425350+00:00",
+      "lastChecked": "2026-12-11T01:48:57.583040+00:00",
       "jobs": []
     },
     "Golden Sand River Digital": {
       "hasInternPosting": false,
       "careerUrl": "https://www.gsrventures.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:42:16.849824+00:00",
+      "lastChecked": "2026-12-11T01:49:02.967530+00:00",
       "jobs": []
     },
     "Qiming Global Management": {
       "hasInternPosting": true,
       "careerUrl": "https://www.qimingvc.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:42:24.594770+00:00",
+      "lastChecked": "2026-12-11T01:49:10.074692+00:00",
       "jobs": [
         {
           "title": "QIMING VENTURE PARTNERS 2022 SUMMER INTERNSHIP——Summer Associate – T&C, Remote",
@@ -1516,49 +1478,49 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:42:31.179655+00:00",
+      "lastChecked": "2026-12-11T01:49:16.551508+00:00",
       "jobs": []
     },
     "Mayfield Fund L.L.C. A Delaware Limited Liability": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:43:15.511239+00:00",
+      "lastChecked": "2026-12-11T01:49:47.699465+00:00",
       "jobs": []
     },
     "BRV Lotus Holdings Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:43:26.268963+00:00",
+      "lastChecked": "2026-12-11T01:49:55.676282+00:00",
       "jobs": []
     },
     "Breakthrough Energy Ventures": {
       "hasInternPosting": false,
       "careerUrl": "https://www.breakthroughenergy.org/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:43:28.296533+00:00",
+      "lastChecked": "2026-12-11T01:49:57.598127+00:00",
       "jobs": []
     },
     "Next Legacy Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:43:41.558429+00:00",
+      "lastChecked": "2026-12-11T01:50:10.503261+00:00",
       "jobs": []
     },
     "Union Square Ventures": {
       "hasInternPosting": true,
       "careerUrl": "https://www.usv.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:43:47.493439+00:00",
+      "lastChecked": "2026-12-11T01:50:16.789523+00:00",
       "jobs": [
         {
-          "title": "160 companies . 1,141 jobs . Re-shape your career.",
-          "description": "People Portfolio Writing Jobs People Portfolio Writing Jobs Union Square Ventures 817 Broadway, 14th Floor New York, NY 10003 160 companies . 1,141 jobs . Re-shape your career. Jobs Companies Talent Network Filter jobs by skills and more Sign in Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by Consider Pri",
+          "title": "160 companies . 1,133 jobs . Re-shape your career.",
+          "description": "People Portfolio Writing Jobs People Portfolio Writing Jobs Union Square Ventures 817 Broadway, 14th Floor New York, NY 10003 160 companies . 1,133 jobs . Re-shape your career. Jobs Companies Talent Network Filter jobs by skills and more Sign in Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by Consider Pri",
           "graduationDate": null,
           "applyUrl": "https://www.usv.com/",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
@@ -1591,61 +1553,301 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:44:00.904049+00:00",
+      "lastChecked": "2026-12-11T01:50:28.544294+00:00",
       "jobs": []
     },
     "HV Capital Manager GMBH": {
       "hasInternPosting": true,
       "careerUrl": "https://www.hvcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:44:07.101795+00:00",
+      "lastChecked": "2026-12-11T01:50:34.179718+00:00",
       "jobs": [
         {
-          "title": "Internship Strategy M&A (m/f/d)",
-          "description": "Internship Strategy M&A (m/f/d) Flip Location: Stuttgart, Germany ; Remote Posted: Today Internship Apps Artificial Intelligence (AI) Data & Analytics Messaging Mobile Mobile Apps Platform Science and Engineering Software Technology Internship Apps Artificial Intelligence (AI) Data & Analytics Messaging Mobile Mobile Apps Platform Science and Engineering Software Technology + 99 more",
+          "title": "Industriemechaniker m/w/d",
+          "description": "PowerUs Location: Esslingen, Germany Compensation: EUR 3,300-3,800 / month Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Service",
           "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/flip/jobs/102431794-internship-strategy-m-a-m-f-d#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568863-industriemechaniker-m-w-d#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Regional Field Sales Manager (Food Retail) | Südniedersachsen/Nordhessen (w/m/d)",
-          "description": "KoRo Location: Germany ; Remote Posted: Today Associate Commerce and Shopping Consumer Distribution Ecommerce Fitness and Wellness Food & Beverage Food & Drink Food and Beverage Services Food Delivery Food Processing Internet Retail Nutrition Retail Snack Food Specialty Retail Superfoods Transportation Associate Commerce and Shopping Consumer Distribution Ecommerce Fitness and Wellness Food & Beverage Food & Drink Food and Beverage Services Food Delivery Food Processing Internet Retail Nutrition",
+          "title": "PowerUs Location: Esslingen, Germany Compensation: EUR 3,300-3,800 / month Posted: Today Series A Associate Administrati",
+          "description": "ve Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Profes",
           "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/koro/jobs/102452862-regional-field-sales-manager-food-retail-sudniedersachsen-nordhessen-w-m-d#content",
-          "firstSeen": "2026-12-09",
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "KoRo Location: Germany ; Remote Posted: Today Associate Commerce and Shopping Consumer Distribution Ecommerce Fitness an",
-          "description": "d Wellness Food & Beverage Food & Drink Food and Beverage Services Food Delivery Food Processing Internet Retail Nutrition Retail Snack Food Specialty Retail Superfoods Transportation Associate Commerce and Shopping Consumer Distribution Ecommerce Fitness and Wellness Food & Beverage Food & Drink Food and Beverage Services Food Delivery Food Processing Internet Retail Nutrition Retail Snack Food Specialty Retail Superfoods Transportation + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/koro#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Associate Commerce and Shopping Consumer Distribution Ecommerce Fitness and Wellness Food & Beverage Food & Drink Food a",
-          "description": "nd Beverage Services Food Delivery Food Processing Internet Retail Nutrition Retail Snack Food Specialty Retail Superfoods Transportation Associate Commerce and Shopping Consumer Distribution Ecommerce Fitness and Wellness Food & Beverage Food & Drink Food and Beverage Services Food Delivery Food Processing Internet Retail Nutrition Retail Snack Food Specialty Retail Superfoods Transportation + 99 more",
+          "title": "Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Huma",
+          "description": "n Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet W",
           "graduationDate": null,
           "applyUrl": "https://jobs.hvcapital.com",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
-          "title": "Flip Location: Stuttgart, Germany ; Remote Posted: Today Internship Apps Artificial Intelligence (AI) Data & Analytics M",
-          "description": "essaging Mobile Mobile Apps Platform Science and Engineering Software Technology Internship Apps Artificial Intelligence (AI) Data & Analytics Messaging Mobile Mobile Apps Platform Science and Engineering Software Technology + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/flip#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Internship Apps Artificial Intelligence (AI) Data & Analytics Messaging Mobile Mobile Apps Platform Science and Engineer",
-          "description": "ing Software Technology Internship Apps Artificial Intelligence (AI) Data & Analytics Messaging Mobile Mobile Apps Platform Science and Engineering Software Technology + 99 more",
+          "title": "Technology, Information and Internet",
+          "description": "",
           "graduationDate": null,
           "applyUrl": "https://jobs.hvcapital.com",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker (m/w/d)",
+          "description": "PowerUs Compensation: EUR 3,300-3,500 / month Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Huma",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568862-industriemechaniker-m-w-d#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Compensation: EUR 3,300-3,500 / month Posted: Today Series A Associate Administrative Services Application Softw",
+          "description": "are Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Sc",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Womelsdorf, PA, USA Posted: Today Series A Associate Administrative Services Application Software Busi",
+          "description": "ness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science an",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "CNC-Dreher / Zerspanungsmechaniker / Industriemechaniker (m/w/d) - Schwerpunkt Einzelfertigung & Betriebsmittelbau",
+          "description": "PowerUs Location: 8862 Allgau, Austria ; Leutkirch im Allgäu, Germany ; Isny im Allgäu, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Bu",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568861-cnc-dreher-zerspanungsmechaniker-industriemechaniker-m-w-d-schwerpunkt-einzelfertigung-betriebsmittelbau#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: 8862 Allgau, Austria ; Leutkirch im Allgäu, Germany ; Isny im Allgäu, Germany Posted: Today Series A E",
+          "description": "ntry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical En",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Hu",
+          "description": "man Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Intern",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Zerspanungsmechaniker / Industriemechaniker (m/w/d) für 3- und 5-Achs-Fräsmaschinen",
+          "description": "PowerUs Location: Hövelhof, Germany Posted: Today Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Servic",
+          "graduationDate": null,
+          "applyUrl": "https://powerus.de/job/zerspanungsmechaniker-industriemechaniker-m-w-d-fuer-3-und-5-achs-fraesmaschinen-69d6fa1ed4b6242ec8017e00?utm_source=HV+Capital+job+board&utm_medium=getro.com&gh_src=HV+Capital+job+board",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Hövelhof, Germany Posted: Today Series A Administrative Services Application Software Business Product",
+          "description": "s & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technolo",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resource",
+          "description": "s Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Hamm, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business",
+          "description": "Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and E",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker / Mechatroniker / Anlagenmechaniker (m/w/d) Schwerpunkt Montage von Maschinen & Baugruppen im Innendienst",
+          "description": "PowerUs Location: Rödermark, Germany Posted: Today Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Servi",
+          "graduationDate": null,
+          "applyUrl": "https://powerus.de/job/industriemechaniker-mechatroniker-anlagenmechaniker-m-w-d-schwerpunkt-montage-von-maschinen-baugruppen-im-innendienst-69d84ca33bd0e6b622a18429?utm_source=HV+Capital+job+board&utm_medium=getro.com&gh_src=HV+Capital+job+board",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Rödermark, Germany Posted: Today Series A Administrative Services Application Software Business Produc",
+          "description": "ts & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technol",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker / Mechatroniker / Anlagenmechaniker / Montagemechaniker / Anlagenmonteur (m/w/d) Schwerpunkt Vormontage",
+          "description": "PowerUs Location: Rödermark, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Res",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568855-industriemechaniker-mechatroniker-anlagenmechaniker-montagemechaniker-anlagenmonteur-m-w-d-schwerpunkt-vormontage#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Rödermark, Germany Posted: Today Series A Entry Level Administrative Services Application Software Bus",
+          "description": "iness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker Fördertechnik (m/w/d)",
+          "description": "PowerUs Location: Heiligenhaus, Germany Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Reso",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568857-industriemechaniker-fordertechnik-m-w-d#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Heiligenhaus, Germany Posted: Today Series A Associate Administrative Services Application Software Bu",
+          "description": "siness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Rohrschlosser / Industriemechaniker (m/w/d) in Oberhausen",
+          "description": "PowerUs Location: Oberhausen, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Re",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568854-rohrschlosser-industriemechaniker-m-w-d-in-oberhausen#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Oberhausen, Germany Posted: Today Series A Entry Level Administrative Services Application Software Bu",
+          "description": "siness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Scienc",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Remscheid, Germany Posted: Today Series A Administrative Services Application Software Business Produc",
+          "description": "ts & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technol",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: 91 Gremsdorf, Germany Posted: Today Series A Associate Administrative Services Application Software Bu",
+          "description": "siness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Maschinenschlosser / Industriemechaniker (m/w/d)",
+          "description": "PowerUs Location: Oberhausen, Germany Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resour",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568853-maschinenschlosser-industriemechaniker-m-w-d#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Oberhausen, Germany Posted: Today Series A Associate Administrative Services Application Software Busi",
+          "description": "ness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science an",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Pfullendorf, Germany Posted: Today Series A Administrative Services Application Software Business Prod",
+          "description": "ucts & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Techn",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Singen, Germany Compensation: EUR 20+ / hour Posted: Today Series A Associate Administrative Services",
+          "description": "Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Servi",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: 91 Gremsdorf, Germany Posted: Today Series A Administrative Services Application Software Business Pro",
+          "description": "ducts & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Tech",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Fuldabrück, Germany Compensation: EUR 2,600-3,100 / month Posted: Today Series A Entry Level Administr",
+          "description": "ative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform P",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker (m/w/d) - Schwerpunkt Land und Baumaschinenmechaniker",
+          "description": "PowerUs Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C)",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568846-industriemechaniker-m-w-d-schwerpunkt-land-und-baumaschinenmechaniker#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human",
+          "description": "Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Infor",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker (m/w/d) Zerspanung",
+          "description": "PowerUs Location: Leinfelden-Echterdingen, Germany Posted: Today Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Inf",
+          "graduationDate": null,
+          "applyUrl": "https://powerus.de/job/industriemechaniker-m-w-d-zerspanung-6a4da1562ad24a445a1ce47f?utm_source=HV+Capital+job+board&utm_medium=getro.com&gh_src=HV+Capital+job+board",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Leinfelden-Echterdingen, Germany Posted: Today Series A Administrative Services Application Software B",
+          "description": "usiness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engin",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker/-in für Pumpen- und Dichtungstechnik (m/w/d)",
+          "description": "PowerUs Location: Bünde, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resourc",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102568844-industriemechaniker-in-fur-pumpen-und-dichtungstechnik-m-w-d#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Bünde, Germany Posted: Today Series A Entry Level Administrative Services Application Software Busines",
+          "description": "s Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         }
       ]
@@ -1654,7 +1856,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.highlandeurope.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:44:13.557010+00:00",
+      "lastChecked": "2026-12-11T01:50:40.261059+00:00",
       "jobs": [
         {
           "title": "Exciting roles in the Highland Europe portfolio",
@@ -1694,14 +1896,14 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.foresitecapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:44:17.873958+00:00",
+      "lastChecked": "2026-12-11T01:50:44.115874+00:00",
       "jobs": [
         {
-          "title": "Career Opportunities: 74 companies . 909 jobs .",
-          "description": "Strategy Portfolio People Careers News Blog Contact Us Home Strategy Portfolio People Careers News Blog Contact Us Foresite Labs Investor Login Terms Privacy Policy Career Opportunities: 74 companies . 909 jobs . Jobs Companies Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by",
+          "title": "Career Opportunities: 74 companies . 910 jobs .",
+          "description": "Strategy Portfolio People Careers News Blog Contact Us Home Strategy Portfolio People Careers News Blog Contact Us Foresite Labs Investor Login Terms Privacy Policy Career Opportunities: 74 companies . 910 jobs . Jobs Companies Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by",
           "graduationDate": null,
           "applyUrl": "https://www.foresitecapital.com/",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
@@ -1734,63 +1936,63 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:44:26.902590+00:00",
+      "lastChecked": "2026-12-11T01:50:52.005471+00:00",
       "jobs": []
     },
     "Foundry Group": {
       "hasInternPosting": false,
       "careerUrl": "https://www.foundrygroup.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:44:28.987468+00:00",
+      "lastChecked": "2026-12-11T01:50:54.136282+00:00",
       "jobs": []
     },
     "Signalfire": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:44:38.494640+00:00",
+      "lastChecked": "2026-12-11T01:51:01.789822+00:00",
       "jobs": []
     },
     "MPM Bioimpact": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:44:52.617489+00:00",
+      "lastChecked": "2026-12-11T01:51:14.698911+00:00",
       "jobs": []
     },
     "83north 2017": {
       "hasInternPosting": false,
       "careerUrl": "https://www.83north.com/open-positions",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:45:10.553776+00:00",
+      "lastChecked": "2026-12-11T01:51:30.997747+00:00",
       "jobs": []
     },
     "Emergence Equity Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:45:19.548322+00:00",
+      "lastChecked": "2026-12-11T01:51:38.720980+00:00",
       "jobs": []
     },
     "DCM": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:45:29.088710+00:00",
+      "lastChecked": "2026-12-11T01:51:46.783975+00:00",
       "jobs": []
     },
     "Forerunner Ventures Management": {
       "hasInternPosting": true,
       "careerUrl": "https://www.forerunnerventures.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:45:36.064604+00:00",
+      "lastChecked": "2026-12-11T01:51:53.733729+00:00",
       "jobs": [
         {
-          "title": "78 companies . 3,104 jobs . Bring your insights.",
-          "description": "About us Our investments Our ideas 78 companies . 3,104 jobs . Bring your insights. Jobs Companies Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by Consider Privacy Terms Substack LinkedIn X Media inquiry © 2026 Contact us Privacy Policy Send us your pitch FAQ Content Index C",
+          "title": "78 companies . 3,062 jobs . Bring your insights.",
+          "description": "About us Our investments Our ideas 78 companies . 3,062 jobs . Bring your insights. Jobs Companies Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by Consider Privacy Terms Substack LinkedIn X Media inquiry © 2026 Contact us Privacy Policy Send us your pitch FAQ Content Index C",
           "graduationDate": null,
           "applyUrl": "https://www.forerunnerventures.com/",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
@@ -1823,22 +2025,70 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.georgian.io/careers",
       "status": "ok",
-      "lastChecked": "2026-12-09T23:45:40.116321+00:00",
+      "lastChecked": "2026-12-11T01:51:57.568781+00:00",
       "jobs": [
         {
+          "title": "Sr. Field Marketing Manager - California",
+          "description": "Chainguard Location: United States ; Remote Compensation: USD 140k-165k / year + Equity Posted: Today Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Develop",
+          "graduationDate": null,
+          "applyUrl": "https://careers.georgian.io/companies/chainguard/jobs/102556969-sr-field-marketing-manager-california#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Chainguard Location: United States ; Remote Compensation: USD 140k-165k / year + Equity Posted: Today Mid-Senior Level B",
+          "description": "usiness/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security",
+          "graduationDate": null,
+          "applyUrl": "https://careers.georgian.io/companies/chainguard#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity D",
+          "description": "eveloper Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure",
+          "graduationDate": null,
+          "applyUrl": "https://careers.georgian.io/jobs",
+          "firstSeen": "2026-12-08",
+          "source": "scraper"
+        },
+        {
+          "title": "Social Media Content Strategist - IG (Contract)",
+          "description": "Replit Location: Foster City, CA, USA Compensation: USD 85-100 / hour Posted: Today Associate Agentic AI Artificial Intelligence (AI) Cloud Computing Data & Analytics Developer Tools Enterprise Software Identity Management Internet Services Internet Software Platform Privacy and Security Science and Engineering Software Software Development Software Development Applications Technology Associate Agentic AI Artificial Intelligence (AI) Cloud Computing Data & Analytics Developer Tools Enterprise So",
+          "graduationDate": null,
+          "applyUrl": "https://careers.georgian.io/companies/replit-2/jobs/102549701-social-media-content-strategist-ig-contract#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Replit Location: Foster City, CA, USA Compensation: USD 85-100 / hour Posted: Today Associate Agentic AI Artificial Inte",
+          "description": "lligence (AI) Cloud Computing Data & Analytics Developer Tools Enterprise Software Identity Management Internet Services Internet Software Platform Privacy and Security Science and Engineering Software Software Development Software Development Applications Technology Associate Agentic AI Artificial Intelligence (AI) Cloud Computing Data & Analytics Developer Tools Enterprise Software Identity Management Internet Services Internet Software Platform Privacy and Security Science and Engineering Sof",
+          "graduationDate": null,
+          "applyUrl": "https://careers.georgian.io/companies/replit-2#content",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
+          "title": "Associate Agentic AI Artificial Intelligence (AI) Cloud Computing Data & Analytics Developer Tools Enterprise Software I",
+          "description": "dentity Management Internet Services Internet Software Platform Privacy and Security Science and Engineering Software Software Development Software Development Applications Technology Associate Agentic AI Artificial Intelligence (AI) Cloud Computing Data & Analytics Developer Tools Enterprise Software Identity Management Internet Services Internet Software Platform Privacy and Security Science and Engineering Software Software Development Software Development Applications Technology + 99 more",
+          "graduationDate": null,
+          "applyUrl": "https://careers.georgian.io/jobs",
+          "firstSeen": "2026-12-11",
+          "source": "scraper"
+        },
+        {
           "title": "Software Engineer, Sustaining (Temp Employee)",
-          "description": "Chainguard Location: United States ; Remote Compensation: USD 77-88 / hour + Equity Posted: Today Entry Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Tech",
+          "description": "Chainguard Location: United States ; Remote Compensation: USD 77-88 / hour + Equity Posted: 1 day Entry Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Tech",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard/jobs/102469376-software-engineer-sustaining-temp-employee#content",
           "firstSeen": "2026-12-09",
           "source": "scraper"
         },
         {
-          "title": "Chainguard Location: United States ; Remote Compensation: USD 77-88 / hour + Equity Posted: Today Entry Level Business/P",
+          "title": "Chainguard Location: United States ; Remote Compensation: USD 77-88 / hour + Equity Posted: 1 day Entry Level Business/P",
           "description": "roductivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Entry Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard#content",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
@@ -1851,18 +2101,18 @@
         },
         {
           "title": "Business Development Representative - Nordics",
-          "description": "Chainguard Location: Sweden ; Remote Posted: Today Associate Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Associate Business/Productivity Software C",
+          "description": "Chainguard Location: Sweden ; Remote Posted: 1 day Associate Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Associate Business/Productivity Software C",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard/jobs/102469370-business-development-representative-nordics#content",
           "firstSeen": "2026-12-09",
           "source": "scraper"
         },
         {
-          "title": "Chainguard Location: Sweden ; Remote Posted: Today Associate Business/Productivity Software Cloud Cloud Infrastructure C",
+          "title": "Chainguard Location: Sweden ; Remote Posted: 1 day Associate Business/Productivity Software Cloud Cloud Infrastructure C",
           "description": "loud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Associate Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Te",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard#content",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
@@ -1875,18 +2125,18 @@
         },
         {
           "title": "Associate Data Scientist - Modeling, Analytics & Pipelines",
-          "description": "Aera Technology Location: Pune, Maharashtra, India Posted: Today Associate Analytics Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Cloud Computing Cloud Software Data & Analytics Data Science Data Visualization Decision Intelligence Deep Learning Developer Platform Enterprise Software Finance Internet Services IT Management Machine Learning Platform Procurement SaaS Sales Science and Engineering Software Software De",
+          "description": "Aera Technology Location: Pune, Maharashtra, India Posted: 1 day Associate Analytics Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Cloud Computing Cloud Software Data & Analytics Data Science Data Visualization Decision Intelligence Deep Learning Developer Platform Enterprise Software Finance Internet Services IT Management Machine Learning Platform Procurement SaaS Sales Science and Engineering Software Software De",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/aera-technology/jobs/102447204-associate-data-scientist-modeling-analytics-pipelines#content",
           "firstSeen": "2026-12-09",
           "source": "scraper"
         },
         {
-          "title": "Aera Technology Location: Pune, Maharashtra, India Posted: Today Associate Analytics Application Software Artificial Int",
+          "title": "Aera Technology Location: Pune, Maharashtra, India Posted: 1 day Associate Analytics Application Software Artificial Int",
           "description": "elligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Cloud Computing Cloud Software Data & Analytics Data Science Data Visualization Decision Intelligence Deep Learning Developer Platform Enterprise Software Finance Internet Services IT Management Machine Learning Platform Procurement SaaS Sales Science and Engineering Software Software Development Supply Chain Analytics Supply Chain Management Supply Chain Optimization Supply Chain Planning Technology Tran",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/aera-technology#content",
-          "firstSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
           "source": "scraper"
         },
         {
@@ -1894,46 +2144,6 @@
           "description": "ness/Productivity Software Cloud Computing Cloud Software Data & Analytics Data Science Data Visualization Decision Intelligence Deep Learning Developer Platform Enterprise Software Finance Internet Services IT Management Machine Learning Platform Procurement SaaS Sales Science and Engineering Software Software Development Supply Chain Analytics Supply Chain Management Supply Chain Optimization Supply Chain Planning Technology Transportation Associate Analytics Application Software Artificial In",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/jobs",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Enterprise Sales Engineer - DACH",
-          "description": "Chainguard Location: Germany ; Remote Posted: 1 day Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Producti",
-          "graduationDate": null,
-          "applyUrl": "https://careers.georgian.io/companies/chainguard/jobs/102311524-enterprise-sales-engineer-dach#content",
-          "firstSeen": "2026-12-08",
-          "source": "scraper"
-        },
-        {
-          "title": "Chainguard Location: Germany ; Remote Posted: 1 day Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastr",
-          "description": "ucture Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software",
-          "graduationDate": null,
-          "applyUrl": "https://careers.georgian.io/companies/chainguard#content",
-          "firstSeen": "2026-12-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity D",
-          "description": "eveloper Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure",
-          "graduationDate": null,
-          "applyUrl": "https://careers.georgian.io/jobs",
-          "firstSeen": "2026-12-08",
-          "source": "scraper"
-        },
-        {
-          "title": "Enterprise Business Development Representative, West",
-          "description": "Chainguard Location: Washington, DC, USA ; Remote Compensation: USD 100k-100k / year + Equity Posted: 1 day Entry Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Develo",
-          "graduationDate": null,
-          "applyUrl": "https://careers.georgian.io/companies/chainguard/jobs/102311521-enterprise-business-development-representative-west#content",
-          "firstSeen": "2026-12-08",
-          "source": "scraper"
-        },
-        {
-          "title": "Chainguard Location: Washington, DC, USA ; Remote Compensation: USD 100k-100k / year + Equity Posted: 1 day Entry Level",
-          "description": "Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Entry Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cyb",
-          "graduationDate": null,
-          "applyUrl": "https://careers.georgian.io/companies/chainguard#content",
           "firstSeen": "2026-12-09",
           "source": "scraper"
         },
@@ -1967,7 +2177,7 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-09T23:45:49.913413+00:00",
+      "lastChecked": "2026-12-11T01:52:04.185387+00:00",
       "jobs": []
     }
   }
