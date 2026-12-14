@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-13T00:44:53.336255+00:00",
-  "internCount": 23,
+  "lastUpdated": "2026-12-14T00:30:19.097881+00:00",
+  "internCount": 21,
   "firms": {
     "Sequoia Capital Operations": {
       "hasInternPosting": true,
       "careerUrl": "https://www.sequoiacap.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:23:20.965864+00:00",
+      "lastChecked": "2026-12-14T00:08:03.564257+00:00",
       "jobs": [
         {
           "title": "Make a dent in the world",
@@ -46,16 +46,8 @@
       "hasInternPosting": true,
       "careerUrl": "https://a16z.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:23:27.508822+00:00",
+      "lastChecked": "2026-12-14T00:08:09.881891+00:00",
       "jobs": [
-        {
-          "title": "Product Manager Intern 2027 (USA)",
-          "description": "Pinterest Product Manager Intern 2027 (USA) San Francisco, CA, US · Posted a day ago Consumer · IPO · 1,000–5,000 employees Apply Interested",
-          "graduationDate": null,
-          "applyUrl": "https://a16z.com/jobs/pinterest/8443069--product-manager-intern-2027-usa",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
         {
           "title": "Filter jobs by role and more",
           "description": "Roles Search roles Location Search locations Company Stage Select… Focus Areas Search focus areas Internships only Remote options All jobs Salary Any Posted Anytime",
@@ -78,240 +70,63 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:23:37.862089+00:00",
+      "lastChecked": "2026-12-14T00:08:19.754610+00:00",
       "jobs": []
     },
     "Encap Investments": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:23:52.044494+00:00",
+      "lastChecked": "2026-12-14T00:09:03.481376+00:00",
       "jobs": []
     },
     "Lightspeed Venture Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:24:03.590929+00:00",
+      "lastChecked": "2026-12-14T00:09:12.718161+00:00",
       "jobs": []
     },
     "New Enterprise Associates": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:24:22.901481+00:00",
+      "lastChecked": "2026-12-14T00:09:38.755270+00:00",
       "jobs": []
     },
     "Accel Management": {
-      "hasInternPosting": true,
+      "hasInternPosting": false,
       "careerUrl": "https://www.accel.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:24:27.647085+00:00",
-      "jobs": [
-        {
-          "title": "QMC Telecom International",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Business Analysis Intern, Winter 2027",
-          "description": "",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac/jobs/102836633-business-analysis-intern-winter-2027#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Analista Fiscal Sênior",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more View job",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2/jobs/102837202-analista-fiscal-senior#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network H",
-          "description": "ardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Analista de Contas a Receber e Faturamento Sênior",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more View job",
-          "graduationDate": null,
-          "applyUrl": "https://br.linkedin.com/jobs/view/analista-de-contas-a-receber-e-faturamento-s%C3%AAnior-at-qmc-telecom-international-4501532285?utm_source=Accel+job+board&utm_medium=getro.com&gh_src=Accel+job+board",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Hardware Mobile Network Hardware",
-          "description": "Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And In",
-          "description": "dustrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivity Softwar",
-          "description": "e Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Busin",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Technology, Information and Internet",
-          "description": "",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Internship AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "description": "Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Internship AdTech Advertising Anal",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Internship AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productiv",
-          "description": "ity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Internship AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Busines",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Canada Posted: Today Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Busine",
-          "description": "ss And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analytics Artificial",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivit",
-          "description": "y Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business An",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Director AdTech Advertising Analytics Artificial Intelligence (AI) B",
-          "description": "ig Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analyti",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data B",
-          "description": "usiness And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Inte",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Quebec City, QC, Canada Posted: Today Senior AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "description": "Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytic",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivity",
-          "description": "Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And In",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big",
-          "description": "Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytics Ar",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Mid-Senior Level AdTech Advertising Analytics Artificial Intelligenc",
-          "description": "e (AI) Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Adv",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Pro",
-          "description": "ductivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Canada Posted: Today Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big Dat",
-          "description": "a Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Advertising Analy",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Toronto, ON, Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Bu",
-          "description": "siness And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intel",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        }
-      ]
+      "lastChecked": "2026-12-14T00:09:43.047425+00:00",
+      "jobs": []
     },
     "Cobalt Investment Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.cobaltlp.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:24:32.827638+00:00",
+      "lastChecked": "2026-12-14T00:09:48.895958+00:00",
       "jobs": []
     },
     "Founders Fund": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:24:49.447827+00:00",
+      "lastChecked": "2026-12-14T00:10:04.151646+00:00",
       "jobs": []
     },
     "Index Ventures SA": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:25:03.698415+00:00",
+      "lastChecked": "2026-12-14T00:10:17.452712+00:00",
       "jobs": []
     },
     "Bessemer Venture Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.bvp.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:25:10.125718+00:00",
+      "lastChecked": "2026-12-14T00:10:23.949409+00:00",
       "jobs": [
         {
           "title": "Portfolio Careers",
@@ -351,63 +166,63 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:25:19.917397+00:00",
+      "lastChecked": "2026-12-14T00:10:31.570734+00:00",
       "jobs": []
     },
     "Impresa Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:25:26.551801+00:00",
+      "lastChecked": "2026-12-14T00:10:38.031272+00:00",
       "jobs": []
     },
     "Khosla Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:25:37.251533+00:00",
+      "lastChecked": "2026-12-14T00:10:49.066116+00:00",
       "jobs": []
     },
     "Angellist Advisors": {
       "hasInternPosting": false,
       "careerUrl": "https://www.angellist.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:25:42.344791+00:00",
+      "lastChecked": "2026-12-14T00:10:54.600541+00:00",
       "jobs": []
     },
     "Flagship Pioneering": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:25:50.985078+00:00",
+      "lastChecked": "2026-12-14T00:11:01.763782+00:00",
       "jobs": []
     },
     "Banyan Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:26:11.380437+00:00",
+      "lastChecked": "2026-12-14T00:11:20.326193+00:00",
       "jobs": []
     },
     "Spark Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:26:21.620731+00:00",
+      "lastChecked": "2026-12-14T00:11:30.256870+00:00",
       "jobs": []
     },
     "Ribbit Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:26:34.488656+00:00",
+      "lastChecked": "2026-12-14T00:11:41.163396+00:00",
       "jobs": []
     },
     "Y Combinator": {
       "hasInternPosting": true,
       "careerUrl": "https://www.ycombinator.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:26:39.362867+00:00",
+      "lastChecked": "2026-12-14T00:11:44.721580+00:00",
       "jobs": [
         {
           "title": "Internships",
@@ -431,29 +246,29 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.racap.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:26:43.751306+00:00",
+      "lastChecked": "2026-12-14T00:11:49.355078+00:00",
       "jobs": []
     },
     "Sapphire Ventures": {
       "hasInternPosting": true,
       "careerUrl": "https://sapphireventures.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:26:50.129392+00:00",
+      "lastChecked": "2026-12-14T00:11:55.759596+00:00",
       "jobs": [
         {
           "title": "Lead Product Manager, Primacy",
-          "description": "Current Location: New York, NY, USA Compensation: USD 180k-250k / year + Equity Posted: Today Series A Mid-Senior Level Banking Finance Financial Services Fintech Internet News Payments Web Hosting Series A Mid-Senior Level Banking Finance Financial Services Fintech Internet News Payments Web Hosting + 99 more View job",
+          "description": "Current Location: New York, NY, USA Compensation: USD 180k-250k / year + Equity Posted: 1 day Series A Mid-Senior Level Banking Finance Financial Services Fintech Internet News Payments Web Hosting Series A Mid-Senior Level Banking Finance Financial Services Fintech Internet News Payments Web Hosting + 99 more View job",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/companies/current/jobs/102830771-lead-product-manager-primacy#content",
           "firstSeen": "2026-12-13",
           "source": "scraper"
         },
         {
-          "title": "Current Location: New York, NY, USA Compensation: USD 180k-250k / year + Equity Posted: Today Series A Mid-Senior Level",
+          "title": "Current Location: New York, NY, USA Compensation: USD 180k-250k / year + Equity Posted: 1 day Series A Mid-Senior Level",
           "description": "Banking Finance Financial Services Fintech Internet News Payments Web Hosting Series A Mid-Senior Level Banking Finance Financial Services Fintech Internet News Payments Web Hosting + 99 more",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/companies/current#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -482,18 +297,18 @@
         },
         {
           "title": "Support Analyst (Innovations Department)",
-          "description": "Creatio Location: Remote Posted: Today Private Equity Entry Level Agentic AI Artificial Intelligence (AI) Automation Automation/Workflow Software BPM Business Process Automation (BPA) Business Process Management Business/Productivity Software Cloud Cloud Computing CRM Customer Experience Customer Relationship Management Customer Service Data & Analytics Developer Tools Enterprise Software ERP Integration Internet Services Marketing Automation Platform SaaS Sales & Marketing Sales Automation Soft",
+          "description": "Creatio Location: Remote Posted: 1 day Private Equity Entry Level Agentic AI Artificial Intelligence (AI) Automation Automation/Workflow Software BPM Business Process Automation (BPA) Business Process Management Business/Productivity Software Cloud Cloud Computing CRM Customer Experience Customer Relationship Management Customer Service Data & Analytics Developer Tools Enterprise Software ERP Integration Internet Services Marketing Automation Platform SaaS Sales & Marketing Sales Automation Soft",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/companies/creatio/jobs/102821730-support-analyst-innovations-department#content",
           "firstSeen": "2026-12-13",
           "source": "scraper"
         },
         {
-          "title": "Creatio Location: Remote Posted: Today Private Equity Entry Level Agentic AI Artificial Intelligence (AI) Automation Aut",
+          "title": "Creatio Location: Remote Posted: 1 day Private Equity Entry Level Agentic AI Artificial Intelligence (AI) Automation Aut",
           "description": "omation/Workflow Software BPM Business Process Automation (BPA) Business Process Management Business/Productivity Software Cloud Cloud Computing CRM Customer Experience Customer Relationship Management Customer Service Data & Analytics Developer Tools Enterprise Software ERP Integration Internet Services Marketing Automation Platform SaaS Sales & Marketing Sales Automation Software Software Development Private Equity Entry Level Agentic AI Artificial Intelligence (AI) Automation Automation/Workf",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/companies/creatio#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -506,18 +321,18 @@
         },
         {
           "title": "Principal Product Marketing Manager, Solutions",
-          "description": "Intercom Location: San Francisco, CA, USA Compensation: USD 220k-248k / year + Equity Posted: Today Senior AI Apps Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Chat Bots Communication Software CRM Customer Engagement Customer Experience Customer Feedback Customer Relationship Management Customer Service Customer Support CX Data & Analytics Enterprise Software Generative AI Helpdesk Internet Services Live Chat Marketing Marketing Analytics Marketing Automati",
+          "description": "Intercom Location: San Francisco, CA, USA Compensation: USD 220k-248k / year + Equity Posted: 1 day Senior AI Apps Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Chat Bots Communication Software CRM Customer Engagement Customer Experience Customer Feedback Customer Relationship Management Customer Service Customer Support CX Data & Analytics Enterprise Software Generative AI Helpdesk Internet Services Live Chat Marketing Marketing Analytics Marketing Automati",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/companies/intercom/jobs/102819963-principal-product-marketing-manager-solutions#content",
           "firstSeen": "2026-12-13",
           "source": "scraper"
         },
         {
-          "title": "Intercom Location: San Francisco, CA, USA Compensation: USD 220k-248k / year + Equity Posted: Today Senior AI Apps Artif",
+          "title": "Intercom Location: San Francisco, CA, USA Compensation: USD 220k-248k / year + Equity Posted: 1 day Senior AI Apps Artif",
           "description": "icial Intelligence (AI) Business And Industrial Business/Productivity Software Chat Bots Communication Software CRM Customer Engagement Customer Experience Customer Feedback Customer Relationship Management Customer Service Customer Support CX Data & Analytics Enterprise Software Generative AI Helpdesk Internet Services Live Chat Marketing Marketing Analytics Marketing Automation Media and Information Services (B2B) Messaging Messaging and Telecommunications Mobile Platform Professional Services",
           "graduationDate": null,
           "applyUrl": "https://sapphireventures.com/companies/intercom#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -534,56 +349,56 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:27:01.378212+00:00",
+      "lastChecked": "2026-12-14T00:12:05.674173+00:00",
       "jobs": []
     },
     "Altimeter Capital Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:27:07.975955+00:00",
+      "lastChecked": "2026-12-14T00:12:12.186067+00:00",
       "jobs": []
     },
     "Arch Venture Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.archventure.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:27:20.206009+00:00",
+      "lastChecked": "2026-12-14T00:12:23.148217+00:00",
       "jobs": []
     },
     "IDG Capital Fund Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:27:39.939627+00:00",
+      "lastChecked": "2026-12-14T00:12:41.881240+00:00",
       "jobs": []
     },
     "Bain Capital Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:27:56.023814+00:00",
+      "lastChecked": "2026-12-14T00:12:58.530474+00:00",
       "jobs": []
     },
     "Greenoaks Capital": {
       "hasInternPosting": false,
       "careerUrl": "https://greenoakscap.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:27:59.004712+00:00",
+      "lastChecked": "2026-12-14T00:13:01.011467+00:00",
       "jobs": []
     },
     "Matrix Partners China Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:28:17.295113+00:00",
+      "lastChecked": "2026-12-14T00:13:17.110315+00:00",
       "jobs": []
     },
     "Greylock Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://greylock.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:28:25.930209+00:00",
+      "lastChecked": "2026-12-14T00:13:24.950802+00:00",
       "jobs": [
         {
           "title": "Search jobs Internships only Remote only",
@@ -639,21 +454,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:28:41.834608+00:00",
+      "lastChecked": "2026-12-14T00:13:39.744245+00:00",
       "jobs": []
     },
     "Oak Hcft Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:28:52.700813+00:00",
+      "lastChecked": "2026-12-14T00:13:49.804608+00:00",
       "jobs": []
     },
     "FTV Capital": {
       "hasInternPosting": true,
       "careerUrl": "https://www.ftvcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:28:56.005083+00:00",
+      "lastChecked": "2026-12-14T00:13:53.167897+00:00",
       "jobs": [
         {
           "title": "Growth Equity Pioneers and Partners",
@@ -669,22 +484,46 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.8vc.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:29:03.077056+00:00",
+      "lastChecked": "2026-12-14T00:13:59.261909+00:00",
       "jobs": [
         {
-          "title": "Sr. Counsel, Datacenter Development & Infrastructure",
-          "description": "X.ai Location: Hawthorne, CA, USA Compensation: USD 235k-305k / year + Equity Posted: Today Senior Application Software Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Sc",
+          "title": "Manager, Supply Chain - New Supercomputer Deployment",
+          "description": "X.ai Location: kopernik shores, tx, usa Posted: Today Mid-Senior Level Application Software Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Softwa",
           "graduationDate": null,
-          "applyUrl": "https://jobs.8vc.com/companies/x-ai/jobs/102826751-sr-counsel-datacenter-development-infrastructure#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://jobs.8vc.com/companies/x-ai/jobs/102857656-manager-supply-chain-new-supercomputer-deployment#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "X.ai Location: Hawthorne, CA, USA Compensation: USD 235k-305k / year + Equity Posted: Today Senior Application Software",
-          "description": "Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technology Virtual Assistant Senior Application Software Artificial Intelligence (AI) Bus",
+          "title": "X.ai Location: kopernik shores, tx, usa Posted: Today Mid-Senior Level Application Software Artificial Intelligence (AI)",
+          "description": "Business And Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technology Virtual Assistant Mid-Senior Level Application Software Artificial Intelligence (AI) Business And Industria",
           "graduationDate": null,
           "applyUrl": "https://jobs.8vc.com/companies/x-ai#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Mid-Senior Level Application Software Artificial Intelligence (AI) Business And Industrial Business/Productivity Softwar",
+          "description": "e Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technology Virtual Assistant Mid-Senior Level Application Software Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Cloud Computing Comm",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.8vc.com/jobs",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Sr. Counsel, Datacenter Development & Infrastructure",
+          "description": "X.ai Location: Cape Canaveral, FL, USA Posted: 1 day Senior Application Software Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technolo",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.8vc.com/companies/x-ai/jobs/102826750-sr-counsel-datacenter-development-infrastructure#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "X.ai Location: Cape Canaveral, FL, USA Posted: 1 day Senior Application Software Artificial Intelligence (AI) Business A",
+          "description": "nd Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technology Virtual Assistant Senior Application Software Artificial Intelligence (AI) Business And Industrial Business/Productiv",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.8vc.com/companies/x-ai#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -696,19 +535,19 @@
           "source": "scraper"
         },
         {
-          "title": "X.ai Location: Cape Canaveral, FL, USA Posted: Today Senior Application Software Artificial Intelligence (AI) Business A",
-          "description": "nd Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technology Virtual Assistant Senior Application Software Artificial Intelligence (AI) Business And Industrial Business/Productiv",
+          "title": "X.ai Location: Hawthorne, CA, USA Compensation: USD 235k-305k / year + Equity Posted: 1 day Senior Application Software",
+          "description": "Artificial Intelligence (AI) Business And Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technology Virtual Assistant Senior Application Software Artificial Intelligence (AI) Bus",
           "graduationDate": null,
           "applyUrl": "https://jobs.8vc.com/companies/x-ai#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "X.ai Location: kopernik shores, tx, usa Posted: Today Senior Application Software Artificial Intelligence (AI) Business",
+          "title": "X.ai Location: kopernik shores, tx, usa Posted: 1 day Senior Application Software Artificial Intelligence (AI) Business",
           "description": "And Industrial Business/Productivity Software Cloud Computing Communication Hardware Consumer Software Data & Analytics Data Center Automation Developer Tools Enterprise Software Foundational AI Generative AI Hardware Internet Internet Services IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Scheduling Science and Engineering Software Technology Virtual Assistant Senior Application Software Artificial Intelligence (AI) Business And Industrial Business/Producti",
           "graduationDate": null,
           "applyUrl": "https://jobs.8vc.com/companies/x-ai#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         }
       ]
@@ -717,182 +556,94 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.accel.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:29:07.580797+00:00",
+      "lastChecked": "2026-12-14T00:14:02.890465+00:00",
       "jobs": [
         {
-          "title": "QMC Telecom International",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
+          "title": "Senior Business and Data Analyst",
+          "description": "Nebius Location: Tel Aviv-Yafo, Israel Posted: Today Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software + 99 more View job",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/nebius-2-a589082e-e06c-4189-b09d-dc098bbac70b/jobs/102861746-senior-business-and-data-analyst#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Business Analysis Intern, Winter 2027",
-          "description": "",
+          "title": "Nebius Location: Tel Aviv-Yafo, Israel Posted: Today Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrast",
+          "description": "ructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software + 99 more",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac/jobs/102836633-business-analysis-intern-winter-2027#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/nebius-2-a589082e-e06c-4189-b09d-dc098bbac70b#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Analista Fiscal Sênior",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more View job",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2/jobs/102837202-analista-fiscal-senior#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network H",
-          "description": "ardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Analista de Contas a Receber e Faturamento Sênior",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more View job",
-          "graduationDate": null,
-          "applyUrl": "https://br.linkedin.com/jobs/view/analista-de-contas-a-receber-e-faturamento-s%C3%AAnior-at-qmc-telecom-international-4501532285?utm_source=Accel+job+board&utm_medium=getro.com&gh_src=Accel+job+board",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Hardware Mobile Network Hardware",
-          "description": "Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And In",
-          "description": "dustrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivity Softwar",
-          "description": "e Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Busin",
+          "title": "Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Con",
+          "description": "sulting and Outsourcing IT Services and IT Consulting PaaS Software Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software + 99 more",
           "graduationDate": null,
           "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Technology, Information and Internet",
-          "description": "",
+          "title": "(USA) Area Manager Asset Protection - All DC/FC",
+          "description": "Jet Location: Shepherdsville, KY, USA Compensation: USD 65,500-98k / year + Equity Posted: Today Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Servi",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14/jobs/102859371-usa-area-manager-asset-protection-all-dc-fc#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Jet Location: Shepherdsville, KY, USA Compensation: USD 65,500-98k / year + Equity Posted: Today Mid-Senior Level Access",
+          "description": "ories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Re",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Comm",
+          "description": "erce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology + 99 more",
           "graduationDate": null,
           "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Internship AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "description": "Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Internship AdTech Advertising Anal",
+          "title": "Senior Manager, Business Development",
+          "description": "Jet Location: Tulsa, OK, USA Compensation: USD 90k-180k / year + Equity Posted: Today Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food &",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14/jobs/102859370-senior-manager-business-development#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Internship AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productiv",
-          "description": "ity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Internship AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Busines",
+          "title": "Jet Location: Tulsa, OK, USA Compensation: USD 90k-180k / year + Equity Posted: Today Senior Accessories Clothing Commer",
+          "description": "ce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketi",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Canada Posted: Today Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Busine",
-          "description": "ss And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analytics Artificial",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivit",
-          "description": "y Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business An",
+          "title": "Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecomm",
+          "description": "erce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology + 99 more",
           "graduationDate": null,
           "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Director AdTech Advertising Analytics Artificial Intelligence (AI) B",
-          "description": "ig Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analyti",
+          "title": "Jet Location: Rogers, AR, USA ; Bentonville, AR, USA Compensation: USD 90k-180k / year + Equity Posted: Today Senior Acc",
+          "description": "essories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Te",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data B",
-          "description": "usiness And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Inte",
+          "title": "Jet Location: Salt Lake City, UT, USA Compensation: USD 65,500-98k / year + Equity Posted: Today Mid-Senior Level Access",
+          "description": "ories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Re",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Quebec City, QC, Canada Posted: Today Senior AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "description": "Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytic",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivity",
-          "description": "Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And In",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big",
-          "description": "Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytics Ar",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Mid-Senior Level AdTech Advertising Analytics Artificial Intelligenc",
-          "description": "e (AI) Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Adv",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Pro",
-          "description": "ductivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Canada Posted: Today Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big Dat",
-          "description": "a Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Advertising Analy",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Toronto, ON, Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Bu",
-          "description": "siness And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intel",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         }
       ]
@@ -901,182 +652,94 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.accel.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:29:11.906377+00:00",
+      "lastChecked": "2026-12-14T00:14:07.310212+00:00",
       "jobs": [
         {
-          "title": "QMC Telecom International",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
+          "title": "Senior Business and Data Analyst",
+          "description": "Nebius Location: Tel Aviv-Yafo, Israel Posted: Today Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software + 99 more View job",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/nebius-2-a589082e-e06c-4189-b09d-dc098bbac70b/jobs/102861746-senior-business-and-data-analyst#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Business Analysis Intern, Winter 2027",
-          "description": "",
+          "title": "Nebius Location: Tel Aviv-Yafo, Israel Posted: Today Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrast",
+          "description": "ructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software + 99 more",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac/jobs/102836633-business-analysis-intern-winter-2027#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/nebius-2-a589082e-e06c-4189-b09d-dc098bbac70b#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Analista Fiscal Sênior",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more View job",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2/jobs/102837202-analista-fiscal-senior#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Senior Hardware Mobile Network H",
-          "description": "ardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Senior Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Analista de Contas a Receber e Faturamento Sênior",
-          "description": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more View job",
-          "graduationDate": null,
-          "applyUrl": "https://br.linkedin.com/jobs/view/analista-de-contas-a-receber-e-faturamento-s%C3%AAnior-at-qmc-telecom-international-4501532285?utm_source=Accel+job+board&utm_medium=getro.com&gh_src=Accel+job+board",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "QMC Telecom International Location: são paulo, state of são paulo, brazil Posted: Today Hardware Mobile Network Hardware",
-          "description": "Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless Hardware Mobile Network Hardware Other Communications and Networking Telecommunications Telecommunications Service Providers Wireless + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qmc-telecom-international-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And In",
-          "description": "dustrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivity Softwar",
-          "description": "e Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Busin",
+          "title": "Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Con",
+          "description": "sulting and Outsourcing IT Services and IT Consulting PaaS Software Senior AI Infrastructure Artificial Intelligence (AI) Cloud Infrastructure GPU Hardware IaaS Internet Services IT IT Consulting and Outsourcing IT Services and IT Consulting PaaS Software + 99 more",
           "graduationDate": null,
           "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Technology, Information and Internet",
-          "description": "",
+          "title": "(USA) Area Manager Asset Protection - All DC/FC",
+          "description": "Jet Location: Shepherdsville, KY, USA Compensation: USD 65,500-98k / year + Equity Posted: Today Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Servi",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14/jobs/102859371-usa-area-manager-asset-protection-all-dc-fc#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Jet Location: Shepherdsville, KY, USA Compensation: USD 65,500-98k / year + Equity Posted: Today Mid-Senior Level Access",
+          "description": "ories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Re",
+          "graduationDate": null,
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Comm",
+          "description": "erce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology + 99 more",
           "graduationDate": null,
           "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Internship AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "description": "Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Internship AdTech Advertising Anal",
+          "title": "Senior Manager, Business Development",
+          "description": "Jet Location: Tulsa, OK, USA Compensation: USD 90k-180k / year + Equity Posted: Today Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food &",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14/jobs/102859370-senior-manager-business-development#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Internship AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productiv",
-          "description": "ity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Internship AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Busines",
+          "title": "Jet Location: Tulsa, OK, USA Compensation: USD 90k-180k / year + Equity Posted: Today Senior Accessories Clothing Commer",
+          "description": "ce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketi",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Canada Posted: Today Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Busine",
-          "description": "ss And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analytics Artificial",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivit",
-          "description": "y Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business An",
+          "title": "Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecomm",
+          "description": "erce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology + 99 more",
           "graduationDate": null,
           "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Director AdTech Advertising Analytics Artificial Intelligence (AI) B",
-          "description": "ig Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Director AdTech Advertising Analyti",
+          "title": "Jet Location: Rogers, AR, USA ; Bentonville, AR, USA Compensation: USD 90k-180k / year + Equity Posted: Today Senior Acc",
+          "description": "essories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Senior Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Te",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data B",
-          "description": "usiness And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Inte",
+          "title": "Jet Location: Salt Lake City, UT, USA Compensation: USD 65,500-98k / year + Equity Posted: Today Mid-Senior Level Access",
+          "description": "ories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Retail Technology Sales & Marketing Shopping Software Technology Mid-Senior Level Accessories Clothing Commerce and Shopping Consumer Electronics Consumer Goods Consumer Services E-Commerce Ecommerce Food & Beverages Footwear Hardware Internet Retail Marketing Mobile Printing Services Retail Re",
           "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Quebec City, QC, Canada Posted: Today Senior AdTech Advertising Analytics Artificial Intelligence (AI)",
-          "description": "Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytic",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Productivity",
-          "description": "Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And In",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Senior AdTech Advertising Analytics Artificial Intelligence (AI) Big",
-          "description": "Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Senior AdTech Advertising Analytics Ar",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Montreal, QC, Canada Posted: Today Mid-Senior Level AdTech Advertising Analytics Artificial Intelligenc",
-          "description": "e (AI) Big Data Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Adv",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Business And Industrial Business/Pro",
-          "description": "ductivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/careers",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Canada Posted: Today Mid-Senior Level AdTech Advertising Analytics Artificial Intelligence (AI) Big Dat",
-          "description": "a Business And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet Mid-Senior Level AdTech Advertising Analy",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Qubit. Location: Toronto, ON, Canada Posted: Today AdTech Advertising Analytics Artificial Intelligence (AI) Big Data Bu",
-          "description": "siness And Industrial Business/Productivity Software Commerce and Shopping Communication & Sales Conversion Rate Optimization Customer Experience Data & Analytics Digital Analytics E-Commerce Enterprise Software Experience Management Machine Learning Marketing Marketing Analytics Marketing Optimization Media Media and Information Services (B2B) Platform Sales & Marketing Science and Engineering Software Technology Technology, Information and Internet AdTech Advertising Analytics Artificial Intel",
-          "graduationDate": null,
-          "applyUrl": "https://www.accel.com/companies/qubit-2-56a6b2fc-706f-4bbc-a668-a8d61016e0ac#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://www.accel.com/companies/jet-2-7e6c274d-6795-48d7-b338-a11fb917ee14#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         }
       ]
@@ -1085,7 +748,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.balderton.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:29:31.691291+00:00",
+      "lastChecked": "2026-12-14T00:14:27.767570+00:00",
       "jobs": [
         {
           "title": "Matt Cooper",
@@ -1149,42 +812,42 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:29:41.826252+00:00",
+      "lastChecked": "2026-12-14T00:14:37.326286+00:00",
       "jobs": []
     },
     "Altos Ventures Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:30:01.559943+00:00",
+      "lastChecked": "2026-12-14T00:14:46.588450+00:00",
       "jobs": []
     },
     "Bond": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:30:11.004433+00:00",
+      "lastChecked": "2026-12-14T00:14:55.820160+00:00",
       "jobs": []
     },
     "Addition": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:30:35.263228+00:00",
+      "lastChecked": "2026-12-14T00:15:18.839238+00:00",
       "jobs": []
     },
     "Redpoint Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:30:45.247724+00:00",
+      "lastChecked": "2026-12-14T00:15:26.944548+00:00",
       "jobs": []
     },
     "B Capital Group": {
       "hasInternPosting": true,
       "careerUrl": "https://www.bcapgroup.com/about/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:31:01.350601+00:00",
+      "lastChecked": "2026-12-14T00:15:37.958483+00:00",
       "jobs": [
         {
           "title": "Accacia 10 job s Seed Artificial Intelligence (AI) Greentech Real Estate Software Technology, Information and Internet Seed Artificial Intelligence (AI) Greentech Real Estate Software Technology, Info",
@@ -1195,11 +858,11 @@
           "source": "scraper"
         },
         {
-          "title": "Aspire 56 job s Series C Banking Financial Services Fintech Small and Medium Businesses Series C Banking Financial Services Fintech Small and Medium Businesses + 99 more Aspire is the finance stack th",
+          "title": "Aspire 61 job s Series C Banking Financial Services Fintech Small and Medium Businesses Series C Banking Financial Services Fintech Small and Medium Businesses + 99 more Aspire is the finance stack th",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://jobs.b.capital/companies/aspire-2-1291502b-7d84-462f-9600-a5a7e118aaac#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -1251,11 +914,11 @@
           "source": "scraper"
         },
         {
-          "title": "Aspire 56 job s Series C Banking Financial Services Fintech Small and Medium Businesses Series C Banking Financial Servi",
+          "title": "Aspire 61 job s Series C Banking Financial Services Fintech Small and Medium Businesses Series C Banking Financial Servi",
           "description": "ces Fintech Small and Medium Businesses + 99 more Aspire is the finance stack that helps global founders build fast and scale freely—with no minimum balance, no borders, and nonstop support. Aspire has supported over 50,000 businesses worldwide, helping them save time and money across international payments, treasury, expenses, payables, and receivables—all managed through a single, intuitive account. To date, Aspire has powered over US$25 billion in payments across 30+ countries, enabling the",
           "graduationDate": null,
           "applyUrl": "https://jobs.b.capital/companies/aspire-2-1291502b-7d84-462f-9600-a5a7e118aaac#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -1296,84 +959,84 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:31:11.609724+00:00",
+      "lastChecked": "2026-12-14T00:15:47.727601+00:00",
       "jobs": []
     },
     "Columbia Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:31:28.886298+00:00",
+      "lastChecked": "2026-12-14T00:16:04.287837+00:00",
       "jobs": []
     },
     "Kaszek Management S.A.": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:31:40.175179+00:00",
+      "lastChecked": "2026-12-14T00:16:15.234673+00:00",
       "jobs": []
     },
     "Craft Ventures Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:31:50.891420+00:00",
+      "lastChecked": "2026-12-14T00:16:25.069811+00:00",
       "jobs": []
     },
     "Canaan Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:32:01.092543+00:00",
+      "lastChecked": "2026-12-14T00:16:33.751358+00:00",
       "jobs": []
     },
     "Matrix Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:32:13.428286+00:00",
+      "lastChecked": "2026-12-14T00:16:44.317438+00:00",
       "jobs": []
     },
     "Indigo Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.indigopartners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:32:15.612344+00:00",
+      "lastChecked": "2026-12-14T00:16:46.210879+00:00",
       "jobs": []
     },
     "Eclipse Ventures": {
       "hasInternPosting": false,
       "careerUrl": "https://www.eclipse.vc/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:32:23.054429+00:00",
+      "lastChecked": "2026-12-14T00:16:53.003151+00:00",
       "jobs": []
     },
     "Hedosophia Advisor Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:33:01.150281+00:00",
+      "lastChecked": "2026-12-14T00:18:21.636836+00:00",
       "jobs": []
     },
     "DFJ Growth": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:33:10.108261+00:00",
+      "lastChecked": "2026-12-14T00:18:32.452156+00:00",
       "jobs": []
     },
     "VR Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.vrmanagement.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:33:13.652466+00:00",
+      "lastChecked": "2026-12-14T00:18:36.130740+00:00",
       "jobs": []
     },
     "Qiming Venture Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.qimingvc.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:33:22.255640+00:00",
+      "lastChecked": "2026-12-14T00:18:42.243499+00:00",
       "jobs": [
         {
           "title": "QIMING VENTURE PARTNERS 2022 SUMMER INTERNSHIP——Summer Associate – T&C, Remote",
@@ -1477,25 +1140,25 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:33:32.347108+00:00",
+      "lastChecked": "2026-12-14T00:18:52.198672+00:00",
       "jobs": []
     },
     "Felicis Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:33:42.088262+00:00",
+      "lastChecked": "2026-12-14T00:19:00.991070+00:00",
       "jobs": []
     },
     "Menlo Ventures": {
       "hasInternPosting": true,
       "careerUrl": "https://www.menlovc.com/join",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:33:57.468327+00:00",
+      "lastChecked": "2026-12-14T00:19:15.103243+00:00",
       "jobs": [
         {
           "title": "International Policy Lead, Technical Government Partnerships",
-          "description": "International Policy Lead, Technical Government Partnerships Anthropic Location: San Francisco, CA, USA Compensation: USD 265k-265k / year Posted: Today Mid-Senior Level Agentic AI Application Software Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Foundational AI Generative AI IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Research Services Science and Engineering Software Technology Mid-Senior Level Agentic AI Application Softw",
+          "description": "International Policy Lead, Technical Government Partnerships Anthropic Location: San Francisco, CA, USA Compensation: USD 265k-265k / year Posted: 1 day Mid-Senior Level Agentic AI Application Software Artificial Intelligence (AI) Business/Productivity Software Data & Analytics Foundational AI Generative AI IT Consulting and Outsourcing Machine Learning Media and Information Services (B2B) Research Services Science and Engineering Software Technology Mid-Senior Level Agentic AI Application Softw",
           "graduationDate": null,
           "applyUrl": "https://jobs.menlovc.com/companies/anthropic-2-329084eb-3341-4fee-bf5f-ca45f33adaab/jobs/102808062-international-policy-lead-technical-government-partnerships#content",
           "firstSeen": "2026-12-13",
@@ -1503,18 +1166,18 @@
         },
         {
           "title": "Director, Revenue Accounting",
-          "description": "Function Health Location: United States ; Remote Posted: Today Director Financial Services Health Care Health Diagnostics Healthcare HealthTech Laboratory Services (Healthcare) Medical Medical Diagnostics Other Healthcare Services Other Healthcare Technology Systems Personal Health Software Technology Technology, Information and Internet Director Financial Services Health Care Health Diagnostics Healthcare HealthTech Laboratory Services (Healthcare) Medical Medical Diagnostics Other Healthcare S",
+          "description": "Function Health Location: United States ; Remote Posted: 1 day Director Financial Services Health Care Health Diagnostics Healthcare HealthTech Laboratory Services (Healthcare) Medical Medical Diagnostics Other Healthcare Services Other Healthcare Technology Systems Personal Health Software Technology Technology, Information and Internet Director Financial Services Health Care Health Diagnostics Healthcare HealthTech Laboratory Services (Healthcare) Medical Medical Diagnostics Other Healthcare S",
           "graduationDate": null,
           "applyUrl": "https://jobs.menlovc.com/companies/function-health-2/jobs/102813055-director-revenue-accounting#content",
           "firstSeen": "2026-12-13",
           "source": "scraper"
         },
         {
-          "title": "Function Health Location: United States ; Remote Posted: Today Director Financial Services Health Care Health Diagnostic",
+          "title": "Function Health Location: United States ; Remote Posted: 1 day Director Financial Services Health Care Health Diagnostic",
           "description": "s Healthcare HealthTech Laboratory Services (Healthcare) Medical Medical Diagnostics Other Healthcare Services Other Healthcare Technology Systems Personal Health Software Technology Technology, Information and Internet Director Financial Services Health Care Health Diagnostics Healthcare HealthTech Laboratory Services (Healthcare) Medical Medical Diagnostics Other Healthcare Services Other Healthcare Technology Systems Personal Health Software Technology Technology, Information and Internet + 9",
           "graduationDate": null,
           "applyUrl": "https://jobs.menlovc.com/companies/function-health-2#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -1539,179 +1202,154 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:34:06.719250+00:00",
+      "lastChecked": "2026-12-14T00:19:23.345519+00:00",
       "jobs": []
     },
     "Greycroft": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:34:19.019495+00:00",
+      "lastChecked": "2026-12-14T00:19:34.071639+00:00",
       "jobs": []
     },
     "Momentum Capital Partners Alpha Advisor Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:34:34.248206+00:00",
+      "lastChecked": "2026-12-14T00:19:53.021631+00:00",
       "jobs": []
     },
     "Polaris Growth Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:34:44.489530+00:00",
+      "lastChecked": "2026-12-14T00:20:03.191072+00:00",
       "jobs": []
     },
     "K5 Global Advisor": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:34:55.003661+00:00",
+      "lastChecked": "2026-12-14T00:20:12.980104+00:00",
       "jobs": []
     },
     "Firstmark Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:35:03.832648+00:00",
+      "lastChecked": "2026-12-14T00:20:21.884747+00:00",
       "jobs": []
     },
     "Atreides Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:35:10.797710+00:00",
+      "lastChecked": "2026-12-14T00:20:28.767469+00:00",
       "jobs": []
     },
     "Madrona Venture Group": {
       "hasInternPosting": false,
       "careerUrl": "https://www.madrona.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:35:17.198636+00:00",
+      "lastChecked": "2026-12-14T00:20:35.303456+00:00",
       "jobs": []
     },
     "Fifth Wall Asset Management": {
       "hasInternPosting": false,
       "careerUrl": "https://fifthwall.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:35:20.845834+00:00",
+      "lastChecked": "2026-12-14T00:20:38.567004+00:00",
       "jobs": []
     },
     "Valar Ventures": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:35:31.288348+00:00",
+      "lastChecked": "2026-12-14T00:20:47.392439+00:00",
       "jobs": []
     },
     "Momentum Capital Partners Fund IV Advisor Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:35:44.360900+00:00",
+      "lastChecked": "2026-12-14T00:21:05.231153+00:00",
       "jobs": []
     },
     "Elevation Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.elevationcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:35:46.948266+00:00",
+      "lastChecked": "2026-12-14T00:21:07.446993+00:00",
       "jobs": []
     },
     "Column Group": {
-      "hasInternPosting": true,
+      "hasInternPosting": false,
       "careerUrl": "https://www.thecolumngroup.com/join",
-      "status": "ok",
-      "lastChecked": "2026-12-13T00:36:00.057880+00:00",
-      "jobs": [
-        {
-          "title": "Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select...",
-          "description": "Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider",
-          "graduationDate": null,
-          "applyUrl": "https://product.consider.com/ctc/talent-circle?utm_campaign=jobs.thecolumngroup.com",
-          "firstSeen": "2026-11-27",
-          "source": "scraper"
-        },
-        {
-          "title": "Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider",
-          "description": "",
-          "graduationDate": null,
-          "applyUrl": "https://product.consider.com/ctc/talent-circle?utm_campaign=jobs.thecolumngroup.com",
-          "firstSeen": "2026-11-27",
-          "source": "scraper"
-        },
-        {
-          "title": "Internships only Remote options All jobs Posted Anytime",
-          "description": "",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.thecolumngroup.com/jobs",
-          "firstSeen": "2026-11-27",
-          "source": "scraper"
-        }
-      ]
+      "status": "request_error",
+      "lastChecked": "2026-12-14T00:21:46.553524+00:00",
+      "jobs": []
     },
     "QED Investors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:36:10.399236+00:00",
+      "lastChecked": "2026-12-14T00:21:56.257635+00:00",
       "jobs": []
     },
     "Eight Roads GP": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:36:33.681049+00:00",
+      "lastChecked": "2026-12-14T00:22:15.925163+00:00",
       "jobs": []
     },
     "Nexus Ventures Advisors Private Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:36:43.852131+00:00",
+      "lastChecked": "2026-12-14T00:22:25.399556+00:00",
       "jobs": []
     },
     "Foundation Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:40:35.865495+00:00",
+      "lastChecked": "2026-12-14T00:26:16.993706+00:00",
       "jobs": []
     },
     "5Y Capital Management Limited": {
       "hasInternPosting": false,
       "careerUrl": "https://www.5ycap.com/about/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:40:51.943587+00:00",
+      "lastChecked": "2026-12-14T00:26:29.961018+00:00",
       "jobs": []
     },
     "Meritech Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:41:01.630802+00:00",
+      "lastChecked": "2026-12-14T00:26:37.685668+00:00",
       "jobs": []
     },
     "Versant Venture Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:41:11.653100+00:00",
+      "lastChecked": "2026-12-14T00:26:44.980494+00:00",
       "jobs": []
     },
     "Golden Sand River Digital": {
       "hasInternPosting": false,
       "careerUrl": "https://www.gsrventures.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:41:16.552651+00:00",
+      "lastChecked": "2026-12-14T00:26:49.464322+00:00",
       "jobs": []
     },
     "Qiming Global Management": {
       "hasInternPosting": true,
       "careerUrl": "https://www.qimingvc.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:41:24.692391+00:00",
+      "lastChecked": "2026-12-14T00:26:55.877960+00:00",
       "jobs": [
         {
           "title": "QIMING VENTURE PARTNERS 2022 SUMMER INTERNSHIP——Summer Associate – T&C, Remote",
@@ -1815,49 +1453,49 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:41:33.092683+00:00",
+      "lastChecked": "2026-12-14T00:27:03.266499+00:00",
       "jobs": []
     },
     "Mayfield Fund L.L.C. A Delaware Limited Liability": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:42:02.936419+00:00",
+      "lastChecked": "2026-12-14T00:27:35.655701+00:00",
       "jobs": []
     },
     "BRV Lotus Holdings Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:42:13.120468+00:00",
+      "lastChecked": "2026-12-14T00:27:47.213714+00:00",
       "jobs": []
     },
     "Breakthrough Energy Ventures": {
       "hasInternPosting": false,
       "careerUrl": "https://www.breakthroughenergy.org/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:42:15.296512+00:00",
+      "lastChecked": "2026-12-14T00:27:49.225363+00:00",
       "jobs": []
     },
     "Next Legacy Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:42:28.910494+00:00",
+      "lastChecked": "2026-12-14T00:28:02.547010+00:00",
       "jobs": []
     },
     "Union Square Ventures": {
       "hasInternPosting": true,
       "careerUrl": "https://www.usv.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:42:35.567379+00:00",
+      "lastChecked": "2026-12-14T00:28:08.379801+00:00",
       "jobs": [
         {
-          "title": "159 companies . 1,140 jobs . Re-shape your career.",
-          "description": "People Portfolio Writing Jobs People Portfolio Writing Jobs Union Square Ventures 817 Broadway, 14th Floor New York, NY 10003 159 companies . 1,140 jobs . Re-shape your career. Jobs Companies Talent Network Filter jobs by skills and more Sign in Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by Consider Pri",
+          "title": "159 companies . 1,142 jobs . Re-shape your career.",
+          "description": "People Portfolio Writing Jobs People Portfolio Writing Jobs Union Square Ventures 817 Broadway, 14th Floor New York, NY 10003 159 companies . 1,142 jobs . Re-shape your career. Jobs Companies Talent Network Filter jobs by skills and more Sign in Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by Consider Pri",
           "graduationDate": null,
           "applyUrl": "https://www.usv.com/",
-          "firstSeen": "2026-12-12",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -1890,69 +1528,245 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:42:51.250462+00:00",
+      "lastChecked": "2026-12-14T00:28:21.693179+00:00",
       "jobs": []
     },
     "HV Capital Manager GMBH": {
       "hasInternPosting": true,
       "careerUrl": "https://www.hvcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:42:57.147911+00:00",
+      "lastChecked": "2026-12-14T00:28:28.161542+00:00",
       "jobs": [
         {
-          "title": "Senior Business Intelligence Manager - Pricing (m/f/x)",
-          "description": "Finn Location: Munich, Germany Compensation: EUR 73k-85k / year + Equity Posted: Today Senior Automotive Automotive & Transportation Car Rental Consumer Services E-Commerce Internet Leasing Mobility Subscription Service Senior Automotive Automotive & Transportation Car Rental Consumer Services E-Commerce Internet Leasing Mobility Subscription Service + 99 more View job",
+          "title": "Mechatroniker, Industriemechaniker, Industrieelektriker (m/w/d)",
+          "description": "PowerUs Location: Neukirchen, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Re",
           "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/finn-2-687d5c69-6514-4ab1-9536-a0b85802780f/jobs/102820182-senior-business-intelligence-manager-pricing-m-f-x#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860467-mechatroniker-industriemechaniker-industrieelektriker-m-w-d#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Finn Location: Munich, Germany Compensation: EUR 73k-85k / year + Equity Posted: Today Senior Automotive Automotive & Tr",
-          "description": "ansportation Car Rental Consumer Services E-Commerce Internet Leasing Mobility Subscription Service Senior Automotive Automotive & Transportation Car Rental Consumer Services E-Commerce Internet Leasing Mobility Subscription Service + 99 more",
+          "title": "PowerUs Location: Neukirchen, Germany Posted: Today Series A Entry Level Administrative Services Application Software Bu",
+          "description": "siness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Scienc",
           "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/finn-2-687d5c69-6514-4ab1-9536-a0b85802780f#content",
-          "firstSeen": "2026-12-13",
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Senior Automotive Automotive & Transportation Car Rental Consumer Services E-Commerce Internet Leasing Mobility Subscrip",
-          "description": "tion Service Senior Automotive Automotive & Transportation Car Rental Consumer Services E-Commerce Internet Leasing Mobility Subscription Service + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Enterprise Business Development Representative",
-          "description": "Wellfound Location: Brazil ; Remote Compensation: BRL 130k-190k / year Posted: Today Associate Business/Productivity Software Crowdsourcing Fintech Information Services (B2C) Internet Internet Marketplace Platforms Internet Services Investment Online Portals Platform Professional Services Recruiting Search Engine Technology Associate Business/Productivity Software Crowdsourcing Fintech Information Services (B2C) Internet Internet Marketplace Platforms Internet Services Investment Online Portals",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/wellfound-2/jobs/102784759-enterprise-business-development-representative#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Wellfound Location: Brazil ; Remote Compensation: BRL 130k-190k / year Posted: Today Associate Business/Productivity Sof",
-          "description": "tware Crowdsourcing Fintech Information Services (B2C) Internet Internet Marketplace Platforms Internet Services Investment Online Portals Platform Professional Services Recruiting Search Engine Technology Associate Business/Productivity Software Crowdsourcing Fintech Information Services (B2C) Internet Internet Marketplace Platforms Internet Services Investment Online Portals Platform Professional Services Recruiting Search Engine Technology + 99 more",
-          "graduationDate": null,
-          "applyUrl": "https://jobs.hvcapital.com/companies/wellfound-2#content",
-          "firstSeen": "2026-12-13",
-          "source": "scraper"
-        },
-        {
-          "title": "Associate Business/Productivity Software Crowdsourcing Fintech Information Services (B2C) Internet Internet Marketplace",
-          "description": "Platforms Internet Services Investment Online Portals Platform Professional Services Recruiting Search Engine Technology Associate Business/Productivity Software Crowdsourcing Fintech Information Services (B2C) Internet Internet Marketplace Platforms Internet Services Investment Online Portals Platform Professional Services Recruiting Search Engine Technology + 99 more",
+          "title": "Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Hu",
+          "description": "man Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Intern",
           "graduationDate": null,
           "applyUrl": "https://jobs.hvcapital.com",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
-          "title": "Internet Marketplace Platforms",
+          "title": "Technology, Information and Internet",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://jobs.hvcapital.com",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker / Mechatroniker (m/w/d)",
+          "description": "PowerUs Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C)",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860466-industriemechaniker-mechatroniker-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human",
+          "description": "Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Infor",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Huma",
+          "description": "n Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet W",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker (m/w/d)",
+          "description": "PowerUs Location: Schutterwald, Germany Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Reso",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860465-industriemechaniker-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Schutterwald, Germany Posted: Today Series A Associate Administrative Services Application Software Bu",
+          "description": "siness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker/Metallfacharbeiter als Vorarbeiter (m/w/d)",
+          "description": "PowerUs Location: Augsburg, Germany Posted: Today Series A Mid-Senior Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Mid-Senior Level Administrative Services Application Software Business Products & Services Human Capital Services",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860464-industriemechaniker-metallfacharbeiter-als-vorarbeiter-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Augsburg, Germany Posted: Today Series A Mid-Senior Level Administrative Services Application Software",
+          "description": "Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Mid-Senior Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Series A Mid-Senior Level Administrative Services Application Software Business Products & Services Human Capital Servic",
+          "description": "es Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Mid-Senior Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker/Mechatroniker (m/w/d)",
+          "description": "PowerUs Location: Karlsruhe, Germany Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resourc",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860463-industriemechaniker-mechatroniker-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Karlsruhe, Germany Posted: Today Series A Associate Administrative Services Application Software Busin",
+          "description": "ess Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker / Monteur (w/m/d) in Lübeck",
+          "description": "PowerUs Location: lübeck, germany Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860461-industriemechaniker-monteur-w-m-d-in-lubeck#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: lübeck, germany Posted: Today Series A Associate Administrative Services Application Software Business",
+          "description": "Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Eng",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker für Instandhaltung (m/w/d)",
+          "description": "PowerUs Location: Bremerhaven, Germany Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resou",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860460-industriemechaniker-fur-instandhaltung-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Bremerhaven, Germany Posted: Today Series A Associate Administrative Services Application Software Bus",
+          "description": "iness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science a",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker/ Maschinenschlosser (m/w/d)",
+          "description": "PowerUs Location: 55 Gau-Algesheim, Germany Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860459-industriemechaniker-maschinenschlosser-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: 55 Gau-Algesheim, Germany Posted: Today Series A Associate Administrative Services Application Softwar",
+          "description": "e Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Scie",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker (m/w/d) für die Instandhaltung und Wartung von Maschinen und Anlagen",
+          "description": "PowerUs Location: Kassel, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resour",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860458-industriemechaniker-m-w-d-fur-die-instandhaltung-und-wartung-von-maschinen-und-anlagen#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Kassel, Germany Posted: Today Series A Entry Level Administrative Services Application Software Busine",
+          "description": "ss Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science an",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker / Maschinenbauer / Schlosser / Schweißer (m/w/d)",
+          "description": "PowerUs Location: Rostock, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resou",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860455-industriemechaniker-maschinenbauer-schlosser-schweisser-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Rostock, Germany Posted: Today Series A Entry Level Administrative Services Application Software Busin",
+          "description": "ess Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science a",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Servicetechniker/in - Feinmechaniker/in - Industriemechaniker/in (m/w/d)",
+          "description": "PowerUs Location: Wennigsen, Germany Posted: Today Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Res",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860457-servicetechniker-in-feinmechaniker-in-industriemechaniker-in-m-w-d#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: Wennigsen, Germany Posted: Today Series A Entry Level Administrative Services Application Software Bus",
+          "description": "iness Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Location: schwäbisch hall, germany Posted: Today Series A Entry Level Administrative Services Application Softwa",
+          "description": "re Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Entry Level Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting S",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "Industriemechaniker / Mechatroniker / Schlosser (m/w/d) für die Instandhaltung der Produktion",
+          "description": "PowerUs Compensation: EUR 41,850-51,150 / year Posted: Today Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Hum",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus/jobs/102860454-industriemechaniker-mechatroniker-schlosser-m-w-d-fur-die-instandhaltung-der-produktion#content",
+          "firstSeen": "2026-12-14",
+          "source": "scraper"
+        },
+        {
+          "title": "PowerUs Compensation: EUR 41,850-51,150 / year Posted: Today Series A Associate Administrative Services Application Soft",
+          "description": "ware Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting Science and Engineering Technology, Information and Internet Workforce Management Series A Associate Administrative Services Application Software Business Products & Services Human Capital Services Human Resources Information Services (B2C) Job Marketing Mechanical Engineering Platform Professional Services Recruiting S",
+          "graduationDate": null,
+          "applyUrl": "https://jobs.hvcapital.com/companies/powerus#content",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         }
       ]
@@ -1961,7 +1775,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.highlandeurope.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:43:05.545862+00:00",
+      "lastChecked": "2026-12-14T00:28:35.189700+00:00",
       "jobs": [
         {
           "title": "Exciting roles in the Highland Europe portfolio",
@@ -2001,14 +1815,14 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.foresitecapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:43:09.772171+00:00",
+      "lastChecked": "2026-12-14T00:28:39.397162+00:00",
       "jobs": [
         {
-          "title": "Career Opportunities: 74 companies . 917 jobs .",
-          "description": "Strategy Portfolio People Careers News Blog Contact Us Home Strategy Portfolio People Careers News Blog Contact Us Foresite Labs Investor Login Terms Privacy Policy Career Opportunities: 74 companies . 917 jobs . Jobs Companies Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by",
+          "title": "Career Opportunities: 74 companies . 913 jobs .",
+          "description": "Strategy Portfolio People Careers News Blog Contact Us Home Strategy Portfolio People Careers News Blog Contact Us Foresite Labs Investor Login Terms Privacy Policy Career Opportunities: 74 companies . 913 jobs . Jobs Companies Filter jobs by skills and more Roles Search roles Skills Search skills Location Search locations Company stage Select... Industry Search industries Salary Select... Internships only Remote options All jobs Posted Anytime Post and Manage jobs Powered by Consider Powered by",
           "graduationDate": null,
           "applyUrl": "https://www.foresitecapital.com/",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -2041,56 +1855,56 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:43:22.546205+00:00",
+      "lastChecked": "2026-12-14T00:28:49.680350+00:00",
       "jobs": []
     },
     "Foundry Group": {
       "hasInternPosting": false,
       "careerUrl": "https://www.foundrygroup.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:43:25.295677+00:00",
+      "lastChecked": "2026-12-14T00:28:51.966124+00:00",
       "jobs": []
     },
     "Signalfire": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:43:35.804329+00:00",
+      "lastChecked": "2026-12-14T00:29:02.011933+00:00",
       "jobs": []
     },
     "MPM Bioimpact": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:43:51.985436+00:00",
+      "lastChecked": "2026-12-14T00:29:17.020895+00:00",
       "jobs": []
     },
     "83north 2017": {
       "hasInternPosting": false,
       "careerUrl": "https://www.83north.com/open-positions",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:44:07.882035+00:00",
+      "lastChecked": "2026-12-14T00:29:35.995174+00:00",
       "jobs": []
     },
     "Emergence Equity Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:44:18.288433+00:00",
+      "lastChecked": "2026-12-14T00:29:45.711080+00:00",
       "jobs": []
     },
     "DCM": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:44:29.165477+00:00",
+      "lastChecked": "2026-12-14T00:29:55.033626+00:00",
       "jobs": []
     },
     "Forerunner Ventures Management": {
       "hasInternPosting": true,
       "careerUrl": "https://www.forerunnerventures.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:44:38.220890+00:00",
+      "lastChecked": "2026-12-14T00:30:04.242434+00:00",
       "jobs": [
         {
           "title": "78 companies . 3,053 jobs . Bring your insights.",
@@ -2130,22 +1944,22 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.georgian.io/careers",
       "status": "ok",
-      "lastChecked": "2026-12-13T00:44:42.378271+00:00",
+      "lastChecked": "2026-12-14T00:30:07.909025+00:00",
       "jobs": [
         {
           "title": "Customer Success, Senior Manager",
-          "description": "Aera Technology Location: Chicago, IL, USA Compensation: USD 185k-204k / year + Equity Posted: Today Senior Agentic AI Analytics Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Cloud Computing Cloud Software Data & Analytics Data Science Data Visualization Decision Intelligence Deep Learning Developer Platform Enterprise Software Finance Internet Services IT Management Machine Learning Platform Procurement SaaS Sales",
+          "description": "Aera Technology Location: Chicago, IL, USA Compensation: USD 185k-204k / year + Equity Posted: 1 day Senior Agentic AI Analytics Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Cloud Computing Cloud Software Data & Analytics Data Science Data Visualization Decision Intelligence Deep Learning Developer Platform Enterprise Software Finance Internet Services IT Management Machine Learning Platform Procurement SaaS Sales",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/aera-technology/jobs/102813414-customer-success-senior-manager#content",
           "firstSeen": "2026-12-13",
           "source": "scraper"
         },
         {
-          "title": "Aera Technology Location: Chicago, IL, USA Compensation: USD 185k-204k / year + Equity Posted: Today Senior Agentic AI A",
+          "title": "Aera Technology Location: Chicago, IL, USA Compensation: USD 185k-204k / year + Equity Posted: 1 day Senior Agentic AI A",
           "description": "nalytics Application Software Artificial Intelligence (AI) Business And Industrial Business Intelligence Business/Productivity Software Cloud Computing Cloud Software Data & Analytics Data Science Data Visualization Decision Intelligence Deep Learning Developer Platform Enterprise Software Finance Internet Services IT Management Machine Learning Platform Procurement SaaS Sales Science and Engineering Software Software Development Supply Chain Supply Chain Analytics Supply Chain Management Supply",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/aera-technology#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -2158,18 +1972,18 @@
         },
         {
           "title": "Developer Success Engineer",
-          "description": "Clerk Location: San Francisco, CA, USA Posted: Today Series C Mid-Senior Level Business/Productivity Software Enterprise Software Network Management Software Network Security Platform Privacy and Security Software Technology Technology, Information and Internet Series C Mid-Senior Level Business/Productivity Software Enterprise Software Network Management Software Network Security Platform Privacy and Security Software Technology Technology, Information and Internet + 99 more View job",
+          "description": "Clerk Location: San Francisco, CA, USA Posted: 1 day Series C Mid-Senior Level Business/Productivity Software Enterprise Software Network Management Software Network Security Platform Privacy and Security Software Technology Technology, Information and Internet Series C Mid-Senior Level Business/Productivity Software Enterprise Software Network Management Software Network Security Platform Privacy and Security Software Technology Technology, Information and Internet + 99 more View job",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/clerk-2-9b1337aa-4d5e-47fc-a14c-15dc9d3c76c7/jobs/102797157-developer-success-engineer#content",
           "firstSeen": "2026-12-13",
           "source": "scraper"
         },
         {
-          "title": "Clerk Location: San Francisco, CA, USA Posted: Today Series C Mid-Senior Level Business/Productivity Software Enterprise",
+          "title": "Clerk Location: San Francisco, CA, USA Posted: 1 day Series C Mid-Senior Level Business/Productivity Software Enterprise",
           "description": "Software Network Management Software Network Security Platform Privacy and Security Software Technology Technology, Information and Internet Series C Mid-Senior Level Business/Productivity Software Enterprise Software Network Management Software Network Security Platform Privacy and Security Software Technology Technology, Information and Internet + 99 more",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/clerk-2-9b1337aa-4d5e-47fc-a14c-15dc9d3c76c7#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -2190,18 +2004,18 @@
         },
         {
           "title": "Enterprise Account Executive",
-          "description": "Chainguard Location: Germany ; Remote Posted: 1 day Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Producti",
+          "description": "Chainguard Location: Germany ; Remote Posted: 2 days Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Product",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard/jobs/102745682-enterprise-account-executive#content",
           "firstSeen": "2026-12-12",
           "source": "scraper"
         },
         {
-          "title": "Chainguard Location: Germany ; Remote Posted: 1 day Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastr",
-          "description": "ucture Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software",
+          "title": "Chainguard Location: Germany ; Remote Posted: 2 days Mid-Senior Level Business/Productivity Software Cloud Cloud Infrast",
+          "description": "ructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Softwar",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -2214,34 +2028,34 @@
         },
         {
           "title": "Commercial Account Executive - UKI",
-          "description": "Chainguard Location: United Kingdom ; Remote Posted: 1 day Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/P",
+          "description": "Chainguard Location: United Kingdom ; Remote Posted: 2 days Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard/jobs/102745665-commercial-account-executive-uki#content",
           "firstSeen": "2026-12-12",
           "source": "scraper"
         },
         {
-          "title": "Chainguard Location: United Kingdom ; Remote Posted: 1 day Mid-Senior Level Business/Productivity Software Cloud Cloud I",
-          "description": "nfrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise S",
+          "title": "Chainguard Location: United Kingdom ; Remote Posted: 2 days Mid-Senior Level Business/Productivity Software Cloud Cloud",
+          "description": "Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise Software Information Technology and Services Infrastructure Internet Services IT Security IT Services and IT Consulting Media and Information Services (B2B) Network Management Software Open Source Privacy and Security Security Software Software Development Technology Mid-Senior Level Business/Productivity Software Cloud Cloud Infrastructure Cloud Security Cyber Security Cybersecurity Developer Tools Enterprise",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/chainguard#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
           "title": "Senior Customer Success Engineer",
-          "description": "Cyera Location: United States ; Remote Compensation: USD 190k-220k / year + Equity Posted: 1 day Senior AI Security Artificial Intelligence (AI) Cloud Data Services Cloud Security Compliance Computer and Network Security Cyber Security Cybersecurity Data & Analytics Data Governance Data Management Data Privacy Enterprise Software Identity Management Internet Services IT Security Media and Information Services (B2B) Network Management Software Network Security Privacy and Security Professional Se",
+          "description": "Cyera Location: United States ; Remote Compensation: USD 190k-220k / year + Equity Posted: 2 days Senior AI Security Artificial Intelligence (AI) Cloud Data Services Cloud Security Compliance Computer and Network Security Cyber Security Cybersecurity Data & Analytics Data Governance Data Management Data Privacy Enterprise Software Identity Management Internet Services IT Security Media and Information Services (B2B) Network Management Software Network Security Privacy and Security Professional S",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/cyera-2-5f138ae4-3d15-429e-b95d-080ef873f498/jobs/102682398-senior-customer-success-engineer#content",
           "firstSeen": "2026-12-12",
           "source": "scraper"
         },
         {
-          "title": "Cyera Location: United States ; Remote Compensation: USD 190k-220k / year + Equity Posted: 1 day Senior AI Security Arti",
-          "description": "ficial Intelligence (AI) Cloud Data Services Cloud Security Compliance Computer and Network Security Cyber Security Cybersecurity Data & Analytics Data Governance Data Management Data Privacy Enterprise Software Identity Management Internet Services IT Security Media and Information Services (B2B) Network Management Software Network Security Privacy and Security Professional Services Science and Engineering Security Software Technology Senior AI Security Artificial Intelligence (AI) Cloud Data S",
+          "title": "Cyera Location: United States ; Remote Compensation: USD 190k-220k / year + Equity Posted: 2 days Senior AI Security Art",
+          "description": "ificial Intelligence (AI) Cloud Data Services Cloud Security Compliance Computer and Network Security Cyber Security Cybersecurity Data & Analytics Data Governance Data Management Data Privacy Enterprise Software Identity Management Internet Services IT Security Media and Information Services (B2B) Network Management Software Network Security Privacy and Security Professional Services Science and Engineering Security Software Technology Senior AI Security Artificial Intelligence (AI) Cloud Data",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/cyera-2-5f138ae4-3d15-429e-b95d-080ef873f498#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -2254,18 +2068,18 @@
         },
         {
           "title": "Account Executive - Midwest (Enterprise)",
-          "description": "Cyera Location: Chicago, IL, USA Compensation: USD 300k-360k / year + Equity Posted: 1 day Mid-Senior Level AI Security Artificial Intelligence (AI) Cloud Data Services Cloud Security Compliance Computer and Network Security Cyber Security Cybersecurity Data & Analytics Data Governance Data Management Data Privacy Enterprise Software Identity Management Internet Services IT Security Media and Information Services (B2B) Network Management Software Network Security Privacy and Security Professiona",
+          "description": "Cyera Location: Chicago, IL, USA Compensation: USD 300k-360k / year + Equity Posted: 2 days Mid-Senior Level AI Security Artificial Intelligence (AI) Cloud Data Services Cloud Security Compliance Computer and Network Security Cyber Security Cybersecurity Data & Analytics Data Governance Data Management Data Privacy Enterprise Software Identity Management Internet Services IT Security Media and Information Services (B2B) Network Management Software Network Security Privacy and Security Profession",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/cyera-2-5f138ae4-3d15-429e-b95d-080ef873f498/jobs/102682383-account-executive-midwest-enterprise#content",
           "firstSeen": "2026-12-12",
           "source": "scraper"
         },
         {
-          "title": "Cyera Location: Chicago, IL, USA Compensation: USD 300k-360k / year + Equity Posted: 1 day Mid-Senior Level AI Security",
+          "title": "Cyera Location: Chicago, IL, USA Compensation: USD 300k-360k / year + Equity Posted: 2 days Mid-Senior Level AI Security",
           "description": "Artificial Intelligence (AI) Cloud Data Services Cloud Security Compliance Computer and Network Security Cyber Security Cybersecurity Data & Analytics Data Governance Data Management Data Privacy Enterprise Software Identity Management Internet Services IT Security Media and Information Services (B2B) Network Management Software Network Security Privacy and Security Professional Services Science and Engineering Security Software Technology Mid-Senior Level AI Security Artificial Intelligence (AI",
           "graduationDate": null,
           "applyUrl": "https://careers.georgian.io/companies/cyera-2-5f138ae4-3d15-429e-b95d-080ef873f498#content",
-          "firstSeen": "2026-12-13",
+          "firstSeen": "2026-12-14",
           "source": "scraper"
         },
         {
@@ -2306,7 +2120,7 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-13T00:44:51.836114+00:00",
+      "lastChecked": "2026-12-14T00:30:17.597730+00:00",
       "jobs": []
     }
   }
