@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-30T16:24:02.831697+00:00",
-  "internCount": 44,
+  "lastUpdated": "2026-12-31T16:28:19.813446+00:00",
+  "internCount": 42,
   "firms": {
     "Kohlberg Kravis Roberts": {
       "hasInternPosting": true,
       "careerUrl": "https://www.kkr.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:46:51.507913+00:00",
+      "lastChecked": "2026-12-31T15:54:47.441787+00:00",
       "jobs": [
         {
           "title": "Coming Soon",
@@ -86,35 +86,35 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.harbourvest.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:46:55.381102+00:00",
+      "lastChecked": "2026-12-31T15:54:50.148736+00:00",
       "jobs": []
     },
     "Thoma Bravo": {
       "hasInternPosting": false,
       "careerUrl": "https://www.thomabravo.com/about/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:47:03.653033+00:00",
+      "lastChecked": "2026-12-31T15:54:57.185841+00:00",
       "jobs": []
     },
     "Blackstone Management Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:47:10.460017+00:00",
+      "lastChecked": "2026-12-31T15:55:03.965234+00:00",
       "jobs": []
     },
     "CVC Advisers Jersey Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:47:22.532794+00:00",
+      "lastChecked": "2026-12-31T15:55:14.415453+00:00",
       "jobs": []
     },
     "TPG Capital Advisors": {
       "hasInternPosting": true,
       "careerUrl": "https://www.tpg.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:47:26.073139+00:00",
+      "lastChecked": "2026-12-31T15:55:17.633611+00:00",
       "jobs": [
         {
           "title": "CCF Client Coverage, Credit, Associate",
@@ -162,67 +162,42 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.hfrp.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:47:30.239801+00:00",
+      "lastChecked": "2026-12-31T15:55:20.944840+00:00",
       "jobs": []
     },
     "Silver Lake Technology Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:47:45.147864+00:00",
+      "lastChecked": "2026-12-31T15:55:34.041425+00:00",
       "jobs": []
     },
     "Vista Equity Partners Management": {
-      "hasInternPosting": true,
+      "hasInternPosting": false,
       "careerUrl": "https://www.vistaequitypartners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:47:50.172244+00:00",
-      "jobs": [
-        {
-          "title": "Citrix Flex Sales Specialist",
-          "description": "Cloud Software Group Location: California, USA ; Illinois, USA ; Texas, USA ; Florida, USA ; Washington, USA ; North Carolina, USA ; Washington, DC, USA ; Remote Compensation: USD 147,109-251,556 / year Posted: Today Series B Mid-Senior Level Art And Entertainment Business Intelligence Business/Productivity Software Cloud Computing Cloud Management Data Management Data Storage Enterprise Software Hardware IaaS Information Security Internet Services IT Consulting and Outsourcing Mobile Network Ma",
-          "graduationDate": null,
-          "applyUrl": "https://vistaequitypartners.getro.com/companies/cloud-software-group-2/jobs/104335363-citrix-flex-sales-specialist#content",
-          "firstSeen": "2026-12-30",
-          "source": "scraper"
-        },
-        {
-          "title": "Cloud Software Group Location: California, USA ; Illinois, USA ; Texas, USA ; Florida, USA ; Washington, USA ; North Car",
-          "description": "olina, USA ; Washington, DC, USA ; Remote Compensation: USD 147,109-251,556 / year Posted: Today Series B Mid-Senior Level Art And Entertainment Business Intelligence Business/Productivity Software Cloud Computing Cloud Management Data Management Data Storage Enterprise Software Hardware IaaS Information Security Internet Services IT Consulting and Outsourcing Mobile Network Management Software Private Cloud Security Software Software Development Storage Technology Virtualization Web Development",
-          "graduationDate": null,
-          "applyUrl": "https://vistaequitypartners.getro.com/companies/cloud-software-group-2#content",
-          "firstSeen": "2026-12-30",
-          "source": "scraper"
-        },
-        {
-          "title": "Series B Mid-Senior Level Art And Entertainment Business Intelligence Business/Productivity Software Cloud Computing Clo",
-          "description": "ud Management Data Management Data Storage Enterprise Software Hardware IaaS Information Security Internet Services IT Consulting and Outsourcing Mobile Network Management Software Private Cloud Security Software Software Development Storage Technology Virtualization Web Development Series B Mid-Senior Level Art And Entertainment Business Intelligence Business/Productivity Software Cloud Computing Cloud Management Data Management Data Storage Enterprise Software Hardware IaaS Information Securit",
-          "graduationDate": null,
-          "applyUrl": "https://vistaequitypartners.getro.com/jobs",
-          "firstSeen": "2026-12-29",
-          "source": "scraper"
-        }
-      ]
+      "lastChecked": "2026-12-31T15:55:38.079814+00:00",
+      "jobs": []
     },
     "Global Infrastructure Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.global-infra.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:47:52.863203+00:00",
+      "lastChecked": "2026-12-31T15:55:40.614909+00:00",
       "jobs": []
     },
     "Warburg Pincus": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:48:00.262463+00:00",
+      "lastChecked": "2026-12-31T15:55:48.141478+00:00",
       "jobs": []
     },
     "Insight Venture Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.insightpartners.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:48:06.264563+00:00",
+      "lastChecked": "2026-12-31T15:55:53.657622+00:00",
       "jobs": [
         {
           "title": "pull-quote I stumbled into Insight as a summer analyst. I joined with no expectation of being here more than a summer. I",
@@ -238,35 +213,35 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:48:21.144783+00:00",
+      "lastChecked": "2026-12-31T15:56:07.268626+00:00",
       "jobs": []
     },
     "Coatue Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:48:29.820357+00:00",
+      "lastChecked": "2026-12-31T15:56:15.037309+00:00",
       "jobs": []
     },
     "Stepstone Group": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:48:42.405681+00:00",
+      "lastChecked": "2026-12-31T15:56:28.163416+00:00",
       "jobs": []
     },
     "Pantheon": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:48:50.465482+00:00",
+      "lastChecked": "2026-12-31T15:56:40.314032+00:00",
       "jobs": []
     },
     "Hamilton Lane": {
       "hasInternPosting": true,
       "careerUrl": "https://www.hamiltonlane.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:48:55.490720+00:00",
+      "lastChecked": "2026-12-31T15:56:44.065326+00:00",
       "jobs": [
         {
           "title": "Employee-led Initiatives",
@@ -298,7 +273,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.generalatlantic.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:48:58.700213+00:00",
+      "lastChecked": "2026-12-31T15:56:46.916384+00:00",
       "jobs": [
         {
           "title": "US and UK Undergraduates General Atlantic hires undergraduate students across all business functions – Investment Areas,",
@@ -378,54 +353,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:49:14.505769+00:00",
+      "lastChecked": "2026-12-31T15:56:57.007531+00:00",
       "jobs": []
     },
     "Bain Capital Private Equity": {
-      "hasInternPosting": true,
-      "careerUrl": "https://www.baincapital.com/careers",
-      "status": "ok",
-      "lastChecked": "2026-12-30T15:49:22.795849+00:00",
-      "jobs": [
-        {
-          "title": "Learning & development",
-          "description": "Bain Capital Academy is a firm-wide learning destination for employees to explore a vast library of internal and external courses, learn about upcoming training opportunities, and reference curricula from past programs. Global training programs occur at inflection points in an employee’s journey at Bain Capital. These programs focus on skills needed to excel in current roles and beyond. The L.E.A.D. program is designed to enhance the expertise of Platform Services professionals. Focused on skill",
-          "graduationDate": null,
-          "applyUrl": "https://www.baincapital.com/careers",
-          "firstSeen": "2026-05-09",
-          "source": "scraper"
-        },
-        {
-          "title": "Bain Capital Academy is a firm-wide learning destination for employees to explore a vast library of internal and externa",
-          "description": "l courses, learn about upcoming training opportunities, and reference curricula from past programs. Global training programs occur at inflection points in an employee’s journey at Bain Capital. These programs focus on skills needed to excel in current roles and beyond. The L.E.A.D. program is designed to enhance the expertise of Platform Services professionals. Focused on skill-building topics including leadership, entrepreneurship, agility, and development, the program equips participants for s",
-          "graduationDate": null,
-          "applyUrl": "https://www.baincapital.com/careers",
-          "firstSeen": "2026-04-18",
-          "source": "scraper"
-        },
-        {
-          "title": "Career growth & network",
-          "description": "We expect and recognize best efforts and foster a supportive environment that encourages stretch opportunities and facilitates growth. Team members build and leverage strong internal and external networks as the basis for the long-term partnerships we deeply value.",
-          "graduationDate": null,
-          "applyUrl": "https://www.baincapital.com/careers",
-          "firstSeen": "2026-05-09",
-          "source": "scraper"
-        },
-        {
-          "title": "We expect and recognize best efforts and foster a supportive environment that encourages stretch opportunities and facil",
-          "description": "itates growth. Team members build and leverage strong internal and external networks as the basis for the long-term partnerships we deeply value.",
-          "graduationDate": null,
-          "applyUrl": "https://www.baincapital.com/careers",
-          "firstSeen": "2026-04-18",
-          "source": "scraper"
-        }
-      ]
+      "hasInternPosting": false,
+      "careerUrl": null,
+      "status": "no_url",
+      "lastChecked": "2026-12-31T15:57:04.327101+00:00",
+      "jobs": []
     },
     "Brookfield Asset Management PIC Canada": {
       "hasInternPosting": true,
       "careerUrl": "https://www.brookfield.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:49:27.786834+00:00",
+      "lastChecked": "2026-12-31T15:57:08.918647+00:00",
       "jobs": [
         {
           "title": "Habitat for Humanity",
@@ -617,21 +559,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:49:41.428839+00:00",
+      "lastChecked": "2026-12-31T15:57:21.903173+00:00",
       "jobs": []
     },
     "Tiger Global Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:49:50.993655+00:00",
+      "lastChecked": "2026-12-31T15:57:28.809554+00:00",
       "jobs": []
     },
     "Blue OWL Gpsc Advisors": {
       "hasInternPosting": true,
       "careerUrl": "https://www.blueowl.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:49:54.454335+00:00",
+      "lastChecked": "2026-12-31T15:57:31.994799+00:00",
       "jobs": [
         {
           "title": "We offer long-term career development opportunities and mentorship from experienced leaders who empower our people to ta",
@@ -647,7 +589,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.eqtgroup.com/about/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:50:16.431422+00:00",
+      "lastChecked": "2026-12-31T15:57:43.570092+00:00",
       "jobs": [
         {
           "title": "Investment Intern – Life Sciences - Dementia Team - Amsterdam",
@@ -831,28 +773,28 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.lexingtonpartners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:50:19.518867+00:00",
+      "lastChecked": "2026-12-31T15:57:45.976634+00:00",
       "jobs": []
     },
     "BDT Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:50:32.143957+00:00",
+      "lastChecked": "2026-12-31T15:57:55.783181+00:00",
       "jobs": []
     },
     "Strategic Partners Fund Solutions Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:50:38.902031+00:00",
+      "lastChecked": "2026-12-31T15:58:02.587257+00:00",
       "jobs": []
     },
     "Sixth Street Advisers": {
       "hasInternPosting": true,
       "careerUrl": "https://www.sixthstreet.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:50:42.508351+00:00",
+      "lastChecked": "2026-12-31T15:58:05.243140+00:00",
       "jobs": [
         {
           "title": "Summer internship",
@@ -908,7 +850,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.goldmansachs.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:50:45.967887+00:00",
+      "lastChecked": "2026-12-31T15:58:08.667816+00:00",
       "jobs": [
         {
           "title": "Internships and Programs",
@@ -1052,21 +994,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:50:53.354460+00:00",
+      "lastChecked": "2026-12-31T15:58:15.906370+00:00",
       "jobs": []
     },
     "H.I.G. Capital": {
       "hasInternPosting": false,
       "careerUrl": "https://www.higcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:50:55.715754+00:00",
+      "lastChecked": "2026-12-31T15:58:18.149434+00:00",
       "jobs": []
     },
     "Blackrock Capital Investment Advisors": {
       "hasInternPosting": true,
       "careerUrl": "https://www.blackrock.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:50:59.087322+00:00",
+      "lastChecked": "2026-12-31T15:58:22.077744+00:00",
       "jobs": [
         {
           "title": "Navigating Internal Mobility? Here’s What Worked for These BlackRock Leaders You may not always be sure when – or how – to make your next career move, whether that means switching to a different team,",
@@ -1106,7 +1048,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://visionfund.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:51:02.472887+00:00",
+      "lastChecked": "2026-12-31T15:58:25.754052+00:00",
       "jobs": [
         {
           "title": "Portfolio Careers",
@@ -1154,28 +1096,28 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.hillhouseinvestment.com/join-us",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:51:14.123383+00:00",
+      "lastChecked": "2026-12-31T15:58:40.370067+00:00",
       "jobs": []
     },
     "Hongshan Capital Advisors Limited": {
       "hasInternPosting": false,
       "careerUrl": "https://www.hongshan.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:51:28.692215+00:00",
+      "lastChecked": "2026-12-31T15:58:54.673383+00:00",
       "jobs": []
     },
     "Clearlake Capital Group": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:51:36.035298+00:00",
+      "lastChecked": "2026-12-31T15:59:01.927108+00:00",
       "jobs": []
     },
     "Adams Street Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.adamsstreetpartners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:51:41.814308+00:00",
+      "lastChecked": "2026-12-31T15:59:05.488911+00:00",
       "jobs": [
         {
           "title": "Please update your browser.",
@@ -1351,21 +1293,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:51:53.043977+00:00",
+      "lastChecked": "2026-12-31T15:59:15.475849+00:00",
       "jobs": []
     },
     "Platinum Equity Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:52:04.469222+00:00",
+      "lastChecked": "2026-12-31T15:59:27.011236+00:00",
       "jobs": []
     },
     "Ardian Investment UK Limited": {
       "hasInternPosting": true,
       "careerUrl": "https://www.ardian.com/join-us",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:52:22.121854+00:00",
+      "lastChecked": "2026-12-31T15:59:41.163922+00:00",
       "jobs": [
         {
           "title": "Follow Ardian Jobs & Internships",
@@ -1400,8 +1342,48 @@
           "source": "scraper"
         },
         {
+          "title": "Expansion Intern - January 2027I Milan (M/F)",
+          "description": "Expansion Expansion Intern - January 2027I Milan (M/F)",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Expansion-Intern---January-2027I-Milan--M-F-_JR1002270",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Audit Interne Stage - Février 2027 I Paris (H/F)",
+          "description": "Audit Audit Interne Stage - Février 2027 I Paris (H/F)",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – Summer 2027 I NYC",
+          "description": "Secondaries & Primaries Secondaries & Primaries Intern – Summer 2027 I NYC",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – September 2026 I Montreal",
+          "description": "Secondaries & Primaries Secondaries & Primaries Intern – September 2026 I Montreal",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Sales Intern - 4 Jan 2027 I Singapore (M/F)",
+          "description": "Investor Relations Sales Intern - 4 Jan 2027 I Singapore (M/F)",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
           "title": "Openings at Ardian",
-          "description": "Follow Ardian Jobs & Internships Filters City City Abu Dhabi Amsterdam Beijing Copenhagen Frankfurt Hong Kong London Luxembourg Madrid Milan Montreal New York Paris Paris La Défense San Francisco Santiago Chile Seoul Singapore St. Helier Stockholm Sydney Tokyo Zurich Department Department Secondaries & Primaries Fund Finance Secondaries & Primaries Data Legal Real Estate Buyout Sustainability Investor Relations Expansion Infrastructure Customized Solutions Compliance Finance Audit Contract type",
+          "description": "Follow Ardian Jobs & Internships",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/showcase/jobs-&-internships/ ",
           "firstSeen": "2026-04-18",
@@ -1411,8 +1393,8 @@
           "title": "Filters City City Abu Dhabi Amsterdam Beijing Copenhagen Frankfurt Hong Kong London Luxembourg Madrid Milan Montreal New",
           "description": "York Paris Paris La Défense San Francisco Santiago Chile Seoul Singapore St. Helier Stockholm Sydney Tokyo Zurich Department Department Secondaries & Primaries Fund Finance Secondaries & Primaries Data Legal Real Estate Buyout Sustainability Investor Relations Expansion Infrastructure Customized Solutions Compliance Finance Audit Contract type Contract type Apprenticeship Fixed-term Internship Permanent Seasonal Student Start date End date See All Search Secondaries & Primaries Secondaries & Pri",
           "graduationDate": null,
-          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
-          "firstSeen": "2026-12-30",
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1488,8 +1470,88 @@
           "source": "scraper"
         },
         {
+          "title": "Expansion Expansion Intern - January 2027I Milan (M/F) Milan View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Expansion-Intern---January-2027I-Milan--M-F-_JR1002270",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Expansion Expansion Intern - January 2027I Milan (M/F)",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Expansion-Intern---January-2027I-Milan--M-F-_JR1002270",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Audit Audit Interne Stage - Février 2027 I Paris (H/F) Paris View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Audit Audit Interne Stage - Février 2027 I Paris (H/F)",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – Summer 2027 I NYC New York View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – Summer 2027 I NYC",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – September 2026 I Montreal Montreal View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – September 2026 I Montreal",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Investor Relations Sales Intern - 4 Jan 2027 I Singapore (M/F) Singapore View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Investor Relations Sales Intern - 4 Jan 2027 I Singapore (M/F)",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
           "title": "Ardian Jobs & Internships",
-          "description": "Ardian Jobs & Internships 43,780 followers 2w",
+          "description": "Ardian Jobs & Internships 43,790 followers 2w",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-name",
           "firstSeen": "2026-12-16",
@@ -1497,7 +1559,7 @@
         },
         {
           "title": "Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com",
-          "description": "Ardian Jobs & Internships 43,780 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern based in Frankfurt. Interested by this offer ? Start preparing for a potential interview today ! Visit our Resource Center to read former intern testimonies, and access advice from our recruitment team. https://lnkd.in/eArqiqr4 Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com 54 3 Comments Like Comment Share",
+          "description": "Ardian Jobs & Internships 43,790 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern based in Frankfurt. Interested by this offer ? Start preparing for a potential interview today ! Visit our Resource Center to read former intern testimonies, and access advice from our recruitment team. https://lnkd.in/eArqiqr4 Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com 54 3 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fardian%2Ewd103%2Emyworkdayjobs%2Ecom%2FArdianCareers%2Fjob%2FFrankfurt%2FInfrastructure-Private-Equity-Analyst-Internship---Q2-Q4-2027---Frankfurt--M-F-_JR1002383&urlhash=5Eun&trk=organization_guest_main-feed-card_feed-article-content",
           "firstSeen": "2026-12-16",
@@ -1528,27 +1590,27 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern",
+          "title": "Ardian Jobs & Internships 43,790 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern",
           "description": "based in Frankfurt. Interested by this offer ? Start preparing for a potential interview today ! Visit our Resource Center to read former intern testimonies, and access advice from our recruitment team. https://lnkd.in/eArqiqr4 Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com 54 3 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/posts/jobs-%26-internships_infrastructure-private-equity-analyst-internship-activity-7538982246666457088-nLJs",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 2w Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w",
+          "title": "Ardian Jobs & Internships 43,790 followers 2w",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1592,11 +1654,27 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post 📢 Opportunité de stage chez Ardian !\n\nNotre équipe Legal",
+          "title": "Ardian Jobs & Internships 43,790 followers 3w Report this post 📢 Opportunité de stage chez Ardian !\n\nNotre équipe Legal",
           "description": "Corporate est à la recherche d’un(e) stagiaire pour une durée de 6 mois, à partir de juillet 2027. Une belle opportunité de rejoindre une équipe dynamique et de découvrir les enjeux juridiques d’un acteur majeur du private equity dans un environnement international. N'hésitez pas à partager cette offre au sein de votre réseau ! #Stage #Legal #CorporateLaw #PrivateEquity #ArdianCareers https://lnkd.in/ermKXgdF Legal Corporate Stage - Juillet 2027 I Paris (M/F) ardian.wd103.myworkdayjobs.com 16",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_legal-corporate-stage-juillet-2027-i-paris-activity-7536800469067665408-4mlY",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Ardian Jobs & Internships 43,790 followers 3w Report this post",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Ardian Jobs & Internships 43,790 followers 3w",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1608,35 +1686,35 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post Nous recherchons un(e) stagiaire pour rejoindre notre équ",
+          "title": "Ardian Jobs & Internships 43,790 followers 3w Report this post Nous recherchons un(e) stagiaire pour rejoindre notre équ",
           "description": "ipe Infrastructure pour un stage de 6 mois au second semestre 2027. Vous souhaitez découvrir l’univers de l’investissement en infrastructure au sein d’un acteur majeur du private equity ? N'hésitez pas à postuler ou à me contacter pour en savoir plus ! #Stage #Infrastructure #PrivateEquity #Ardian https://lnkd.in/dbPsdKmK Private Equity Infrastructure Stage - Juillet ou Septembre 2027 | Paris (H/F) ardian.wd103.myworkdayjobs.com 131 2 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_private-equity-infrastructure-stage-juillet-activity-7536794907886387202-s5D9",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 4w Report this post 📢 Nous recrutons en stage en Legal Structuration chez Ard",
+          "title": "Ardian Jobs & Internships 43,790 followers 4w Report this post 📢 Nous recrutons en stage en Legal Structuration chez Ard",
           "description": "ian ! Cela vous intéresse ? Retrouvez l'offre et postulez directement via Ardian Careers ou n'hésitez pas à la partager autour de vous ! https://lnkd.in/eNkQt872 #Stage #Legal #Structuration #PrivateEquity #InvestmentManagement #Ardian #Recrutement #Juriste #Avocat Legal-Structuration Stage - Juillet 2027 I Paris (H/F) ardian.wd103.myworkdayjobs.com 4 Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_legal-structuration-stage-juillet-2027-activity-7533889842720653312-Kybm",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 4w Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 4w Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 4w",
+          "title": "Ardian Jobs & Internships 43,790 followers 4w",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1648,27 +1726,27 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Report this post L'équipe Relations Investisseurs Europe du Sud/Moyen Ori",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Report this post L'équipe Relations Investisseurs Europe du Sud/Moyen Ori",
           "description": "ent propose un stage de 6 mois, à Paris, à partir de janvier 2027: https://lnkd.in/e2K7NYqV ardian.wd103.myworkdayjobs.com 15 2 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_l%C3%A9quipe-relations-investisseurs-europe-du-activity-7529096108732702720-eayE",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1680,35 +1758,35 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships reposted this HEC Maroc 6,117 followers 1mo Report this post Retour sur notre Dîner d’exceptio",
+          "title": "Ardian Jobs & Internships reposted this HEC Maroc 6,133 followers 1mo Report this post Retour sur notre Dîner d’exceptio",
           "description": "n avec Omar Fjer 🇲🇦 HEC Maroc a eu le plaisir de recevoir Omar Fjer, Managing Director, Head of Real Estate France & Co-Head of Real Estate Acquisitions chez Ardian, pour un dîner d’échanges avec nos membres. Autour d’une même table, il a partagé son parcours et son regard sur l’investissement, avec beaucoup de générosité et de sincérité. Un grand merci à lui pour son temps et ses conseils, et à tous les participants pour cette belle soirée. Rendez-vous très bientôt pour nos prochaines rencontr",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/posts/activity-7528437043182325760-5KdB",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
           "title": "Meet Pauline Massiot, Product Specialist Analyst in Ardian's Investor Relations team.",
-          "description": "Ardian Jobs & Internships 43,780 followers 1mo Edited Report this post ✨ Meet Pauline Massiot , Product Specialist Analyst in Ardian 's Investor Relations team. Throughout the fundraising process, Pauline works alongside Investor Relations and investment teams to help prospective investors gain a clear understanding of Ardian’s funds. From responding to due diligence questions to developing marketing materials, she helps communicate Ardian’s investment strategies and track record. Her advice",
+          "description": "Ardian Jobs & Internships 43,790 followers 1mo Edited Report this post ✨ Meet Pauline Massiot , Product Specialist Analyst in Ardian 's Investor Relations team. Throughout the fundraising process, Pauline works alongside Investor Relations and investment teams to help prospective investors gain a clear understanding of Ardian’s funds. From responding to due diligence questions to developing marketing materials, she helps communicate Ardian’s investment strategies and track record. Her advice",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/posts/jobs-%26-internships_meet-pauline-massiot-product-specialist-activity-7526689438555471874-Itjz",
           "firstSeen": "2026-11-13",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Edited Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Edited Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Edited",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Edited",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1726,6 +1804,94 @@
           "applyUrl": "https://www.linkedin.com/showcase/jobs-&-internships/",
           "firstSeen": "2026-08-12",
           "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – Summer 2027 I NYC",
+          "description": "New York | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – September 2026 I NYC",
+          "description": "New York | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – September 2026 I Montreal",
+          "description": "Montreal | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – January 2026 I Montreal",
+          "description": "Montreal | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/Montreal/Secondaries---Primaries-Intern---January-2026-I-Montreal_JR1002253",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – Summer 2028 I NYC",
+          "description": "New York | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/New-York/Secondaries---Primaries-Intern---Summer-2028-I-NYC_JR1002267",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Buyout Intern - December 2026I Milan (M/F)",
+          "description": "Milan | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/Milan/Buyout-Intern---December-2026I-Milan--M-F-_JR1002317",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Buyout Intern - March 2027I Milan (M/F)",
+          "description": "Milan | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/Milan/Buyout-Intern---March-2027I-Milan--M-F-_JR1002349",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – September 2027 I NYC",
+          "description": "New York | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/New-York/Secondaries---Primaries-Intern---September-2027-I-NYC_JR1002354",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Investor Solutions Intern - Internship June 2027- Frankfurt (M/F)",
+          "description": "Frankfurt | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/Frankfurt/Investor-Solutions-Intern---Internship-June-2027--Frankfurt--M-F-_JR1002313",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern - July 2027 / Frankfurt (M/F)",
+          "description": "Frankfurt | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/Frankfurt/Secondaries---Primaries-Intern---July-2027---Frankfurt--M-F-_JR1002222",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern - April 2027 / Frankfurt (M/F)",
+          "description": "Frankfurt | Posted: Posted 30+ Days Ago",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/job/Frankfurt/Secondaries---Primaries-Intern---April-2027---Frankfurt--M-F-_JR1002221",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
         }
       ]
     },
@@ -1733,14 +1899,14 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:52:59.167424+00:00",
+      "lastChecked": "2026-12-31T16:00:13.835769+00:00",
       "jobs": []
     },
     "Ardian France": {
       "hasInternPosting": true,
       "careerUrl": "https://www.ardian.com/join-us",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:53:16.011953+00:00",
+      "lastChecked": "2026-12-31T16:00:27.065623+00:00",
       "jobs": [
         {
           "title": "Follow Ardian Jobs & Internships",
@@ -1775,8 +1941,48 @@
           "source": "scraper"
         },
         {
+          "title": "Expansion Intern - January 2027I Milan (M/F)",
+          "description": "Expansion Expansion Intern - January 2027I Milan (M/F)",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Expansion-Intern---January-2027I-Milan--M-F-_JR1002270",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Audit Interne Stage - Février 2027 I Paris (H/F)",
+          "description": "Audit Audit Interne Stage - Février 2027 I Paris (H/F)",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – Summer 2027 I NYC",
+          "description": "Secondaries & Primaries Secondaries & Primaries Intern – Summer 2027 I NYC",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Intern – September 2026 I Montreal",
+          "description": "Secondaries & Primaries Secondaries & Primaries Intern – September 2026 I Montreal",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Sales Intern - 4 Jan 2027 I Singapore (M/F)",
+          "description": "Investor Relations Sales Intern - 4 Jan 2027 I Singapore (M/F)",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
           "title": "Openings at Ardian",
-          "description": "Follow Ardian Jobs & Internships Filters City City Abu Dhabi Amsterdam Beijing Copenhagen Frankfurt Hong Kong London Luxembourg Madrid Milan Montreal New York Paris Paris La Défense San Francisco Santiago Chile Seoul Singapore St. Helier Stockholm Sydney Tokyo Zurich Department Department Secondaries & Primaries Fund Finance Secondaries & Primaries Data Legal Real Estate Buyout Sustainability Investor Relations Expansion Infrastructure Customized Solutions Compliance Finance Audit Contract type",
+          "description": "Follow Ardian Jobs & Internships",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/showcase/jobs-&-internships/ ",
           "firstSeen": "2026-04-18",
@@ -1786,8 +1992,8 @@
           "title": "Filters City City Abu Dhabi Amsterdam Beijing Copenhagen Frankfurt Hong Kong London Luxembourg Madrid Milan Montreal New",
           "description": "York Paris Paris La Défense San Francisco Santiago Chile Seoul Singapore St. Helier Stockholm Sydney Tokyo Zurich Department Department Secondaries & Primaries Fund Finance Secondaries & Primaries Data Legal Real Estate Buyout Sustainability Investor Relations Expansion Infrastructure Customized Solutions Compliance Finance Audit Contract type Contract type Apprenticeship Fixed-term Internship Permanent Seasonal Student Start date End date See All Search Secondaries & Primaries Secondaries & Pri",
           "graduationDate": null,
-          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
-          "firstSeen": "2026-12-30",
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1863,8 +2069,88 @@
           "source": "scraper"
         },
         {
+          "title": "Expansion Expansion Intern - January 2027I Milan (M/F) Milan View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Expansion-Intern---January-2027I-Milan--M-F-_JR1002270",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Expansion Expansion Intern - January 2027I Milan (M/F)",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Expansion-Intern---January-2027I-Milan--M-F-_JR1002270",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Audit Audit Interne Stage - Février 2027 I Paris (H/F) Paris View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Audit Audit Interne Stage - Février 2027 I Paris (H/F)",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – Summer 2027 I NYC New York View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – Summer 2027 I NYC",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – September 2026 I Montreal Montreal View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Secondaries & Primaries Secondaries & Primaries Intern – September 2026 I Montreal",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Investor Relations Sales Intern - 4 Jan 2027 I Singapore (M/F) Singapore View",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Investor Relations Sales Intern - 4 Jan 2027 I Singapore (M/F)",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Singapore/Sales-Intern---4-Jan-2027-I-Singapore--M-F-_JR1002250",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
           "title": "Ardian Jobs & Internships",
-          "description": "Ardian Jobs & Internships 43,780 followers 2w",
+          "description": "Ardian Jobs & Internships 43,790 followers 2w",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-name",
           "firstSeen": "2026-12-16",
@@ -1872,7 +2158,7 @@
         },
         {
           "title": "Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com",
-          "description": "Ardian Jobs & Internships 43,780 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern based in Frankfurt. Interested by this offer ? Start preparing for a potential interview today ! Visit our Resource Center to read former intern testimonies, and access advice from our recruitment team. https://lnkd.in/eArqiqr4 Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com 54 3 Comments Like Comment Share",
+          "description": "Ardian Jobs & Internships 43,790 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern based in Frankfurt. Interested by this offer ? Start preparing for a potential interview today ! Visit our Resource Center to read former intern testimonies, and access advice from our recruitment team. https://lnkd.in/eArqiqr4 Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com 54 3 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fardian%2Ewd103%2Emyworkdayjobs%2Ecom%2FArdianCareers%2Fjob%2FFrankfurt%2FInfrastructure-Private-Equity-Analyst-Internship---Q2-Q4-2027---Frankfurt--M-F-_JR1002383&urlhash=5Eun&trk=organization_guest_main-feed-card_feed-article-content",
           "firstSeen": "2026-12-16",
@@ -1903,27 +2189,27 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern",
+          "title": "Ardian Jobs & Internships 43,790 followers 2w Report this post Ardian Germany is recruiting for an Infrastructure Intern",
           "description": "based in Frankfurt. Interested by this offer ? Start preparing for a potential interview today ! Visit our Resource Center to read former intern testimonies, and access advice from our recruitment team. https://lnkd.in/eArqiqr4 Infrastructure Private Equity Analyst Internship - Q2-Q4 2027 / Frankfurt (M/F) ardian.wd103.myworkdayjobs.com 54 3 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/posts/jobs-%26-internships_infrastructure-private-equity-analyst-internship-activity-7538982246666457088-nLJs",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 2w Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w",
+          "title": "Ardian Jobs & Internships 43,790 followers 2w",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1967,11 +2253,27 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post 📢 Opportunité de stage chez Ardian !\n\nNotre équipe Legal",
+          "title": "Ardian Jobs & Internships 43,790 followers 3w Report this post 📢 Opportunité de stage chez Ardian !\n\nNotre équipe Legal",
           "description": "Corporate est à la recherche d’un(e) stagiaire pour une durée de 6 mois, à partir de juillet 2027. Une belle opportunité de rejoindre une équipe dynamique et de découvrir les enjeux juridiques d’un acteur majeur du private equity dans un environnement international. N'hésitez pas à partager cette offre au sein de votre réseau ! #Stage #Legal #CorporateLaw #PrivateEquity #ArdianCareers https://lnkd.in/ermKXgdF Legal Corporate Stage - Juillet 2027 I Paris (M/F) ardian.wd103.myworkdayjobs.com 16",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_legal-corporate-stage-juillet-2027-i-paris-activity-7536800469067665408-4mlY",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Ardian Jobs & Internships 43,790 followers 3w Report this post",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
+          "firstSeen": "2026-12-31",
+          "source": "scraper"
+        },
+        {
+          "title": "Ardian Jobs & Internships 43,790 followers 3w",
+          "description": "",
+          "graduationDate": null,
+          "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -1983,35 +2285,35 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 2w Report this post Nous recherchons un(e) stagiaire pour rejoindre notre équ",
+          "title": "Ardian Jobs & Internships 43,790 followers 3w Report this post Nous recherchons un(e) stagiaire pour rejoindre notre équ",
           "description": "ipe Infrastructure pour un stage de 6 mois au second semestre 2027. Vous souhaitez découvrir l’univers de l’investissement en infrastructure au sein d’un acteur majeur du private equity ? N'hésitez pas à postuler ou à me contacter pour en savoir plus ! #Stage #Infrastructure #PrivateEquity #Ardian https://lnkd.in/dbPsdKmK Private Equity Infrastructure Stage - Juillet ou Septembre 2027 | Paris (H/F) ardian.wd103.myworkdayjobs.com 131 2 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_private-equity-infrastructure-stage-juillet-activity-7536794907886387202-s5D9",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 4w Report this post 📢 Nous recrutons en stage en Legal Structuration chez Ard",
+          "title": "Ardian Jobs & Internships 43,790 followers 4w Report this post 📢 Nous recrutons en stage en Legal Structuration chez Ard",
           "description": "ian ! Cela vous intéresse ? Retrouvez l'offre et postulez directement via Ardian Careers ou n'hésitez pas à la partager autour de vous ! https://lnkd.in/eNkQt872 #Stage #Legal #Structuration #PrivateEquity #InvestmentManagement #Ardian #Recrutement #Juriste #Avocat Legal-Structuration Stage - Juillet 2027 I Paris (H/F) ardian.wd103.myworkdayjobs.com 4 Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_legal-structuration-stage-juillet-2027-activity-7533889842720653312-Kybm",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 4w Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 4w Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 4w",
+          "title": "Ardian Jobs & Internships 43,790 followers 4w",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -2023,27 +2325,27 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Report this post L'équipe Relations Investisseurs Europe du Sud/Moyen Ori",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Report this post L'équipe Relations Investisseurs Europe du Sud/Moyen Ori",
           "description": "ent propose un stage de 6 mois, à Paris, à partir de janvier 2027: https://lnkd.in/e2K7NYqV ardian.wd103.myworkdayjobs.com 15 2 Comments Like Comment Share",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/posts/jobs-%26-internships_l%C3%A9quipe-relations-investisseurs-europe-du-activity-7529096108732702720-eayE",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -2055,35 +2357,35 @@
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships reposted this HEC Maroc 6,117 followers 1mo Report this post Retour sur notre Dîner d’exceptio",
+          "title": "Ardian Jobs & Internships reposted this HEC Maroc 6,133 followers 1mo Report this post Retour sur notre Dîner d’exceptio",
           "description": "n avec Omar Fjer 🇲🇦 HEC Maroc a eu le plaisir de recevoir Omar Fjer, Managing Director, Head of Real Estate France & Co-Head of Real Estate Acquisitions chez Ardian, pour un dîner d’échanges avec nos membres. Autour d’une même table, il a partagé son parcours et son regard sur l’investissement, avec beaucoup de générosité et de sincérité. Un grand merci à lui pour son temps et ses conseils, et à tous les participants pour cette belle soirée. Rendez-vous très bientôt pour nos prochaines rencontr",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/posts/activity-7528437043182325760-5KdB",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
           "title": "Meet Pauline Massiot, Product Specialist Analyst in Ardian's Investor Relations team.",
-          "description": "Ardian Jobs & Internships 43,780 followers 1mo Edited Report this post ✨ Meet Pauline Massiot , Product Specialist Analyst in Ardian 's Investor Relations team. Throughout the fundraising process, Pauline works alongside Investor Relations and investment teams to help prospective investors gain a clear understanding of Ardian’s funds. From responding to due diligence questions to developing marketing materials, she helps communicate Ardian’s investment strategies and track record. Her advice",
+          "description": "Ardian Jobs & Internships 43,790 followers 1mo Edited Report this post ✨ Meet Pauline Massiot , Product Specialist Analyst in Ardian 's Investor Relations team. Throughout the fundraising process, Pauline works alongside Investor Relations and investment teams to help prospective investors gain a clear understanding of Ardian’s funds. From responding to due diligence questions to developing marketing materials, she helps communicate Ardian’s investment strategies and track record. Her advice",
           "graduationDate": null,
           "applyUrl": "https://www.linkedin.com/posts/jobs-%26-internships_meet-pauline-massiot-product-specialist-activity-7526689438555471874-Itjz",
           "firstSeen": "2026-11-13",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Edited Report this post",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Edited Report this post",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
-          "title": "Ardian Jobs & Internships 43,780 followers 1mo Edited",
+          "title": "Ardian Jobs & Internships 43,790 followers 1mo Edited",
           "description": "",
           "graduationDate": null,
           "applyUrl": "https://fr.linkedin.com/showcase/jobs-&-internships/?trk=organization_guest_main-feed-card_feed-actor-image",
-          "firstSeen": "2026-12-30",
+          "firstSeen": "2026-12-31",
           "source": "scraper"
         },
         {
@@ -2108,42 +2410,42 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:53:26.170987+00:00",
+      "lastChecked": "2026-12-31T16:00:38.884724+00:00",
       "jobs": []
     },
     "Apax Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:53:37.996275+00:00",
+      "lastChecked": "2026-12-31T16:00:49.714435+00:00",
       "jobs": []
     },
     "HG": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:53:50.308497+00:00",
+      "lastChecked": "2026-12-31T16:00:59.648630+00:00",
       "jobs": []
     },
     "GTCR": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:53:58.285103+00:00",
+      "lastChecked": "2026-12-31T16:01:06.493471+00:00",
       "jobs": []
     },
     "Veritas Capital Fund Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:54:11.781993+00:00",
+      "lastChecked": "2026-12-31T16:01:18.772547+00:00",
       "jobs": []
     },
     "BC Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.bcpartners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:54:16.757142+00:00",
+      "lastChecked": "2026-12-31T16:01:22.714094+00:00",
       "jobs": [
         {
           "title": "Local networks, global insights",
@@ -2159,14 +2461,14 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:54:36.860642+00:00",
+      "lastChecked": "2026-12-31T16:01:39.944024+00:00",
       "jobs": []
     },
     "Brookfield Renewable Energy Group": {
       "hasInternPosting": true,
       "careerUrl": "https://www.brookfield.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:54:41.659276+00:00",
+      "lastChecked": "2026-12-31T16:01:44.528464+00:00",
       "jobs": [
         {
           "title": "Habitat for Humanity",
@@ -2358,14 +2660,14 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:54:49.008998+00:00",
+      "lastChecked": "2026-12-31T16:01:51.869334+00:00",
       "jobs": []
     },
     "Brookfield Asset Management PIC Adviser Private Equity": {
       "hasInternPosting": true,
       "careerUrl": "https://www.brookfield.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:54:53.881351+00:00",
+      "lastChecked": "2026-12-31T16:01:56.421824+00:00",
       "jobs": [
         {
           "title": "Habitat for Humanity",
@@ -2557,14 +2859,14 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:55:01.498368+00:00",
+      "lastChecked": "2026-12-31T16:02:03.774045+00:00",
       "jobs": []
     },
     "Digitalbridge Investment Management": {
       "hasInternPosting": true,
       "careerUrl": "https://www.digitalbridge.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:55:04.601498+00:00",
+      "lastChecked": "2026-12-31T16:02:06.817593+00:00",
       "jobs": [
         {
           "title": "Private Equity Intern Singapore, Singapore",
@@ -2612,14 +2914,14 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:55:14.338628+00:00",
+      "lastChecked": "2026-12-31T16:02:14.847751+00:00",
       "jobs": []
     },
     "GCM Customized Fund Investment Group": {
       "hasInternPosting": true,
       "careerUrl": "https://www.gcmgrosvenor.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:55:18.933681+00:00",
+      "lastChecked": "2026-12-31T16:02:18.268273+00:00",
       "jobs": [
         {
           "title": "www.internet-signalement.gouv.fr",
@@ -2707,21 +3009,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:55:28.287651+00:00",
+      "lastChecked": "2026-12-31T16:02:25.605382+00:00",
       "jobs": []
     },
     "Nordic Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:55:44.220957+00:00",
+      "lastChecked": "2026-12-31T16:02:38.249816+00:00",
       "jobs": []
     },
     "Roark Capital Management": {
       "hasInternPosting": true,
-      "careerUrl": "https://www.roarkcapital.com/careers/students",
+      "careerUrl": "https://www.roarkcapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:55:50.037370+00:00",
+      "lastChecked": "2026-12-31T16:02:40.920933+00:00",
       "jobs": [
         {
           "title": "We believe investing is a team sport.",
@@ -2777,21 +3079,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:56:05.532993+00:00",
+      "lastChecked": "2026-12-31T16:02:53.194223+00:00",
       "jobs": []
     },
     "TJC": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:56:18.010573+00:00",
+      "lastChecked": "2026-12-31T16:03:04.184634+00:00",
       "jobs": []
     },
     "Blackrock Alternatives Management": {
       "hasInternPosting": true,
       "careerUrl": "https://www.blackrock.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:56:21.447788+00:00",
+      "lastChecked": "2026-12-31T16:03:07.603452+00:00",
       "jobs": [
         {
           "title": "Navigating Internal Mobility? Here’s What Worked for These BlackRock Leaders You may not always be sure when – or how – to make your next career move, whether that means switching to a different team,",
@@ -2831,7 +3133,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.psgequity.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:56:25.305718+00:00",
+      "lastChecked": "2026-12-31T16:03:10.899236+00:00",
       "jobs": [
         {
           "title": "We see you are visiting from an Internet Explorer browser. Due to the deprecation of Internet Explorer and for security",
@@ -2855,7 +3157,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.macquarie.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:56:29.327911+00:00",
+      "lastChecked": "2026-12-31T16:03:14.337069+00:00",
       "jobs": [
         {
           "title": "Graduates and Interns",
@@ -2951,7 +3253,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.castlelake.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:56:33.522377+00:00",
+      "lastChecked": "2026-12-31T16:03:17.624127+00:00",
       "jobs": [
         {
           "title": "Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical s",
@@ -3007,21 +3309,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:56:48.084765+00:00",
+      "lastChecked": "2026-12-31T16:03:31.969215+00:00",
       "jobs": []
     },
     "TDR Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:57:04.137486+00:00",
+      "lastChecked": "2026-12-31T16:03:45.113470+00:00",
       "jobs": []
     },
     "LGT Capital Partners Ireland Limited": {
       "hasInternPosting": true,
       "careerUrl": "https://www.lgtcp.com/jobs",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:57:11.956643+00:00",
+      "lastChecked": "2026-12-31T16:03:53.952727+00:00",
       "jobs": [
         {
           "title": "Learning and development",
@@ -3061,42 +3363,42 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:57:22.711524+00:00",
+      "lastChecked": "2026-12-31T16:04:04.644853+00:00",
       "jobs": []
     },
     "D1 Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:57:29.615939+00:00",
+      "lastChecked": "2026-12-31T16:04:11.189553+00:00",
       "jobs": []
     },
     "Dragoneer Investment Group": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:57:39.194677+00:00",
+      "lastChecked": "2026-12-31T16:04:19.193349+00:00",
       "jobs": []
     },
     "Berkshire Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:57:46.540429+00:00",
+      "lastChecked": "2026-12-31T16:04:26.572075+00:00",
       "jobs": []
     },
     "New Mountain Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:57:57.390420+00:00",
+      "lastChecked": "2026-12-31T16:04:36.808139+00:00",
       "jobs": []
     },
     "Macquarie Infrastructure Partners": {
       "hasInternPosting": true,
       "careerUrl": "https://www.macquarie.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:58:01.033971+00:00",
+      "lastChecked": "2026-12-31T16:04:40.045843+00:00",
       "jobs": [
         {
           "title": "Graduates and Interns",
@@ -3192,140 +3494,140 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:58:07.554587+00:00",
+      "lastChecked": "2026-12-31T16:04:46.597007+00:00",
       "jobs": []
     },
     "Astorg Asset Management Sarl": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:58:14.951800+00:00",
+      "lastChecked": "2026-12-31T16:04:53.916258+00:00",
       "jobs": []
     },
     "KPS Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:58:29.971533+00:00",
+      "lastChecked": "2026-12-31T16:05:03.895760+00:00",
       "jobs": []
     },
     "American Securities": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:58:38.886959+00:00",
+      "lastChecked": "2026-12-31T16:05:10.770753+00:00",
       "jobs": []
     },
     "Onex Partners Manager": {
       "hasInternPosting": false,
       "careerUrl": "https://www.onex.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:58:41.142775+00:00",
+      "lastChecked": "2026-12-31T16:05:12.695967+00:00",
       "jobs": []
     },
     "MBK Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:58:47.852834+00:00",
+      "lastChecked": "2026-12-31T16:05:19.137375+00:00",
       "jobs": []
     },
     "Harvest Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:59:01.810577+00:00",
+      "lastChecked": "2026-12-31T16:05:36.097434+00:00",
       "jobs": []
     },
     "Portfolio Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:59:10.854101+00:00",
+      "lastChecked": "2026-12-31T16:05:43.314252+00:00",
       "jobs": []
     },
     "BTG Pactual Asset Management US": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:59:17.827177+00:00",
+      "lastChecked": "2026-12-31T16:05:50.533045+00:00",
       "jobs": []
     },
     "50 South Capital Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:59:25.630278+00:00",
+      "lastChecked": "2026-12-31T16:06:02.990736+00:00",
       "jobs": []
     },
     "TCV": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:59:33.551779+00:00",
+      "lastChecked": "2026-12-31T16:06:10.027137+00:00",
       "jobs": []
     },
     "Generation Investment Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.generationim.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:59:38.197698+00:00",
+      "lastChecked": "2026-12-31T16:06:13.963569+00:00",
       "jobs": []
     },
     "Quantum Capital Group": {
       "hasInternPosting": false,
       "careerUrl": "https://www.quantumcapitalgroup.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T15:59:40.226258+00:00",
+      "lastChecked": "2026-12-31T16:06:15.699562+00:00",
       "jobs": []
     },
     "SVB Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:59:47.052447+00:00",
+      "lastChecked": "2026-12-31T16:06:22.489758+00:00",
       "jobs": []
     },
     "Stepstone Group Real Assets": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T15:59:59.155443+00:00",
+      "lastChecked": "2026-12-31T16:06:32.973521+00:00",
       "jobs": []
     },
     "Accel-KKR": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:00:13.534920+00:00",
+      "lastChecked": "2026-12-31T16:06:42.851539+00:00",
       "jobs": []
     },
     "Partners Group AG": {
       "hasInternPosting": false,
       "careerUrl": "https://www.partnersgroup.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:00:21.455272+00:00",
+      "lastChecked": "2026-12-31T16:06:48.550093+00:00",
       "jobs": []
     },
     "Madison Dearborn Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:00:29.259197+00:00",
+      "lastChecked": "2026-12-31T16:07:00.882645+00:00",
       "jobs": []
     },
     "JAB Consumer Fund Management Sarl": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:00:40.803839+00:00",
+      "lastChecked": "2026-12-31T16:07:11.654645+00:00",
       "jobs": []
     },
     "Audax Private Equity": {
       "hasInternPosting": true,
       "careerUrl": "https://www.audaxprivateequity.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:00:43.891798+00:00",
+      "lastChecked": "2026-12-31T16:07:14.188874+00:00",
       "jobs": [
         {
           "title": "2028 Private Equity Deal Summer Analyst - Dartmouth",
@@ -3349,28 +3651,28 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:00:55.793046+00:00",
+      "lastChecked": "2026-12-31T16:07:22.406840+00:00",
       "jobs": []
     },
     "Waterland Private Equity Investments": {
       "hasInternPosting": false,
-      "careerUrl": "https://www.waterland.nu/careers",
-      "status": "ok",
-      "lastChecked": "2026-12-30T16:01:03.785510+00:00",
+      "careerUrl": null,
+      "status": "no_url",
+      "lastChecked": "2026-12-31T16:07:38.776072+00:00",
       "jobs": []
     },
     "Valor Equity Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:01:15.927417+00:00",
+      "lastChecked": "2026-12-31T16:07:50.300667+00:00",
       "jobs": []
     },
     "Triton Investments Advisers": {
       "hasInternPosting": true,
       "careerUrl": "https://www.triton-partners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:01:22.745887+00:00",
+      "lastChecked": "2026-12-31T16:07:55.927230+00:00",
       "jobs": [
         {
           "title": "Apply for internships at Triton Partners",
@@ -3426,28 +3728,28 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:01:35.530856+00:00",
+      "lastChecked": "2026-12-31T16:08:05.642255+00:00",
       "jobs": []
     },
     "GI Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:01:42.792248+00:00",
+      "lastChecked": "2026-12-31T16:08:17.868203+00:00",
       "jobs": []
     },
     "KSL Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:01:55.241624+00:00",
+      "lastChecked": "2026-12-31T16:08:26.191784+00:00",
       "jobs": []
     },
     "Morgan Stanley Infrastructure": {
       "hasInternPosting": true,
       "careerUrl": "https://www.morganstanley.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:01:59.916386+00:00",
+      "lastChecked": "2026-12-31T16:08:30.242506+00:00",
       "jobs": [
         {
           "title": "Experienced Professionals Experienced Professionals You've spent time honing your skill set. Now, use it to your full po",
@@ -3567,7 +3869,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.cfprivateequity.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:02:02.757361+00:00",
+      "lastChecked": "2026-12-31T16:08:32.787790+00:00",
       "jobs": [
         {
           "title": "View our internship opportunities",
@@ -3591,7 +3893,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.alpineinvestors.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:02:08.481310+00:00",
+      "lastChecked": "2026-12-31T16:08:36.750468+00:00",
       "jobs": [
         {
           "title": "Alpine Internships",
@@ -3719,14 +4021,14 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:02:25.775366+00:00",
+      "lastChecked": "2026-12-31T16:08:49.537396+00:00",
       "jobs": []
     },
     "MS Capital Partners Adviser": {
       "hasInternPosting": true,
       "careerUrl": "https://www.morganstanley.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:02:30.554190+00:00",
+      "lastChecked": "2026-12-31T16:08:53.480106+00:00",
       "jobs": [
         {
           "title": "Experienced Professionals Experienced Professionals You've spent time honing your skill set. Now, use it to your full po",
@@ -3846,7 +4148,7 @@
       "hasInternPosting": true,
       "careerUrl": "https://www.thrivent.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:02:35.621244+00:00",
+      "lastChecked": "2026-12-31T16:08:58.089469+00:00",
       "jobs": [
         {
           "title": "Internships",
@@ -3870,56 +4172,56 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.tsgconsumer.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:02:37.567630+00:00",
+      "lastChecked": "2026-12-31T16:09:00.043509+00:00",
       "jobs": []
     },
     "RCP Advisors 2": {
       "hasInternPosting": false,
       "careerUrl": "https://www.rcpadvisors.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:02:49.142101+00:00",
+      "lastChecked": "2026-12-31T16:09:03.763289+00:00",
       "jobs": []
     },
     "Westbridge Capital US Advisors": {
       "hasInternPosting": false,
       "careerUrl": "https://www.westbridgecap.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:02:53.797878+00:00",
+      "lastChecked": "2026-12-31T16:09:07.295509+00:00",
       "jobs": []
     },
     "Battery Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.battery.com/hiring",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:03:06.919687+00:00",
+      "lastChecked": "2026-12-31T16:09:18.667540+00:00",
       "jobs": []
     },
     "Siguler Guff Advisers": {
       "hasInternPosting": false,
       "careerUrl": "https://www.sigulerguff.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:03:09.926117+00:00",
+      "lastChecked": "2026-12-31T16:09:21.173790+00:00",
       "jobs": []
     },
     "Apogem Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:03:19.673525+00:00",
+      "lastChecked": "2026-12-31T16:09:28.723772+00:00",
       "jobs": []
     },
     "K1 Investment Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:03:26.803716+00:00",
+      "lastChecked": "2026-12-31T16:09:37.264640+00:00",
       "jobs": []
     },
     "AEA Qp Advisers": {
       "hasInternPosting": true,
       "careerUrl": "https://www.aeainvestors.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:03:30.299559+00:00",
+      "lastChecked": "2026-12-31T16:09:39.751471+00:00",
       "jobs": [
         {
           "title": "AEA launched its inaugural summer analyst program in 2021, which targets students enrolled at historically black colleges and universities",
@@ -4023,56 +4325,56 @@
       "hasInternPosting": false,
       "careerUrl": "https://www.wcas.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:03:32.296167+00:00",
+      "lastChecked": "2026-12-31T16:09:41.540366+00:00",
       "jobs": []
     },
     "Boyu Capital Group Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:04:12.490830+00:00",
+      "lastChecked": "2026-12-31T16:10:19.952523+00:00",
       "jobs": []
     },
     "MIC Capital Management UK": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:04:22.097772+00:00",
+      "lastChecked": "2026-12-31T16:10:27.036166+00:00",
       "jobs": []
     },
     "Peak XV Partners Operations": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:04:32.104203+00:00",
+      "lastChecked": "2026-12-31T16:10:35.147122+00:00",
       "jobs": []
     },
     "ECP": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:04:44.380657+00:00",
+      "lastChecked": "2026-12-31T16:10:45.297114+00:00",
       "jobs": []
     },
     "Searchlight Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.searchlightcap.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:04:47.845502+00:00",
+      "lastChecked": "2026-12-31T16:10:48.663552+00:00",
       "jobs": []
     },
     "Great Hill Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:04:58.884499+00:00",
+      "lastChecked": "2026-12-31T16:11:03.840826+00:00",
       "jobs": []
     },
     "J.P. Morgan Private Investments": {
       "hasInternPosting": true,
       "careerUrl": "https://www.jpmorgan.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:05:07.334283+00:00",
+      "lastChecked": "2026-12-31T16:11:12.382663+00:00",
       "jobs": [
         {
           "title": "Corporate Functions",
@@ -4112,28 +4414,28 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:05:20.069319+00:00",
+      "lastChecked": "2026-12-31T16:11:24.027939+00:00",
       "jobs": []
     },
     "Glendower Capital": {
       "hasInternPosting": false,
       "careerUrl": "https://www.glendowercapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:05:26.586442+00:00",
+      "lastChecked": "2026-12-31T16:11:29.356991+00:00",
       "jobs": []
     },
     "Partners Enterprise Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:05:33.924337+00:00",
+      "lastChecked": "2026-12-31T16:11:35.963360+00:00",
       "jobs": []
     },
     "Riverside": {
       "hasInternPosting": true,
       "careerUrl": "https://www.riversidecompany.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:05:37.848652+00:00",
+      "lastChecked": "2026-12-31T16:11:39.727522+00:00",
       "jobs": [
         {
           "title": "Work With Us",
@@ -4189,140 +4491,140 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:05:44.369758+00:00",
+      "lastChecked": "2026-12-31T16:11:46.066121+00:00",
       "jobs": []
     },
     "THL Managers VII": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:05:57.992625+00:00",
+      "lastChecked": "2026-12-31T16:12:01.916078+00:00",
       "jobs": []
     },
     "Vitruvian Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:06:11.281644+00:00",
+      "lastChecked": "2026-12-31T16:12:13.722524+00:00",
       "jobs": []
     },
     "PAI Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:06:25.750555+00:00",
+      "lastChecked": "2026-12-31T16:12:27.206463+00:00",
       "jobs": []
     },
     "Blackstone Private Credit Strategies": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:06:32.535121+00:00",
+      "lastChecked": "2026-12-31T16:12:34.017747+00:00",
       "jobs": []
     },
     "Arcline Investment Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:06:39.200851+00:00",
+      "lastChecked": "2026-12-31T16:12:40.528294+00:00",
       "jobs": []
     },
     "Kohlberg": {
       "hasInternPosting": false,
       "careerUrl": "https://www.kohlberg.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:06:49.246142+00:00",
+      "lastChecked": "2026-12-31T16:12:49.891373+00:00",
       "jobs": []
     },
     "Cinven Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:07:54.238673+00:00",
+      "lastChecked": "2026-12-31T16:13:46.894888+00:00",
       "jobs": []
     },
     "SCS Capital Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:09:50.307378+00:00",
+      "lastChecked": "2026-12-31T16:15:24.398632+00:00",
       "jobs": []
     },
     "Cinven Capital Management VII General Partner Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:10:50.971255+00:00",
+      "lastChecked": "2026-12-31T16:16:18.990999+00:00",
       "jobs": []
     },
     "Oak Hill Capital Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:11:16.494716+00:00",
+      "lastChecked": "2026-12-31T16:16:44.478508+00:00",
       "jobs": []
     },
     "Riverstone Investment Group": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:11:27.078611+00:00",
+      "lastChecked": "2026-12-31T16:16:53.751122+00:00",
       "jobs": []
     },
     "Truebridge Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:11:51.496331+00:00",
+      "lastChecked": "2026-12-31T16:17:14.687014+00:00",
       "jobs": []
     },
     "Carlyle Aviation PDP Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:11:58.122437+00:00",
+      "lastChecked": "2026-12-31T16:17:21.327509+00:00",
       "jobs": []
     },
     "Sycamore Partners": {
       "hasInternPosting": false,
       "careerUrl": "https://www.sycamorepartners.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:12:00.779969+00:00",
+      "lastChecked": "2026-12-31T16:17:23.135043+00:00",
       "jobs": []
     },
     "Parthenon Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:12:10.294608+00:00",
+      "lastChecked": "2026-12-31T16:17:34.031998+00:00",
       "jobs": []
     },
     "EIG Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:12:19.463536+00:00",
+      "lastChecked": "2026-12-31T16:17:41.879029+00:00",
       "jobs": []
     },
     "Reverence Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:12:30.875076+00:00",
+      "lastChecked": "2026-12-31T16:17:50.133089+00:00",
       "jobs": []
     },
     "Alpinvest Partners B.V.": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:12:38.064740+00:00",
+      "lastChecked": "2026-12-31T16:17:57.375777+00:00",
       "jobs": []
     },
     "Energy & Minerals Group": {
       "hasInternPosting": true,
       "careerUrl": "https://www.emgtx.com/join",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:12:54.952757+00:00",
+      "lastChecked": "2026-12-31T16:18:13.128717+00:00",
       "jobs": [
         {
           "title": "Serra Verde Secures US$565 million Financing from US International Development Finance Corporation",
@@ -4346,42 +4648,42 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:13:07.252258+00:00",
+      "lastChecked": "2026-12-31T16:18:24.457972+00:00",
       "jobs": []
     },
     "Blackstone Strategic Capital Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:13:14.077875+00:00",
+      "lastChecked": "2026-12-31T16:18:31.220155+00:00",
       "jobs": []
     },
     "Paradigm Operations": {
       "hasInternPosting": false,
       "careerUrl": "https://www.yourparadigm.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:13:15.899182+00:00",
+      "lastChecked": "2026-12-31T16:18:32.955938+00:00",
       "jobs": []
     },
     "Schroders Capital Management US": {
       "hasInternPosting": false,
       "careerUrl": "https://www.schroderscapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:13:21.449372+00:00",
+      "lastChecked": "2026-12-31T16:18:37.794181+00:00",
       "jobs": []
     },
     "Lime Rock": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:13:44.222311+00:00",
+      "lastChecked": "2026-12-31T16:18:54.209816+00:00",
       "jobs": []
     },
     "Digital Bridge Advisors": {
       "hasInternPosting": true,
       "careerUrl": "https://www.digitalbridge.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:13:47.296695+00:00",
+      "lastChecked": "2026-12-31T16:18:57.002891+00:00",
       "jobs": [
         {
           "title": "Private Equity Intern Singapore, Singapore",
@@ -4429,21 +4731,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:13:54.582845+00:00",
+      "lastChecked": "2026-12-31T16:19:03.712344+00:00",
       "jobs": []
     },
     "Hahn": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:14:04.937201+00:00",
+      "lastChecked": "2026-12-31T16:19:15.747822+00:00",
       "jobs": []
     },
     "NGP": {
       "hasInternPosting": true,
       "careerUrl": "https://www.ngpenergycapital.com/company/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:14:22.734741+00:00",
+      "lastChecked": "2026-12-31T16:19:48.689974+00:00",
       "jobs": [
         {
           "title": "Camino Natural Resources",
@@ -4475,21 +4777,21 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:14:31.836026+00:00",
+      "lastChecked": "2026-12-31T16:19:56.677340+00:00",
       "jobs": []
     },
     "Manulife Investment Management Private Markets US": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:14:40.902153+00:00",
+      "lastChecked": "2026-12-31T16:20:05.848532+00:00",
       "jobs": []
     },
     "Patria Finance Limited": {
       "hasInternPosting": true,
       "careerUrl": "https://www.patria.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:14:44.962443+00:00",
+      "lastChecked": "2026-12-31T16:20:09.528432+00:00",
       "jobs": [
         {
           "title": "Job openings",
@@ -4545,231 +4847,231 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:15:45.139989+00:00",
+      "lastChecked": "2026-12-31T16:21:04.632861+00:00",
       "jobs": []
     },
     "OEP Capital Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:15:54.937993+00:00",
+      "lastChecked": "2026-12-31T16:21:11.746232+00:00",
       "jobs": []
     },
     "Arctos Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:16:06.945452+00:00",
+      "lastChecked": "2026-12-31T16:21:20.230388+00:00",
       "jobs": []
     },
     "Oakley Capital Manager Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:16:24.881371+00:00",
+      "lastChecked": "2026-12-31T16:21:33.030853+00:00",
       "jobs": []
     },
     "Asia Alternatives Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:16:33.107110+00:00",
+      "lastChecked": "2026-12-31T16:21:40.030943+00:00",
       "jobs": []
     },
     "Evergreen Investment Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:16:40.311335+00:00",
+      "lastChecked": "2026-12-31T16:21:46.721830+00:00",
       "jobs": []
     },
     "Great Mountain Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:16:49.193109+00:00",
+      "lastChecked": "2026-12-31T16:21:53.908413+00:00",
       "jobs": []
     },
     "Arsenal Capital Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:16:59.493468+00:00",
+      "lastChecked": "2026-12-31T16:22:09.772323+00:00",
       "jobs": []
     },
     "Infravia Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:17:23.714641+00:00",
+      "lastChecked": "2026-12-31T16:22:31.773736+00:00",
       "jobs": []
     },
     "One Rock Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:17:35.882695+00:00",
+      "lastChecked": "2026-12-31T16:22:45.126193+00:00",
       "jobs": []
     },
     "Certares Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:17:49.166685+00:00",
+      "lastChecked": "2026-12-31T16:22:56.697814+00:00",
       "jobs": []
     },
     "Actis GP": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:18:07.950160+00:00",
+      "lastChecked": "2026-12-31T16:23:09.699993+00:00",
       "jobs": []
     },
     "Atalaya Capital Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.atalayacap.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:18:10.319083+00:00",
+      "lastChecked": "2026-12-31T16:23:12.003312+00:00",
       "jobs": []
     },
     "Bridgepoint Advisers Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:18:24.814158+00:00",
+      "lastChecked": "2026-12-31T16:23:23.446196+00:00",
       "jobs": []
     },
     "Aquiline Management Holdings": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:18:40.426438+00:00",
+      "lastChecked": "2026-12-31T16:23:35.149301+00:00",
       "jobs": []
     },
     "Golden Gate Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:18:57.574865+00:00",
+      "lastChecked": "2026-12-31T16:23:50.077652+00:00",
       "jobs": []
     },
     "Vistria Group": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:19:04.125770+00:00",
+      "lastChecked": "2026-12-31T16:23:56.522620+00:00",
       "jobs": []
     },
     "Affinity Equity Partners Limited": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:19:15.920406+00:00",
+      "lastChecked": "2026-12-31T16:24:09.597556+00:00",
       "jobs": []
     },
     "Goldberg Lindsay": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:19:41.376202+00:00",
+      "lastChecked": "2026-12-31T16:24:41.943893+00:00",
       "jobs": []
     },
     "Gridiron Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:19:49.161988+00:00",
+      "lastChecked": "2026-12-31T16:24:50.617284+00:00",
       "jobs": []
     },
     "Grain Management": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:20:52.957365+00:00",
+      "lastChecked": "2026-12-31T16:25:27.539676+00:00",
       "jobs": []
     },
     "Blackstone Multi-Asset Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:20:59.754302+00:00",
+      "lastChecked": "2026-12-31T16:25:34.558103+00:00",
       "jobs": []
     },
     "Primavera Capital Management": {
       "hasInternPosting": false,
       "careerUrl": "https://www.primaveracapital.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:21:02.094433+00:00",
+      "lastChecked": "2026-12-31T16:25:36.305079+00:00",
       "jobs": []
     },
     "Pomona Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:21:17.778674+00:00",
+      "lastChecked": "2026-12-31T16:26:02.132601+00:00",
       "jobs": []
     },
     "Altaris": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:21:29.225878+00:00",
+      "lastChecked": "2026-12-31T16:26:11.355394+00:00",
       "jobs": []
     },
     "Icon Infrastructure": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:22:01.540914+00:00",
+      "lastChecked": "2026-12-31T16:26:39.141263+00:00",
       "jobs": []
     },
     "Gryphon Advisors": {
       "hasInternPosting": false,
       "careerUrl": "https://www.gryphon-inv.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:22:04.519905+00:00",
+      "lastChecked": "2026-12-31T16:26:41.673076+00:00",
       "jobs": []
     },
     "Wynnchurch Capital": {
       "hasInternPosting": false,
       "careerUrl": "https://www.wynnchurch.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:22:07.768990+00:00",
+      "lastChecked": "2026-12-31T16:26:44.034809+00:00",
       "jobs": []
     },
     "Sentinel Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:22:17.327656+00:00",
+      "lastChecked": "2026-12-31T16:26:51.172238+00:00",
       "jobs": []
     },
     "Arlington Capital Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:22:24.709251+00:00",
+      "lastChecked": "2026-12-31T16:26:58.148859+00:00",
       "jobs": []
     },
     "Peak XV Partners I": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:22:31.541452+00:00",
+      "lastChecked": "2026-12-31T16:27:05.010897+00:00",
       "jobs": []
     },
     "LS Power Equity Advisors": {
       "hasInternPosting": false,
       "careerUrl": "https://www.lspower.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:22:38.690673+00:00",
+      "lastChecked": "2026-12-31T16:27:13.766525+00:00",
       "jobs": []
     },
     "JMI Management": {
       "hasInternPosting": true,
       "careerUrl": "https://www.jmi.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:22:48.164930+00:00",
+      "lastChecked": "2026-12-31T16:27:16.742372+00:00",
       "jobs": [
         {
           "title": "100 International Drive Suite 19100 Baltimore, MD 21201 (Link opens in new window)",
@@ -4801,49 +5103,49 @@
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:23:11.370884+00:00",
+      "lastChecked": "2026-12-31T16:27:30.416005+00:00",
       "jobs": []
     },
     "Inflexion Private Equity Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:23:24.362106+00:00",
+      "lastChecked": "2026-12-31T16:27:41.192892+00:00",
       "jobs": []
     },
     "VY Capital": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:23:34.562795+00:00",
+      "lastChecked": "2026-12-31T16:27:48.741242+00:00",
       "jobs": []
     },
     "Blackstone Growth Advisors": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:23:41.354759+00:00",
+      "lastChecked": "2026-12-31T16:27:55.477353+00:00",
       "jobs": []
     },
     "Crestview Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:23:50.013836+00:00",
+      "lastChecked": "2026-12-31T16:28:08.909290+00:00",
       "jobs": []
     },
     "Wafra": {
       "hasInternPosting": false,
       "careerUrl": "https://www.wafra.com/careers",
       "status": "ok",
-      "lastChecked": "2026-12-30T16:23:52.470888+00:00",
+      "lastChecked": "2026-12-31T16:28:11.377980+00:00",
       "jobs": []
     },
     "Marlin Equity Partners": {
       "hasInternPosting": false,
       "careerUrl": null,
       "status": "no_url",
-      "lastChecked": "2026-12-30T16:24:01.331611+00:00",
+      "lastChecked": "2026-12-31T16:28:18.313356+00:00",
       "jobs": []
     }
   }
